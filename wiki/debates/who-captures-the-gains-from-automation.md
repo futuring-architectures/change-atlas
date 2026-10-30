@@ -4,7 +4,7 @@ type: debate
 title: Who captures the gains from automation?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-10-09
+updated_at: 2026-10-30
 tags:
   - automation
   - distribution
@@ -47,6 +47,12 @@ evidence:
   - "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 28]]"
   - "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 31]]"
   - "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 38]]"
+  - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 1]]"
+  - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 2]]"
+  - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 6]]"
+  - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 7]]"
+  - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 19]]"
+  - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 20]]"
 ---
 
 # Who captures the gains from automation?
@@ -73,6 +79,12 @@ When automation increases capability or reduces labor, what determines whether t
 
 ## Sources of disagreement
 
+### Repricing without full replacement
+
+Poleg adds a mechanism that does not require eliminating an occupation. AI can act as a medium that separates capability from its original performer and distributes it widely, increasing both the reach of top professionals and competition faced by others. Imperfect substitutes can change prices and income distribution without reproducing the entire service: [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 1|repricing versus replacement]], [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 2|AI as tool and medium]], and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 6|reach and imperfect substitution]].
+
+His hollowing-middle forecast concerns who can earn reliably, not only who can perform a task or keep an occupational title. Employment persistence therefore cannot by itself refute income polarization, just as a concentration forecast does not establish that it has already occurred: [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 7|the income-distribution forecast]].
+
 ### Designing new worker capabilities
 
 Acemoglu's pro-worker alternative concerns what systems are built, not only how realized savings are allocated. It supplies new information and creates skills or tasks that workers could not previously perform. His teacher example uses diagnostics to support targeted human instruction rather than replacing the teacher. This differs from retaining headcount while automating the same work: [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 21|pro-worker AI]] and [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 24|new information for teachers]].
@@ -94,6 +106,8 @@ He predicts better productivity and distributional outcomes, but capability expa
 - Whether a tool expands worker expertise or only accelerates output with unchanged authority and dependence.
 - Whether mutually reinforcing buyer and developer expectations restrict which complementary tools reach the market.
 - Whether expert-data markets distribute control and compensation or create another incumbent-controlled bottleneck.
+- Whether an occupation's survival masks changed earnings, hours, volatility, or entry paths.
+- Whether scaled access to expert performance changes bargaining power even when it remains an imperfect substitute.
 
 ## Evidence
 
@@ -110,6 +124,8 @@ He predicts better productivity and distributional outcomes, but capability expa
 
 - [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 21|Will AI Replace Workers? — claim 21]] defines expanded worker capability; [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 22|claim 22]] predicts comparative benefits, while [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 23|claim 23]] reports prototype evaluation without results and [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 24|claim 24]] describes the teacher-support design.
 - [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 28|Will AI Replace Workers? — claim 28]] proposes supplier–buyer expectation lock-in; [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 31|claim 31]] and [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 38|claim 38]] advocate coupled market conditions and expert-data rights.
+- [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 1|Your Job Can Survive AI — claim 1]], [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 2|claim 2]], and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 6|claim 6]] add distribution and repricing without whole-job substitution; [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 7|claim 7]] predicts a hollowing middle.
+- [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 19|Your Job Can Survive AI — claim 19]] reports a historical royalty-funded live-performance arrangement; [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 20|claim 20]] advocates institutions that convert productive capacity into dependable lives.
 
 ## Current assessment
 
@@ -118,6 +134,8 @@ Acemoglu distinguishes a worker-complementary development path from both full re
 Automation posture, realized productivity, allocation, transition timing, and distribution are separate questions. A technically appropriate level of delegation does not prove that total work falls, and realized savings do not determine whether gains become lower cost, greater output, shorter hours, higher pay, employment preservation, or owner returns. An aggregate abundance forecast can be true while the displaced cohort still loses; benefits arriving to later workers do not compensate earlier losses automatically. Ownership of productive means and redistribution of proceeds are also separate and potentially complementary: access to a model or compute is not the same as an enforceable stake, decision power, operating capacity, or income protection. Claims about automation gains should therefore state the workflow boundary, deployment economics, ambition, demand, transition horizon, ownership, bargaining, compensation, adaptation capacity, and recourse arrangements that make the distribution plausible.
 
 ## Open questions
+
+Poleg's reported 1948 musicians' agreement offers an institutional analogy: revenue from scalable recordings can be directed toward live human performance. Financing performances, guaranteeing an individual's income, and designing an economy-wide AI revenue-sharing arrangement are different achievements: [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 19|the historical royalty arrangement]] and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 20|the broader institutional task]].
 
 - Which ownership and compensation structures distribute automation gains beyond model and platform owners?
 - How should hidden labor and cultural inputs be recorded and rewarded?

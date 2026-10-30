@@ -4018,6 +4018,23 @@
       "raw_sha256": "6580a7d847e2c29a0eb237fc2cf5d0ce14a7da8404ec21821d1ce01aa3e12e91",
       "source_url": "https://x.com/patrickc/status/2108706907859116280",
       "status": "complete"
+    },
+    "raw/web/2026-10-30-your-job-can-survive-ai-your-salary-might-not.md": {
+      "affected_wiki": [
+        "wiki/concepts/taste-after-technical-commoditization.md",
+        "wiki/debates/do-niches-democratize-creative-opportunity.md",
+        "wiki/debates/who-captures-the-gains-from-automation.md",
+        "wiki/questions/what-makes-a-creator-middle-class-durable.md"
+      ],
+      "canonical_url": "https://newsletter.drorpoleg.com/p/ai-doesnt-have-to-replace-you-to",
+      "claim_count": 20,
+      "completed_at": "2026-10-30",
+      "evidence_file": "evidence/sources/your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33.md",
+      "evidence_id": "evi-b1033f5ecf33",
+      "mode": "steady_state_url",
+      "raw_sha256": "96c8aef3b8e4c71bdb14d9af934ff3f948dcd3cc1376c375aed5ed5c3f7c1537",
+      "source_url": "https://newsletter.drorpoleg.com/p/ai-doesnt-have-to-replace-you-to",
+      "status": "complete"
     }
   },
   "schema_version": 1

@@ -4,7 +4,7 @@ type: question
 title: What makes a creator middle class durable?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-07-14
+updated_at: 2026-10-30
 tags: ["creators", "livelihoods", "durability"]
 relationships:
   - type: raised_by
@@ -27,6 +27,9 @@ Niche discovery can create more visible creators without producing stable liveli
 - [[high-resolution-taste-markets|High-resolution taste markets]] diversify allocation.
 - [[practical-creator-arc|The Practical creator arc]] identifies runway and protected attention.
 - [[creator-as-platform-dependent-entrepreneur|Creator as platform-dependent entrepreneur]] identifies structural dependence.
+- Poleg's music analogy separates persistence of an occupation from dependable individual earnings. He reports roughly stable US musician labor-force share since 1970, then forecasts that AI will combine wider participation with more concentrated rewards. The historical statistic and the cross-industry AI forecast are separate kinds of support: [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 3|occupational persistence]] and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 7|the polarization forecast]].
+- [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 8|Your Job Can Survive AI — claim 8]] distinguishes access to expertise from the share earning a dependable living; [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 18|claim 18]] applies the same distinction to demand for human attention.
+- The reported 1948 royalty agreement directed recording revenue toward live performance. It provides an institutional mechanism to investigate, not evidence that every musician gained income security or that the same arrangement would scale across AI-mediated work: [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 19|royalty-funded live performance]].
 
 ## Missing evidence
 
@@ -34,6 +37,9 @@ Niche discovery can create more visible creators without producing stable liveli
 - Audience and payment portability after platform or employer exit.
 - Mobility from entry to stable livelihood rather than temporary participation.
 - Comparative outcomes across subscription, patronage, employment, ownership, and agent-mediated discovery models.
+- Separate measures of occupational employment, paid hours, earnings volatility, and the much wider population producing outside formal occupational categories.
+- Distribution and durability of any premium for human-origin work, rather than its existence among selected stars alone.
+- Outcomes of collective royalty or revenue-sharing arrangements, including who funds them, who qualifies, how benefits are distributed, and whether they support dependable livelihoods.
 
 ## Resolution
 

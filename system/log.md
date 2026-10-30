@@ -373,3 +373,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-10-16-ai-is-making-systems-thinking-more-valuable.md` as `evidence/sources/ai-is-making-systems-thinking-more-valuable-evi-d698feaae662.md` with 27 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
+
+## [2026-10-30] evidence | Ingest Your Job Can Survive AI. Your Salary Might Not.
+
+- Captured and finalized `raw/web/2026-10-30-your-job-can-survive-ai-your-salary-might-not.md` as `evidence/sources/your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33.md` with 20 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.

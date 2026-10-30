@@ -334,7 +334,9 @@
         "[[picture-limitless-creativity-at-your-fingertips-evi-dd06dfa27ab6#Claim 1]]",
         "[[taste-is-eating-silicon-valley-evi-3ee48e6f5828#Claim 1]]",
         "[[genai-is-our-polyester-evi-432a8f77d933#Claim 2]]",
-        "[[here-lies-the-internet-murdered-by-generative-ai-evi-df1989b41fc9#Claim 1]]"
+        "[[here-lies-the-internet-murdered-by-generative-ai-evi-df1989b41fc9#Claim 1]]",
+        "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 5]]",
+        "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 7]]"
       ],
       "relevant_collections": [
         "after-the-internet-paradigms",
@@ -392,6 +394,12 @@
           "date": "2026-10-16",
           "outcome": "no_change",
           "note": "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 7]] leaves product-demand convergence and dispersion unresolved. The source does not examine AI content abundance, creator legibility, or measured attention allocation, so its general consumer-market alternatives do not establish who gains reach in creator markets."
+        },
+        {
+          "source": "evi-b1033f5ecf33",
+          "date": "2026-10-30",
+          "outcome": "strengthened",
+          "note": "Claims 5 and 7 connect wider amateur participation and platform-dependent attention to a forecast of amplified top professionals and a hollowing middle. This strengthens the concentration mechanism and distinguishes income security from entry, but does not measure AI-caused attention allocation, isolate prior creator legibility, or compare countervailing niche discovery. Cumulative qualified status is retained."
         }
       ],
       "resolution_target": null
@@ -1271,6 +1279,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claims 25 and 27 predict value moving toward systems-level design, context, authority, intervention, and accountability as AI performs more tasks. This strengthens the proposed direction of human work while retaining deep domain expertise; it supplies no measured role transition, employment, wage, or worker-experience comparison."
+        },
+        {
+          "source": "evi-b1033f5ecf33",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 11]] discusses a shift toward creative work and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 17]] predicts more human-attention work. Neither specifies or observes an organizational shift toward orchestration, evaluation, judgment, and exception handling. Economic repricing is distinct from that role trajectory."
         }
       ],
       "resolution_target": null
@@ -1612,6 +1626,12 @@
           "date": "2026-07-14",
           "outcome": "qualified",
           "note": "Direct-support rhetoric is counterbalanced by long-tail aggregator capture, creator best-practice traps, and platform gig extraction. The collection adds no cohort evidence for a durable creative middle class."
+        },
+        {
+          "source": "evi-b1033f5ecf33",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 5]] discusses platform-mediated competition and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 8]] distinguishes access from dependable earnings. The source does not test direct audience relationships, subscriptions, portable payment access, or comparative creator survival outside algorithmic feeds."
         }
       ],
       "resolution_target": null
@@ -1625,7 +1645,9 @@
       "evidence": [
         "[[from-winner-take-all-to-win-and-help-win-the-original-vision-of-the-internet-is-making-a-comeback-evi-99ff71c7a9a4#Claim 1]]",
         "[[the-economics-of-creativity-who-gets-paid-and-why-evi-faded797b9a5#Claim 1]]",
-        "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 7]]"
+        "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 7]]",
+        "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 7]]",
+        "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 8]]"
       ],
       "relevant_collections": [
         "power-to-creators-vibe",
@@ -1655,6 +1677,12 @@
           "date": "2026-10-16",
           "outcome": "qualified",
           "note": "Claim 7 makes agent-mediated allocation explicitly two-sided: shared evaluations can amplify superstar effects, while eliciting distinct tastes can disperse demand. This qualifies any automatic inference from better matching to more category leaders. The source concerns products generally and supplies no category-leadership or within-niche reward distribution; the proposition remains open."
+        },
+        {
+          "source": "evi-b1033f5ecf33",
+          "date": "2026-10-30",
+          "outcome": "qualified",
+          "note": "Claims 7 and 8 forecast fewer larger winners alongside wider semi-professional access, qualifying an automatic inference from more participation to more durable category leaders. The source does not test plural taste systems or measure within-niche inequality, so it does not resolve the competing concentration and differentiation mechanisms; the proposition remains open."
         }
       ],
       "resolution_target": null
@@ -1722,7 +1750,11 @@
       "evidence": [
         "[[taste-is-eating-silicon-valley-evi-3ee48e6f5828#Claim 2]]",
         "[[after-automation-evi-22edf2088ff4#Claim 1]]",
-        "[[the-human-after-automation-truth-freedom-and-responsibility-evi-262a2bf87f82#Claim 2]]"
+        "[[the-human-after-automation-truth-freedom-and-responsibility-evi-262a2bf87f82#Claim 2]]",
+        "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 12]]",
+        "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 15]]",
+        "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 16]]",
+        "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 18]]"
       ],
       "relevant_collections": [
         "power-to-creators-gameplay",
@@ -1789,6 +1821,12 @@
           "date": "2026-09-12",
           "outcome": "no_change",
           "note": "The source makes judgment and expertise more important when drafts are cheap, but it provides no evidence of a status or market premium for demonstrably human responsibility, distinctive judgment, or non-standardized work."
+        },
+        {
+          "source": "evi-b1033f5ecf33",
+          "date": "2026-10-30",
+          "outcome": "qualified",
+          "note": "Claims 12 and 15 question permanent human exclusivity in creativity and taste, while claim 16 predicts a premium for human origin rather than necessarily better output. Claim 18 separates that demand from middle-class income. This qualifies the basis and distribution of a human premium, but supplies no observed status, price, or wage comparison for responsibility or distinctive judgment."
         }
       ],
       "resolution_target": null
@@ -2256,6 +2294,12 @@
           "date": "2026-10-16",
           "outcome": "no_change",
           "note": "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 22]] asks how expertise will be renewed when AI takes on work through which it was acquired. It does not identify removed entry-level jobs or measure a delayed expert-supply effect, so the labor-pipeline proposition remains unchanged."
+        },
+        {
+          "source": "evi-b1033f5ecf33",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 10]] reports technology-firm layoffs and altered hiring, but does not identify entry-level production removal or trace a later shortage of expert judgment. The source's hollowing-middle forecast concerns earnings distribution, not an observed expertise-pipeline effect."
         }
       ],
       "resolution_target": null
@@ -3204,6 +3248,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claim 22 explicitly separates good present performance from gradual erosion of capabilities the system will need later and asks how expertise is replenished when AI takes over practice. This strengthens the hidden-capacity-loss mechanism conceptually, but does not observe delayed loss, isolate its cause, or test preserved challenge, verification, and participation."
+        },
+        {
+          "source": "evi-b1033f5ecf33",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 8]] distinguishes expertise access from livelihood security. It does not show that users lose competence through removed practice or test challenge, verification, and participation. Economic hollowing and cognitive capacity erosion must remain distinct."
         }
       ],
       "resolution_target": null
