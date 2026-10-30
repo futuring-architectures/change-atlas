@@ -4019,6 +4019,23 @@
       "source_url": "https://x.com/patrickc/status/2108706907859116280",
       "status": "complete"
     },
+    "raw/web/2026-10-30-six-gutenberg-revolutions-in-a-row.md": {
+      "affected_wiki": [
+        "wiki/concepts/present-blindness.md",
+        "wiki/frameworks/adaptive-futuring-cycle.md",
+        "wiki/debates/who-captures-the-gains-from-automation.md",
+        "wiki/questions/what-human-flourishing-should-ai-infrastructure-support.md"
+      ],
+      "canonical_url": "https://asteriskmag.com/issues/16/six-gutenberg-revolutions-in-a-row",
+      "claim_count": 37,
+      "completed_at": "2026-10-30",
+      "evidence_file": "evidence/sources/six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7.md",
+      "evidence_id": "evi-01ffdeebefe7",
+      "mode": "steady_state_url",
+      "raw_sha256": "88630f7821b55ffebdb79baa8f587b63ad11537e2ca031de31b301c84937edd2",
+      "source_url": "https://asteriskmag.com/issues/16/six-gutenberg-revolutions-in-a-row",
+      "status": "complete"
+    },
     "raw/web/2026-10-30-your-job-can-survive-ai-your-salary-might-not.md": {
       "affected_wiki": [
         "wiki/concepts/taste-after-technical-commoditization.md",

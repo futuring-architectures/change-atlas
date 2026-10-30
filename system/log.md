@@ -378,3 +378,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-10-30-your-job-can-survive-ai-your-salary-might-not.md` as `evidence/sources/your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33.md` with 20 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
+
+## [2026-10-30] evidence | Ingest Six Gutenberg Revolutions in a Row
+
+- Captured and finalized `raw/web/2026-10-30-six-gutenberg-revolutions-in-a-row.md` as `evidence/sources/six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7.md` with 37 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.

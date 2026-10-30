@@ -4,7 +4,7 @@ type: framework
 title: Adaptive futuring cycle
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-10-09
+updated_at: 2026-10-30
 tags: ["futuring", "signals", "adaptation"]
 relationships:
   - type: operationalizes
@@ -30,6 +30,11 @@ evidence:
   - "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 7]]"
   - "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 12]]"
   - "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 14]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 5]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 6]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 30]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 31]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 32]]"
 ---
 
 # Adaptive futuring cycle
@@ -42,9 +47,9 @@ Use this cycle when uncertainty is structural and a single prediction would crea
 
 1. **Curate:** design a signal environment with high-quality, heterogeneous, and dissenting sources.
 2. **Perceive:** describe what is happening now; expose labels, assumptions, incentives, absences, and affected groups.
-3. **Historicize:** compare at least as much relevant past as projected future; identify mechanisms rather than surface resemblance.
-4. **Pluralize:** build multiple evidence-backed scenarios, including desired, feared, and neglected possibilities.
-5. **Rehearse:** inspect what each scenario permits, who gains or loses, what breaks, and which capabilities would matter.
+3. **Historicize:** compare at least as much relevant past as projected future; identify mechanisms rather than surface resemblance. Test whether an apparent new revolution is a distinct break or another phase of a longer transformation, and identify what changes under each framing.
+4. **Pluralize:** build multiple evidence-backed scenarios, including desired, feared, and neglected possibilities. Preserve different interpretations of the same future rather than assuming everyone finds it desirable or threatening for the same reasons.
+5. **Rehearse:** inspect what each scenario permits, who gains or loses, what breaks, and which capabilities would matter. Put proposed institutions into stories with incentives to exploit them, conflicts, and uneven effects; compare imperfect alternatives with imperfect existing systems.
 6. **Probe:** run bounded, reversible experiments that reveal the system without requiring the scenario to be right. Prefer a small blast radius and large information radius.
 7. **Revise:** compare results with expectations, preserve surprises and failures, update both the map and the action, and decide whether to probe again or commit because the evidence has earned conviction.
 
@@ -52,12 +57,16 @@ Use this cycle when uncertainty is structural and a single prediction would crea
 
 Each cycle should produce a decision record: signals used, assumptions challenged, scenarios considered, probe boundaries, expected information, observed effects, resulting belief change, the threshold for commitment, and the next revision date.
 
+Record why the chosen historical window is adequate and which apparent continuities or breaks remain disputed. In narrative rehearsal, distinguish failures imagined to test the proposal from observed failure rates. Palmer's sortition example supplies the method of comparing flawed alternatives; it does not establish which institution performs better: [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 32|rehearsing institutional imperfection]].
+
 For prototype-based probes, record what evidence would justify discarding the current version and ask the team to explain the changed assumptions in its own words. Technical editability is insufficient if participants remain attached to the idea or cannot retain the evidence needed to revise it. These checks are Atlas applications of the [[ai-prototypes-hardened-untested-startup-ideas|entrepreneurship-class case]], rather than a tested intervention from that source.
 
 ## Limitations
 
 - Scenario plurality can become avoidance of commitment.
 - Historical analogies can import false mechanisms.
+- Uniform optimism and uniform pessimism can both make contingent futures feel inevitable. More scenarios do not help if their assumptions or interpretations remain uniform.
+- Narrative plausibility can expose a failure mode without establishing its likelihood or magnitude.
 - Experiments can externalize risk to people who did not consent.
 - Signal curation can reproduce the curator’s worldview.
 - Cheap generation can prolong exploration without improving belief or decision quality.
@@ -69,6 +78,7 @@ For prototype-based probes, record what evidence would justify discarding the cu
 - [[fire-ready-aim-evi-070971abc1c7#Claim 12|Fire, Ready, Aim — claim 12]] supplies the small-blast-radius, large-information-radius probe criterion.
 - [[fire-ready-aim-evi-070971abc1c7#Claim 13|Fire, Ready, Aim — claim 13]] adds a stopping condition: exploration should yield to commitment when evidence has earned conviction.
 - [[the-year-ai-came-for-us-evi-15cd0e183003#Claim 7|The Year AI Came For Us — claim 7]] records resistance to technically cheap pivots; [[the-year-ai-came-for-us-evi-15cd0e183003#Claim 12|claim 12]] records retained-understanding gaps; [[the-year-ai-came-for-us-evi-15cd0e183003#Claim 14|claim 14]] records repeated changes without accumulated learning.
+- [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 5|Six Gutenberg Revolutions — claim 5]] and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 6|claim 6]] challenge short, disconnected units of technology history; [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 30|claim 30]] critiques homogeneous futures, [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 31|claim 31]] calls for interpretive plurality, and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 32|claim 32]] proposes narrative rehearsal of institutional conflict and corruption.
 
 ## Relationships
 

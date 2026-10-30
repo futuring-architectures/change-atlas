@@ -53,6 +53,10 @@ evidence:
   - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 7]]"
   - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 19]]"
   - "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 20]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16]]"
+  - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 26]]"
 ---
 
 # Who captures the gains from automation?
@@ -78,6 +82,12 @@ When automation increases capability or reduces labor, what determines whether t
 **Organizations can reinvest realized gains in greater ambition rather than primarily in headcount reduction.** Retaining and equipping workers may support more products, quality, service, and market growth. A Jevons-style case predicts that cheaper cognition will unlock enough latent demand to create new tasks and occupations. This preserves employment only if demand, revenue, working conditions, adaptation capacity, and leadership commitments make the allocation real rather than rhetorical.
 
 ## Sources of disagreement
+
+### What changed before AI arrived
+
+Liu argues that scripting human work can remove discretion and meaning before a model replaces the worker; Palmer locates weakened labor rights and solidarity in a longer institutional history. This changes the baseline: preserving the pre-AI job may preserve an already degraded arrangement. Their historical account does not establish that AI adds no new harms or that every occupation followed this path: [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8|mechanization before substitution]] and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9|the longer labor-rights history]].
+
+Palmer's centaur distinction asks whether the machine supports human work or the human primarily services the machine. It sharpens the question of job quality beyond job survival, but cannot replace tests of goal-setting power, override, compensation, and risk: [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 26|the direction of support]].
 
 ### Repricing without full replacement
 
@@ -126,8 +136,11 @@ He predicts better productivity and distributional outcomes, but capability expa
 - [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 28|Will AI Replace Workers? — claim 28]] proposes supplier–buyer expectation lock-in; [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 31|claim 31]] and [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 38|claim 38]] advocate coupled market conditions and expert-data rights.
 - [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 1|Your Job Can Survive AI — claim 1]], [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 2|claim 2]], and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 6|claim 6]] add distribution and repricing without whole-job substitution; [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 7|claim 7]] predicts a hollowing middle.
 - [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 19|Your Job Can Survive AI — claim 19]] reports a historical royalty-funded live-performance arrangement; [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 20|claim 20]] advocates institutions that convert productive capacity into dependable lives.
+- [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8|Six Gutenberg Revolutions — claim 8]] and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9|claim 9]] locate some labor degradation before AI; [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16|claim 16]] prioritizes institutional control as a causal explanation, and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 26|claim 26]] distinguishes human-supported from machine-subordinated work.
 
 ## Current assessment
+
+Liu and Palmer's institutional explanation strengthens the case for examining ownership and labor power without making technology causally irrelevant. Their stronger rhetoric that machinery itself does not reduce human power remains contested: inherited institutional weakness, new technical affordances, and deployment choices can interact. Attribution requires comparing them rather than assigning all gains or harms to either the model or its owners: [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16|the institutional-control interpretation]].
 
 Acemoglu distinguishes a worker-complementary development path from both full replacement and output expansion after automation. Its comparative productivity and employment advantages remain forecasts; the teacher-support prototype report supplies no evaluation results. Treat new worker capabilities, realized system productivity, and distribution of gains as separate tests, not interchangeable meanings of pro-worker: [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 21|definition]], [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 22|comparative forecast]], and [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 23|prototype activity]].
 

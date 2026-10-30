@@ -88,6 +88,12 @@
           "date": "2026-10-16",
           "outcome": "no_change",
           "note": "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 5]] reports nontechnical departments building agents and [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 7]] proposes inherited controls. Neither shows stewardship or decision power becoming distributed; a shared platform may enable local execution while retaining centralized rule-setting."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 17]] advocates devolved power and collective decision-making, while [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]] proposes local user-controlled AI. Neither specifies a stewardship arrangement in a firm, transferred decision rights, or comparative governance outcomes."
         }
       ],
       "resolution_target": null
@@ -210,7 +216,9 @@
         "[[when-to-design-for-emergence-evi-b6b637f42c96#Claim 1]]",
         "[[when-to-design-for-emergence-evi-b6b637f42c96#Claim 2]]",
         "[[let-it-crash-how-to-steer-what-comes-after-evi-46e9cb77dc3d#Claim 7]]",
-        "[[let-it-crash-how-to-steer-what-comes-after-evi-46e9cb77dc3d#Claim 10]]"
+        "[[let-it-crash-how-to-steer-what-comes-after-evi-46e9cb77dc3d#Claim 10]]",
+        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 30]]",
+        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 32]]"
       ],
       "relevant_collections": [
         "nature-of-the-firm-culture",
@@ -261,6 +269,12 @@
           "date": "2026-07-31",
           "outcome": "strengthened",
           "note": "The source makes slow-built, plural accounts of human purpose part of advance transition stewardship and argues that they can guide institutional rebuilding under pressure. It remains a normative historical analogy without participatory practice or evaluated outcomes."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "strengthened",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 30]] connects homogeneous future narratives with lost perceived agency, and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 32]] supplies a concrete imaginative method: rehearse institutions under conflict, corruption, and uneven effects rather than compare perfect abstractions with flawed reality. This strengthens the rationale and method for non-instrumental stewardship, not an evaluated design outcome."
         }
       ],
       "resolution_target": null
@@ -699,6 +713,12 @@
           "date": "2026-10-16",
           "outcome": "no_change",
           "note": "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 2]] predicts better consumer decisions and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 10]] conditions the argument on consumer-oriented agents. Neither specifies inference-first interface behavior or tests visible control over memory, prediction, and action."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]] advocates user control and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 33]] imagines reflective extended cognition. Neither compares inference-first with other interfaces or tests visible agency over memory, prediction, and action. Local hosting and cognitive reflection do not establish interface control."
         }
       ],
       "resolution_target": null
@@ -1369,6 +1389,12 @@
           "date": "2026-09-06",
           "outcome": "no_change",
           "note": "The source proposes replacing coordination work with agents and deterministic systems, but it does not examine colleague substitution, apprenticeship, recognition, shared meaning, or relational learning outcomes."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8]] attributes some meaning loss to pre-AI scripting of work and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 10]] separates meaning from paid employment. Neither examines AI substitution for colleagues or its effects on apprenticeship, recognition, and relational learning. These broader accounts should not be treated as evidence for that particular mechanism."
         }
       ],
       "resolution_target": null
@@ -1632,6 +1658,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 5]] discusses platform-mediated competition and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 8]] distinguishes access from dependable earnings. The source does not test direct audience relationships, subscriptions, portable payment access, or comparative creator survival outside algorithmic feeds."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 12]] imagines meaningful making for small audiences, but provides no creator-income cohort, direct-audience business model, platform-exit mechanism, or evidence of durable middle-class livelihoods. Meaningful craft participation is not a demonstrated livelihood arrangement."
         }
       ],
       "resolution_target": null
@@ -2384,6 +2416,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claim 14 supplies a concrete personal practice of beginning with a minimal tool, learning through use, and deleting features after disconfirming experience. It strengthens the explicit-revision mechanism while acknowledging substantial human effort; it does not compare organizational adaptation or establish a general performance advantage."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 23]] advocates experimentation, [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 29]] imagines selective application retention, and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 32]] supplies narrative rehearsal. These do not establish bounded reversible probes, explicit evidence-based organizational revision, or comparative adaptation outcomes. Narrative tests are not operational experiments."
         }
       ],
       "resolution_target": null
@@ -2440,7 +2478,9 @@
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 12]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 13]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19]]",
-        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23]]"
+        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23]]",
+        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16]]",
+        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2549,6 +2589,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claims 12, 13, 19, and 23 connect delegated authority to execution-time controls, accountable owners, intervention, and context-dependent organizational decisions. This strengthens deployment and institutional governance as distinct from model capability, but establishes neither commoditization nor comparative governance outcomes, viable exit, or distributed ownership. Cumulative qualified status is retained."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "strengthened",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16]] places concentrated control and institutions at the center of the power question, while [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]] proposes local operation, open weights, and data sovereignty. This strengthens the continuing relevance of ownership and deployment conditions, but establishes neither commoditization nor effective exit or comparative governance outcomes. Cumulative qualified status is retained, and the speakers' stronger institution-only causal framing is not adopted."
         }
       ],
       "resolution_target": null
@@ -3434,6 +3480,12 @@
           "date": "2026-10-09",
           "outcome": "no_change",
           "note": "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 15]] names technical and commercial complements and [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 31]] advocates simultaneous market-design objectives. These do not specify coordination among different pace layers or compare an integrated transition with a single rollout. The coupling argument alone does not test the proposition's timing mechanism."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "no_change",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 5]] proposes a shared computer-revolution lineage and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 7]] advocates complementary intellectual fields. A longer historical unit and disciplinary complementarity do not specify coordination across differential pace layers or compare integrated transitions with single rollouts."
         }
       ],
       "resolution_target": null
@@ -3441,14 +3493,16 @@
     {
       "id": "prp-afcd094b4afd",
       "statement": "Resistance that persists after factual objections are addressed may reveal a value or legitimacy conflict that technical correction cannot resolve.",
-      "status": "open",
+      "status": "strengthened",
       "origin_collection": "how-we-learn-transitions",
       "surfaced_in": "wiki/hubs/transitions",
       "evidence": [
         "[[the-new-luddites-arent-backing-down-evi-8b5c99287abc#Claim 1]]",
         "[[the-new-luddites-arent-backing-down-evi-8b5c99287abc#Claim 2]]",
         "[[red-lining-ai-evi-946f46f44c16#Claim 2]]",
-        "[[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 2]]"
+        "[[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 2]]",
+        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8]]",
+        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9]]"
       ],
       "relevant_collections": [
         "how-we-learn-transitions"
@@ -3465,6 +3519,12 @@
           "date": "2026-07-22",
           "outcome": "qualified",
           "note": "The source contests treating moral concern as sufficient evidence for restriction and interprets presumptive negatives as an incumbent adoption brake. It sharpens the proposition by requiring a specified harm mechanism and evidence threshold, while offering no rule for high-stakes or irreversible uncertainty."
+        },
+        {
+          "source": "evi-01ffdeebefe7",
+          "date": "2026-10-30",
+          "outcome": "strengthened",
+          "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8]] interprets pushback as a response to losses of meaning, dignity, and participation that predate AI, and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9]] links it to longer erosion of worker power. This strengthens the value-and-legitimacy mechanism, not a causal test showing resistance after technical objections are resolved. No governance-change outcome is supplied."
         }
       ],
       "resolution_target": null
