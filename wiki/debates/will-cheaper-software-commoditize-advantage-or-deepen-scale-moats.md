@@ -4,7 +4,7 @@ type: debate
 title: Will cheaper software commoditize advantage or deepen scale moats?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-10-16
+updated_at: 2026-11-06
 tags:
   - software-economics
   - moats
@@ -29,6 +29,10 @@ evidence:
   - "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 8]]"
   - "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 9]]"
   - "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 10]]"
+  - "[[software-finds-its-natural-size-evi-a2e437916796#Claim 2]]"
+  - "[[software-finds-its-natural-size-evi-a2e437916796#Claim 3]]"
+  - "[[software-finds-its-natural-size-evi-a2e437916796#Claim 4]]"
+  - "[[software-finds-its-natural-size-evi-a2e437916796#Claim 7]]"
 ---
 
 # Will cheaper software commoditize advantage or deepen scale moats?
@@ -44,6 +48,10 @@ When AI makes software and model output cheaper, does value disperse through com
 ## Position B
 
 **Scale becomes the moat.** If better performance requires larger models, inference budgets, GPUs, capital, and distribution, value can accrue to a small set of firms even while application code becomes cheap.
+
+## Position C
+
+**Viable operating scale and durable market power are different questions.** Arbesman argues that cheaper creation may make more small software businesses viable without requiring every product to pursue venture-scale returns. Professional mass-market software can coexist with bespoke tools and niche products. This is a proposal for plural scales and financing models, not evidence that every niche is profitable or that large platforms lose their advantage: [[software-finds-its-natural-size-evi-a2e437916796#Claim 2|continued professional relevance]], [[software-finds-its-natural-size-evi-a2e437916796#Claim 3|the natural-size principle]], [[software-finds-its-natural-size-evi-a2e437916796#Claim 4|the niche cash-flow possibility]], and [[software-finds-its-natural-size-evi-a2e437916796#Claim 7|financing plurality]].
 
 ## Additional positions
 
@@ -70,6 +78,8 @@ The forecast does not settle who controls discovery. Collison expects demand rou
 - Whether cheaper production and cheaper buyer evaluation affect advantage through different mechanisms.
 - Whether trustworthy quality evidence remains accessible to competing agents or becomes a controlled complement.
 - Whether buyer agents represent consumer preferences or reproduce paid-placement and affiliate incentives.
+- Whether success means venture-scale returns, a sustainable small business, or a useful tool supported through some other arrangement.
+- Whether cheaper entry lowers the revenue needed for viability without removing the costs of discovery, reliable operation, maintenance, and founder compensation.
 
 ## Evidence
 
@@ -83,11 +93,15 @@ The forecast does not settle who controls discovery. Collison expects demand rou
 - [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 5|Collison on agents in the economy — claim 5]] predicts stronger rewards for quality; [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 6|claim 6]] predicts greater value for quality information as an inference-time complement.
 - [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 8|Collison on agents in the economy — claim 8]], [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 9|claim 9]], and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 10|claim 10]] preserve the routing, allocation, and alignment uncertainties.
 
+- [[software-finds-its-natural-size-evi-a2e437916796#Claim 2|Software Finds Its Natural Size — claim 2]] preserves large-audience professional software; [[software-finds-its-natural-size-evi-a2e437916796#Claim 3|claim 3]] advocates matching ambition to audience, [[software-finds-its-natural-size-evi-a2e437916796#Claim 4|claim 4]] suggests earlier niche viability, and [[software-finds-its-natural-size-evi-a2e437916796#Claim 7|claim 7]] forecasts financing diversity rather than the end of venture capital.
+
 ## Current assessment
 
 The dispute is not resolved at one level. Software production can commoditize while compute, distribution, proprietary context, or organizational integration concentrate. The key empirical task is to identify where the bottleneck—and therefore the rent—moves.
 
 Lower-cost buyer research could improve the payoff from genuine quality without making that advantage durable or distributing control over discovery. Test quality improvement, consumer matching, producer returns, and intermediary concentration separately rather than infer all four from better agent recommendations.
+
+Lower production costs could also reduce the revenue needed to sustain a small product. That possibility concerns the viability threshold, not proof of defensibility, durable founder income, or dispersed infrastructure ownership. A small business that does not meet venture-return expectations is not therefore a failed business, just as a quickly built prototype is not therefore a viable one: [[software-finds-its-natural-size-evi-a2e437916796#Claim 3|different scales of success]] and [[software-finds-its-natural-size-evi-a2e437916796#Claim 4|conditional niche viability]].
 
 ## Open questions
 
@@ -95,6 +109,7 @@ Lower-cost buyer research could improve the payoff from genuine quality without 
 - Do open models reduce concentration or primarily lower application-layer entry costs?
 - How quickly do cost reductions translate into lower prices rather than higher margins?
 - Do agents redirect company investment from placement toward measurable quality, and who controls the evidence and ranking criteria they use?
+- Which niche products remain viable after counting acquisition, infrastructure, support, maintenance, and adequate founder pay, and how does their financing affect required growth?
 
 ## Relationships
 

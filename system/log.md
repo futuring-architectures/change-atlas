@@ -393,3 +393,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-11-06-the-organisation-as-software.md` as `evidence/sources/the-organisation-as-software-evi-ed5cace33a3c.md` with 31 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
+
+## [2026-11-06] evidence | Ingest ☞ Software Finds Its Natural Size
+
+- Captured and finalized `raw/web/2026-11-06-software-finds-its-natural-size.md` as `evidence/sources/software-finds-its-natural-size-evi-a2e437916796.md` with 16 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 3 Wiki page(s) cite the resulting Evidence.

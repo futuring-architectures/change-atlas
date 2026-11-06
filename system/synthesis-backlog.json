@@ -1640,6 +1640,12 @@
           "date": "2026-07-14",
           "outcome": "no_change",
           "note": "Design-system ownership and innovation infrastructure concern maintenance, but the collection adds no creator-community observation of depleted maintainer attention or boundary work."
+        },
+        {
+          "source": "evi-a2e437916796",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 13]] imagines tiny teams lasting decades and [[software-finds-its-natural-size-evi-a2e437916796#Claim 14]] reports a sole Ptable maintainer. Neither measures attention depletion, community demands, boundary work, or the relationship between digital reproducibility and maintainer exhaustion. Small headcount is a continuity question, not observed depletion."
         }
       ],
       "resolution_target": null
@@ -1696,6 +1702,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 12]] imagines meaningful making for small audiences, but provides no creator-income cohort, direct-audience business model, platform-exit mechanism, or evidence of durable middle-class livelihoods. Meaningful craft participation is not a demonstrated livelihood arrangement."
+        },
+        {
+          "source": "evi-a2e437916796",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 4]] suggests niche cash-flow viability and [[software-finds-its-natural-size-evi-a2e437916796#Claim 14]] reports long-lived independent software. The essay does not test direct audience relationships outside algorithmic feeds, payment portability, or cohort earnings and survival. A viable selected software service does not establish a durable creative middle class."
         }
       ],
       "resolution_target": null
@@ -1747,6 +1759,12 @@
           "date": "2026-10-30",
           "outcome": "qualified",
           "note": "Claims 7 and 8 forecast fewer larger winners alongside wider semi-professional access, qualifying an automatic inference from more participation to more durable category leaders. The source does not test plural taste systems or measure within-niche inequality, so it does not resolve the competing concentration and differentiation mechanisms; the proposition remains open."
+        },
+        {
+          "source": "evi-a2e437916796",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 3]] advocates plural operating scales and [[software-finds-its-natural-size-evi-a2e437916796#Claim 4]] imagines niche profitability. These concern business viability, not taste-based discovery, the number of category leaders, or within-niche power-law rewards. A smaller viable market does not by itself flatten its distribution."
         }
       ],
       "resolution_target": null
@@ -1801,6 +1819,12 @@
           "date": "2026-10-16",
           "outcome": "no_change",
           "note": "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 5]] predicts stronger rewards for product quality and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 9]] leaves demand-routing effects unresolved. Neither addresses occasional-use software economics, niche-tool adoption, or demonstrated concentration of agent-layer control. The broad purchasing forecast does not test the software-specific proposition."
+        },
+        {
+          "source": "evi-a2e437916796",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 4]] links potential niche viability to cheaper creation and [[software-finds-its-natural-size-evi-a2e437916796#Claim 7]] forecasts financing plurality. Neither supplies agent-mediated discovery, occasional-use demand, or evidence about control of an agent routing layer. Cheaper building and cheaper discovery are separate mechanisms."
         }
       ],
       "resolution_target": null
@@ -2137,6 +2161,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 8]] separates cognitive consumption from equivalent personal production, and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 14]] forecasts wider specialist-like assistance. Neither compares natural-language creation with reliable evaluation or tests ownership, maintenance, and recourse. Access to the product of cognition is not evidence of the user's evaluative or repair capacity."
+        },
+        {
+          "source": "evi-a2e437916796",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 1]] describes democratized creation and [[software-finds-its-natural-size-evi-a2e437916796#Claim 5]] proposes cheaper feasibility testing. Neither compares creation with reliable evaluation nor observes novice maintenance, ownership, or recourse capacity. The essay's optimism about early learning does not resolve those differences."
         }
       ],
       "resolution_target": null
@@ -2472,6 +2502,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]] proposes coupled inspect-and-adapt loops and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26]] distinguishes deeper learning from reconfiguration. The source does not establish bounded reversible probes, recorded stop conditions, or comparative adaptation against one-forecast optimization. Cheap reconfiguration is not proof of reversibility."
+        },
+        {
+          "source": "evi-a2e437916796",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 5]] proposes lower sunk costs and earlier feasibility learning, while [[software-finds-its-natural-size-evi-a2e437916796#Claim 6]] predicts the end of expensive unwanted products. The essay supplies no bounded reversible probe design, explicit revision record, or comparative organizational adaptation. Cheap prototypes do not make commitments reversible or demand validated."
         }
       ],
       "resolution_target": null
@@ -3717,6 +3753,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claims 23–24 separate the reward of obtaining a tool from achieving its purpose and recommend sustained actual use before public display. This strengthens an outcome-over-artifact evaluation principle, but the two-month rule is a personal heuristic, not a validated retention measure, learning rubric, or comparative system-outcome test."
+        },
+        {
+          "source": "evi-a2e437916796",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 5]] distinguishes cheaper feasibility learning from long sunk-cost development, but the essay neither diagnoses artifact-based evaluation proxies nor tests understanding, judgment, retention, or system-outcome measures. A prototype's lower cost does not establish the builder's understanding or the product's usefulness."
         }
       ],
       "resolution_target": null

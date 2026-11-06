@@ -4070,6 +4070,22 @@
       "source_url": "https://contraptions.venkateshrao.com/p/cognitive-mercantilism",
       "status": "complete"
     },
+    "raw/web/2026-11-06-software-finds-its-natural-size.md": {
+      "affected_wiki": [
+        "wiki/frameworks/practical-creator-arc.md",
+        "wiki/debates/will-cheaper-software-commoditize-advantage-or-deepen-scale-moats.md",
+        "wiki/questions/what-makes-a-creator-middle-class-durable.md"
+      ],
+      "canonical_url": "https://arbesman.substack.com/p/software-finds-its-natural-size",
+      "claim_count": 16,
+      "completed_at": "2026-11-06",
+      "evidence_file": "evidence/sources/software-finds-its-natural-size-evi-a2e437916796.md",
+      "evidence_id": "evi-a2e437916796",
+      "mode": "steady_state_url",
+      "raw_sha256": "6853de27582e1847d0a7a5ea3eb35f78da17e2cdfd69c6f10b796b144ab96cd4",
+      "source_url": "https://arbesman.substack.com/p/software-finds-its-natural-size?r=1dla9",
+      "status": "complete"
+    },
     "raw/web/2026-11-06-the-organisation-as-software.md": {
       "affected_wiki": [
         "wiki/concepts/programmable-organization.md",
