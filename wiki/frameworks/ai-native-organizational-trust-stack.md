@@ -4,7 +4,7 @@ type: framework
 title: AI-native organizational trust stack
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-10-16
+updated_at: 2026-11-06
 tags:
   - ai-agents
   - organizational-trust
@@ -42,6 +42,12 @@ evidence:
   - "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19]]"
   - "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 20]]"
   - "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 18]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 23]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 25]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 26]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 27]]"
 ---
 
 # AI-native organizational trust stack
@@ -68,13 +74,19 @@ Carry each authority decision into the execution environment. Stewart Gloster ca
 
 Make tested controls reusable instead of asking every team to recreate identity, credentials, logging, and approvals. Before an incident, distinguish outcome ownership, authority grants, data ownership, monitoring, stopping power, and responsibility for correction. Each responsibility needs matching information and effective control: [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 7|shared operating patterns]], [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19|mapping responsibilities]], and [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 20|responsibility and control]].
 
+Keep the authority map current as the structure changes. A new role, model assignment, or boundary must not leave ownership and escalation pointing to an obsolete arrangement. Dowley proposes agreement, updated ownership and policy, and communication as part of the change; the stack additionally requires that the updated authority be enforced and testable: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|dynamic governance]].
+
 ### 4. Learning and correction
 
 Monitor drift, incidents, exceptions, and changes in models or work. Maintain observability and incident response so unexpected action can be reconstructed, contained, and used for correction. Feed outcomes back into data, evaluation, workflow, and policy rather than treating deployment as completion.
 
+For consequential decisions, retain who decided, the evidence and context available, the assumptions, and the stated rationale. Review both whether execution worked and whether the role, architecture, model, or authority arrangement was appropriate. Preserve useful explanations of policies and past failures rather than treating a larger archive as learning: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 25|decision context]], [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26|correction and double-loop learning]], and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 27|selective institutional memory]].
+
 ### 5. Human judgment and meaning
 
 Identify decisions requiring taste, interpretation, responsibility, development, or affected-party voice. Define escalation and final selection without turning “human in the loop” into ceremonial approval.
+
+Calibrate oversight to novelty, error cost, sensitivity, and the scale of economic or social consequences. Humans retain responsibility for the purposes and authority they establish; naming a responsible person must still be matched with information, intervention capacity, and recourse: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 18|proportional oversight]] and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 23|non-delegable accountability as a design position]].
 
 ## How to apply it
 
@@ -99,6 +111,7 @@ An agent drafting internal research may appear successful at the artifact layer.
 - The Framework does not determine whether automation gains are distributed fairly.
 - Self-reported vendor outcomes can seed evaluation hypotheses but should not define success criteria or verify the vendor's own causal impact.
 - Reusable controls can propagate excessive permissions or stale assumptions across deployments; inheritance needs testing and correction, not just standardization.
+- Recorded rationale is not necessarily a faithful account of a model's causal process. Decision traces need provenance, access boundaries, and review rather than automatic trust.
 
 ## Evidence
 
@@ -114,6 +127,8 @@ An agent drafting internal research may appear successful at the artifact layer.
 - [[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 15|Applied AI Doesn't Work — claim 15]] reports vendor-selected cost, time, revenue, and risk outcomes whose attribution and generalizability remain unverified.
 - [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 12|AI Is Making Systems Thinking More Valuable — claim 12]], [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 13|claim 13]], and [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 14|claim 14]] connect deliberate authority with identity, permissions, runtime constraints, observability, and revocation.
 - [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 7|AI Is Making Systems Thinking More Valuable — claim 7]], [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19|claim 19]], and [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 20|claim 20]] add inherited controls and responsibility matched to effective control; [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23|claim 23]] keeps organizational purpose and multidisciplinary judgment distinct from platform provision.
+
+- [[the-organisation-as-software-evi-ed5cace33a3c#Claim 18|The Organisation as Software — claim 18]] proposes proportional oversight; [[the-organisation-as-software-evi-ed5cace33a3c#Claim 23|claim 23]] retains human responsibility, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|claim 24]] requires governance to follow changing structure. [[the-organisation-as-software-evi-ed5cace33a3c#Claim 25|Claim 25]], [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26|claim 26]], and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 27|claim 27]] add historical decision context, learning about assumptions, and selective institutional memory.
 
 ## Relationships
 

@@ -4,7 +4,7 @@ type: debate
 title: Should AI agents be designed as workers or capabilities?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-07-14
+updated_at: 2026-11-06
 tags: ["ai-agents", "organization-design", "metaphors"]
 relationships:
   - type: supported_by
@@ -19,6 +19,10 @@ evidence:
   - "[[stop-managing-your-ai-workforce-start-allocating-ai-capabilities-evi-5c0ade01553f#Claim 1]]"
   - "[[stop-managing-your-ai-workforce-start-allocating-ai-capabilities-evi-5c0ade01553f#Claim 2]]"
   - "[[the-core-silicon-valley-fallacy-evi-94227778339a#Claim 1]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 2]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 8]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 11]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 23]]"
 ---
 
 # Should AI agents be designed as workers or capabilities?
@@ -34,6 +38,12 @@ The worker metaphor is operationally useful. It gives teams a familiar unit for 
 ## Position B
 
 An agent has no career, consciousness, fatigue, or intrinsic motivation. Calling it a worker makes the role the unit of adoption, focusing attention on staffing questions while leaving workflows, decision rights, and production logic unchanged. Capabilities should be allocated across a redesigned system instead.
+
+## Position C: roles can specify purpose without importing employee attributes
+
+Dowley treats a role as a revisable specification of purpose, capability, interfaces, and authority, separate from the model assigned to it. His reported development process uses bounded researcher, implementer, reviewer, and tester functions rather than requiring one permanent model per job. Role language can therefore support capability-based redesign when it names a changeable organizational function rather than freezing an inherited job: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 2|the reported practice]] and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 11|role and model identity]].
+
+The distinction does not give software a career, social status, or responsibility for consequences. Easier reassignment for an agent is not evidence that human reorganization costs disappear: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 8|the asymmetric costs]] and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 23|retained human accountability]].
 
 ## Additional positions
 
@@ -54,9 +64,13 @@ An agent has no career, consciousness, fatigue, or intrinsic motivation. Calling
 - [[stop-managing-your-ai-workforce-start-allocating-ai-capabilities-evi-5c0ade01553f#Claim 1|Stop managing your AI workforce — claim 1]] shows how co-worker framing fixes the role as the unit; [[stop-managing-your-ai-workforce-start-allocating-ai-capabilities-evi-5c0ade01553f#Claim 2|claim 2]] supplies capability allocation as an alternative.
 - [[the-core-silicon-valley-fallacy-evi-94227778339a#Claim 1|The Core Silicon Valley Fallacy — claim 1]] argues task redistribution preserves old production logic.
 
+- [[the-organisation-as-software-evi-ed5cace33a3c#Claim 2|The Organisation as Software — claim 2]] reports designed, bounded agent roles; [[the-organisation-as-software-evi-ed5cace33a3c#Claim 11|claim 11]] separates durable organizational purpose from model identity. [[the-organisation-as-software-evi-ed5cace33a3c#Claim 8|Claim 8]] distinguishes human social costs, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 23|claim 23]] retains responsibility with people and their organizations.
+
 ## Current assessment
 
 Capability framing is analytically stronger for architecture, but worker language may remain useful at the interface if its limits are explicit. The non-negotiable point is accountability: a metaphor must not allow software to become the bearer of responsibility that belongs to organizations and people.
+
+The word role does not by itself establish the role-first trap. The discriminating question is whether the role freezes an existing human job or specifies a revisable capability-and-authority boundary independent of its current model. Dowley's account supplies the latter possibility, not comparative evidence that role-based designs outperform capability-based ones: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 11|the model-independent role distinction]].
 
 ## Open questions
 

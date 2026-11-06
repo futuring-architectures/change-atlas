@@ -4,7 +4,7 @@ type: concept
 title: Programmable organization
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-07-24
+updated_at: 2026-11-06
 tags:
   - ai-agents
   - organization-design
@@ -22,6 +22,10 @@ evidence:
   - "[[will-we-see-the-first-programmable-organisations-in-2025-evi-b1e3e5042c19#Claim 2]]"
   - "[[the-operating-model-is-the-real-ai-harness-evi-47b5a20b1162#Claim 2]]"
   - "[[the-operating-model-is-the-real-ai-harness-evi-47b5a20b1162#Claim 6]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 8]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 9]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 17]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 31]]"
 ---
 
 # Programmable organization
@@ -35,6 +39,12 @@ The term names a design direction, not an observed mature category. Natural-lang
 ## Provenance
 
 Lee Bryant proposes natural language as an abstraction layer capable of spinning up organizational operations from description. Jan Bosch adds the operational condition that AI-native organizations require durable infrastructure and cannot safely flatten around untrusted agents. Stuart Winter-Tear supplies the inverse view: the harness is where an existing operating model becomes software, joining intelligent-system design to organization design.
+
+## Product and organization can be redesigned together
+
+Dowley extends programmability from executing a workflow to changing the structure that performs it. If software-defined roles, authority, assignments, and model choices can change alongside product architecture, both can enter the same inspect-and-adapt loop. His application of Conway's Law treats the organization as a design variable, not only a constraint inherited by the software: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 9|coupled organizational and product architecture]].
+
+The proposed reduction in change cost is selective. An agent does not have the human career, status, or belonging at stake in reassignment, but operators and affected people still do. Governance, contracts, regulation, customer expectations, and human social systems continue to constrain reconfiguration. Software-defined does not mean wholly programmable or necessarily autonomous: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 8|different costs of role change]], [[the-organisation-as-software-evi-ed5cace33a3c#Claim 17|continuing institutional constraints]], and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 31|social and software-defined together]].
 
 ## Aliases and related terms
 
@@ -59,6 +69,8 @@ Lee Bryant proposes natural language as an abstraction layer capable of spinning
 - [[the-ai-native-organization-what-comes-after-agile-evi-8f8155afb8a1#Claim 2|The AI-native organization — claim 2]] makes earned trust a precondition for structural flattening.
 - [[will-we-see-the-first-programmable-organisations-in-2025-evi-b1e3e5042c19#Claim 1|Will We See the First Programmable Organisations In 2025? — claim 1]] forecasts back-end automation paired with more human front-end work; [[will-we-see-the-first-programmable-organisations-in-2025-evi-b1e3e5042c19#Claim 2|claim 2]] forecasts unbundled and recombined roles.
 - [[the-operating-model-is-the-real-ai-harness-evi-47b5a20b1162#Claim 2|The Operating Model Is the Real AI Harness — claim 2]] identifies coordination, knowledge, decisions, exceptions, and governance as organizational inputs to the harness; [[the-operating-model-is-the-real-ai-harness-evi-47b5a20b1162#Claim 6|claim 6]] makes intelligent-system and organization design interdependent.
+
+- [[the-organisation-as-software-evi-ed5cace33a3c#Claim 8|The Organisation as Software — claim 8]] distinguishes agent-role reconfiguration from human reorganization costs; [[the-organisation-as-software-evi-ed5cace33a3c#Claim 9|claim 9]] proposes coupled adaptation, while [[the-organisation-as-software-evi-ed5cace33a3c#Claim 17|claim 17]] and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 31|claim 31]] preserve institutional and social boundaries.
 
 ## Relationships
 

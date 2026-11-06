@@ -4,7 +4,7 @@ type: framework
 title: Capability-to-architecture loop
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-09-06
+updated_at: 2026-11-06
 tags: ["organization-design", "ai-adoption", "capabilities"]
 relationships:
   - type: operationalizes
@@ -62,6 +62,11 @@ evidence:
   - "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 13]]"
   - "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 14]]"
   - "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 15]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 9]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 11]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]"
+  - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 26]]"
 ---
 
 # Capability-to-architecture loop
@@ -88,13 +93,19 @@ Map goals, workflows, rules, incentives, tools, roles, and decision rights. Dist
 
 Redesign the workflow around the new capability. Decide which tasks combine, disappear, or move; where deterministic software is sufficient; where an agent has adequate examples, evaluability, and bounded consequence; and which decisions require human authority with assembled evidence. Prefer adaptable structures where users possess relevant local knowledge.
 
+Specify a software-mediated role's purpose, capability, authority, and interfaces separately from its assigned model. When product architecture changes, reconsider the organizational roles and relationships needed to build and operate it; also test whether available organizational capability should change the product design. This applies Dowley's coupled-design proposal without assuming that the existing job structure or the current model is the durable unit: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 9|coupled architecture]] and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 11|role and model separation]].
+
 ### 5. Design interfaces and assurance
 
 Build both agent experience and human control: permissions, inspectable state, evaluation, error feedback, escalation, rollback, and accountability. Higher generation throughput increases the need for coherent constraints.
 
+When a role or authority boundary changes, update and communicate the corresponding ownership, escalation, and policy rather than leaving the previous accountability map in place: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|governance that follows structural change]].
+
 ### 6. Sense, learn, and reallocate
 
 Measure system outcomes, not only seats, logins, prompts, or individual speed. Baseline workflow-level cost, time, revenue, risk, quality, and distribution before implementation; prioritize consequential queues and handoffs rather than assuming transaction volume identifies the best target. Map the distribution of proficiency and distinguish work that remains manual, becomes hybrid, or becomes fully automated. When field specialists discover an unknown workflow, record which learning becomes a reusable product primitive and whether each deployment reduces the next one's bespoke burden. Watch which capabilities become bottlenecks, lose value, or become strategically sensitive. For model-dependent businesses, include market scope, UX assumptions, customer adoption, human cognitive load, model substitution, and evaluation reruns in the reallocation decision. Repeat the loop as capability and context change.
+
+After each iteration, distinguish execution correction from a change to the architecture, role, authority allocation, or underlying assumptions. Record which evidence justified changing the product, the organization, both, or neither; frequent reconfiguration is not itself cumulative learning: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 14|the shared feedback loop]] and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26|learning about the governing assumptions]].
 
 ## How to apply it
 
@@ -136,6 +147,8 @@ A support agent can resolve routine tickets. A role-first approach calls it a di
 - [[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 10|Applied AI Doesn't Work — claim 10]] describes one reconciliation redesign; [[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 11|claim 11]] adds executive authority, operator knowledge, and incentives.
 - [[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 13|Applied AI Doesn't Work — claim 13]] adds model-substitution and evaluation costs; [[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 14|claim 14]] argues for combined domain, software, AI, process, and governance capability.
 - [[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 15|Applied AI Doesn't Work — claim 15]] reports large vendor-selected outcome changes that warrant independent verification before generalization.
+
+- [[the-organisation-as-software-evi-ed5cace33a3c#Claim 9|The Organisation as Software — claim 9]] proposes coupled product and organizational adaptation; [[the-organisation-as-software-evi-ed5cace33a3c#Claim 11|claim 11]] separates role from model, [[the-organisation-as-software-evi-ed5cace33a3c#Claim 14|claim 14]] supplies the feedback loop, [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|claim 24]] requires synchronized governance, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26|claim 26]] distinguishes correction from deeper learning.
 
 ## Relationships
 

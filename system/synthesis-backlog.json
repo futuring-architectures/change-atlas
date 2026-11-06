@@ -100,6 +100,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20]] forecasts access and participation rights, and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 27]] imagines more generative plural participation. Neither specifies distributed stewardship in a conventional firm, transferred decision rights, or comparative governance outcomes. Diffused consumption and autonomous activity do not by themselves distribute stewardship."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 23]] retains human and hierarchical accountability, while [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]] requires updated ownership and escalation. Configurable delegation does not establish distributed stewardship, affected-party control, or a comparative transfer of decision power."
         }
       ],
       "resolution_target": null
@@ -804,6 +810,12 @@
           "date": "2026-10-16",
           "outcome": "qualified",
           "note": "Claims 4 and 17 propose removing runtime AI dependence from generated conventional tools to avoid prospective outages, price changes, and response drift. This sharpens the boundary between AI-assisted construction and AI-dependent operation; it does not refute revalidation for products that retain inference or eliminate other services and maintenance dependencies. No dependency audit or comparative recovery test is supplied."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 11]] separates role from model and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 12]] treats model choice as configurable. The essay does not examine unannounced upstream drift, prescribe continuous product revalidation after substitution, or compare recovery outcomes. Intended replaceability does not establish behavioral portability."
         }
       ],
       "resolution_target": null
@@ -1165,7 +1177,9 @@
         "[[fire-ready-aim-evi-070971abc1c7#Claim 8]]",
         "[[fire-ready-aim-evi-070971abc1c7#Claim 9]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 25]]",
-        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 27]]"
+        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 27]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 1]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 20]]"
       ],
       "relevant_collections": [
         "nature-of-the-firm-culture",
@@ -1311,6 +1325,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 11]] discusses a shift toward creative work and [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 17]] predicts more human-attention work. Neither specifies or observes an organizational shift toward orchestration, evaluation, judgment, and exception handling. Economic repricing is distinct from that role trajectory."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "strengthened",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 1]] reports the author setting intent, judging value, architecting, reviewing, and deciding subsequent work, while [[the-organisation-as-software-evi-ed5cace33a3c#Claim 20]] advocates allocating attention to human judgment and relationships. This adds a scoped practitioner account and design rationale, not a representative occupational transition, comparative productivity result, or measured change from the author's earlier role."
         }
       ],
       "resolution_target": null
@@ -1401,6 +1421,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8]] attributes some meaning loss to pre-AI scripting of work and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 10]] separates meaning from paid employment. Neither examines AI substitution for colleagues or its effects on apprenticeship, recognition, and relational learning. These broader accounts should not be treated as evidence for that particular mechanism."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 8]] distinguishes software reassignment from human status and belonging costs, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 19]] values human relationships. Neither examines AI substitution for colleagues or measures apprenticeship, recognition, shared meaning, or relational learning. Recognizing the stakes is not an observed effect of substitution."
         }
       ],
       "resolution_target": null
@@ -2440,6 +2466,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 23]] advocates experimentation, [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 29]] imagines selective application retention, and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 32]] supplies narrative rehearsal. These do not establish bounded reversible probes, explicit evidence-based organizational revision, or comparative adaptation outcomes. Narrative tests are not operational experiments."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]] proposes coupled inspect-and-adapt loops and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26]] distinguishes deeper learning from reconfiguration. The source does not establish bounded reversible probes, recorded stop conditions, or comparative adaptation against one-forecast optimization. Cheap reconfiguration is not proof of reversibility."
         }
       ],
       "resolution_target": null
@@ -2500,7 +2532,9 @@
         "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16]]",
         "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]]",
         "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20]]",
-        "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]]"
+        "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 18]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2621,6 +2655,12 @@
           "date": "2026-11-06",
           "outcome": "strengthened",
           "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20]] places access, command, project freedom, and participation rights alongside cheaper cognitive supply, while [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]] retains constraints on autonomous systems. This strengthens the rationale for governing institutional conditions without discarding access and power. It supplies no tested regime, commoditization measure, viable-exit mechanism, or evidence that market interdependence aligns AI demand with human welfare. Cumulative qualified status is unchanged."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "strengthened",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 18]] calibrates delegation to consequence, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]] requires ownership, escalation, policy, and communication to follow changing roles. This strengthens governance of deployment and institutional use. It does not establish commoditization, effective exit, execution-time enforcement, or comparative governance outcomes; cumulative qualified status is retained."
         }
       ],
       "resolution_target": null
@@ -2712,7 +2752,9 @@
         "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 24]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23]]",
-        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 25]]"
+        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 25]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 9]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -2826,6 +2868,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claims 19, 23, and 25 explicitly move design from task automation toward dependencies, decision rights, authority, and multidisciplinary workflow redesign. This strengthens the redesign mechanism but supplies no implemented comparison with inherited-role insertion or measured organizational performance advantage."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "strengthened",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 9]] treats product and organizational architecture as coupled variables, while [[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]] places roles, authority, responsibilities, and model assignments inside the same evidence-driven loop. This strengthens the redesign mechanism and distinguishes revisable software roles from inherited jobs, but provides no comparative organizational performance advantage."
         }
       ],
       "resolution_target": null
@@ -2873,7 +2921,10 @@
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 2]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 6]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 8]]",
-        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 21]]"
+        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 21]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 10]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 17]]",
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -2963,6 +3014,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claims 2, 6, 8, and 21 connect easier capability creation to multiplying dependencies and make reusable controls and cumulative deployment leverage architectural responses. This strengthens the architecture, assurance, and absorption mechanism beyond component production, but provides no comparative relative-value or deployment-series measurement."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "strengthened",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 10]] separates intent, capability, policy, routing, and execution, [[the-organisation-as-software-evi-ed5cace33a3c#Claim 17]] retains institutional constraints, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]] makes governance track reconfiguration. This strengthens the complementary architecture-and-assurance rationale under easier software-role change, but does not measure faster component generation, relative economic value, or comparative absorption outcomes."
         }
       ],
       "resolution_target": null
@@ -3433,6 +3490,12 @@
           "date": "2026-10-16",
           "outcome": "no_change",
           "note": "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19]] maps owners and [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23]] requires domain context for authority decisions. The source does not compare owned and testable context with documentation volume or demonstrate its compounding organizational asset value under machine-speed production."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 25]] advocates retaining decision context and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 27]] distinguishes useful memory from an archive. These support selective institutional memory, not an owned and testable machine-context implementation or a comparison with documentation volume and asset value."
         }
       ],
       "resolution_target": null
@@ -3518,6 +3581,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 5]] proposes a shared computer-revolution lineage and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 7]] advocates complementary intellectual fields. A longer historical unit and disciplinary complementarity do not specify coordination across differential pace layers or compare integrated transitions with single rollouts."
+        },
+        {
+          "source": "evi-ed5cace33a3c",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 8]] distinguishes software and human change costs and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 17]] retains slower social and institutional constraints. The essay does not specify coordinated technical, institutional, social, and cultural pace layers or compare that integration with a single rollout; coupled product and role redesign is a narrower mechanism."
         }
       ],
       "resolution_target": null
