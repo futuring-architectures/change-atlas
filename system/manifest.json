@@ -4052,6 +4052,23 @@
       "raw_sha256": "96c8aef3b8e4c71bdb14d9af934ff3f948dcd3cc1376c375aed5ed5c3f7c1537",
       "source_url": "https://newsletter.drorpoleg.com/p/ai-doesnt-have-to-replace-you-to",
       "status": "complete"
+    },
+    "raw/web/2026-11-06-cognitive-mercantilism.md": {
+      "affected_wiki": [
+        "wiki/concepts/abundance-relocates-bottlenecks.md",
+        "wiki/concepts/agentic-participants-and-agentic-markets.md",
+        "wiki/concepts/cognitive-mercantilism.md",
+        "wiki/debates/who-captures-the-gains-from-automation.md"
+      ],
+      "canonical_url": "https://contraptions.venkateshrao.com/p/cognitive-mercantilism",
+      "claim_count": 31,
+      "completed_at": "2026-11-06",
+      "evidence_file": "evidence/sources/cognitive-mercantilism-evi-11f803bdf2d2.md",
+      "evidence_id": "evi-11f803bdf2d2",
+      "mode": "steady_state_url",
+      "raw_sha256": "a526026d94eb8809c6e0105c93c3c2ed002158bd391455da31a681b5466e40c5",
+      "source_url": "https://contraptions.venkateshrao.com/p/cognitive-mercantilism",
+      "status": "complete"
     }
   },
   "schema_version": 1

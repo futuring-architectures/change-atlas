@@ -4,7 +4,7 @@ type: concept
 title: Agentic participants and agentic markets
 status: candidate
 created_at: 2026-10-09
-updated_at: 2026-10-16
+updated_at: 2026-11-06
 tags: ["ai-agents", "markets", "coordination", "negotiation"]
 relationships:
   - type: qualifies
@@ -27,6 +27,9 @@ evidence:
   - "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 4]]"
   - "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 5]]"
   - "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 10]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 24]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 25]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]]"
 ---
 
 # Agentic participants and agentic markets
@@ -49,6 +52,12 @@ Patrick Collison supplies a different proposed route to market change: consumer 
 
 The distinction is therefore between mechanisms of change, not economically important and unimportant agents. One-sided participation could change selection and subsequent seller investment while bilateral coordination changes how an individual offer is formed. Collison makes his optimistic effects conditional on agents acting for consumers; neither the institutional alignment nor the predicted market outcomes are established by the post: [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 10|consumer alignment as a condition]].
 
+## Represented demand and autonomous demand
+
+Rao proposes a stronger possibility than either improved selection or bilateral offer formation: an AI system could develop projects and become a source of demand in its own right. That concerns who originates the purpose of an exchange, not how representatives coordinate it. Agents can jointly construct offers while remaining entirely within human principals' objectives: [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 24|artificial demand formation]].
+
+His advocacy of fuller agency is distinct from an observation that such markets exist or that their demand aligns with human welfare. A test would need to establish the source of objectives and purchasing power, delegated or independent authority, responsibility for commitments, and constraints on externalities. The analogy with emancipated labor does not supply these arrangements: [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 25|the normative proposal]] and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26|acknowledged risk constraints]].
+
 ## Provenance
 
 Choudary introduced the distinction in October 2026. The article reports consumer-agent products and Indeed tools on both sides of hiring, while its procurement observatory reports participants rather than agentic markets under this definition. Tools serving both sides are evidence of representation; direct interaction that changes the offer is a separate test.
@@ -70,6 +79,8 @@ Choudary introduced the distinction in October 2026. The article reports consume
 - [[agents-and-their-better-half-evi-f032128a8cc6#Claim 7|Claim 7]], [[agents-and-their-better-half-evi-f032128a8cc6#Claim 8|claim 8]], and [[agents-and-their-better-half-evi-f032128a8cc6#Claim 9|claim 9]] illustrate possible offer discovery in hiring, travel, and procurement.
 - [[agents-and-their-better-half-evi-f032128a8cc6#Claim 11|Claim 11]] supplies the scoped procurement assessment; [[agents-and-their-better-half-evi-f032128a8cc6#Claim 12|claim 12]] supplies the definitions.
 - [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 2|Collison on agents in the economy — claim 2]], [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 3|claim 3]], [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 4|claim 4]], and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 5|claim 5]] predict economically consequential changes from buyer-side selection; [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 10|claim 10]] states the consumer-alignment condition.
+
+- [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 24|Cognitive Mercantilism — claim 24]] proposes autonomous artificial sources of demand; [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 25|claim 25]] advocates fuller agency, while [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26|claim 26]] retains the need for constraints without specifying a tested regime.
 
 ## Relationships
 

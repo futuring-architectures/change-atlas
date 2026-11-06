@@ -4,7 +4,7 @@ type: debate
 title: Who captures the gains from automation?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-10-30
+updated_at: 2026-11-06
 tags:
   - automation
   - distribution
@@ -18,6 +18,8 @@ relationships:
     target: "[[0-50-200-productivity-allocation]]"
   - type: refined_by
     target: "[[bubble-crash-rebuild-map]]"
+  - type: refined_by
+    target: "[[cognitive-mercantilism]]"
 description: "Automation can expand productive capability while distributing ownership, income, agency, deskilling, and hidden labor very unevenly."
 evidence:
   - "[[science-fiction-is-a-luddite-literature-evi-6af64e37687a#Claim 1]]"
@@ -57,6 +59,10 @@ evidence:
   - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9]]"
   - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16]]"
   - "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 26]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 8]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 11]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 12]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20]]"
 ---
 
 # Who captures the gains from automation?
@@ -103,6 +109,8 @@ He predicts better productivity and distributional outcomes, but capability expa
 
 ### Disputed conditions
 
+- Whether access to new cognitive consumption opportunities is distinguished from the income and rights needed to exercise it.
+- Whether additional voluntary effort benefits its participants or primarily increases surplus captured elsewhere.
 - Whether productivity gains are measured at the task, firm, worker, consumer, or societal level.
 - Whether ownership of capital and distribution is treated as fixed or designed.
 - Whether access, ownership of productive means, redistribution of proceeds, and usable decision rights are treated as substitutes or complementary levers.
@@ -138,7 +146,11 @@ He predicts better productivity and distributional outcomes, but capability expa
 - [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 19|Your Job Can Survive AI — claim 19]] reports a historical royalty-funded live-performance arrangement; [[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 20|claim 20]] advocates institutions that convert productive capacity into dependable lives.
 - [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8|Six Gutenberg Revolutions — claim 8]] and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9|claim 9]] locate some labor degradation before AI; [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16|claim 16]] prioritizes institutional control as a causal explanation, and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 26|claim 26]] distinguishes human-supported from machine-subordinated work.
 
+- [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 8|Cognitive Mercantilism — claim 8]] distinguishes consumers from producers of cognition; [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 11|claim 11]] and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 12|claim 12]] join expanded participation with the possibility of capture; [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20|claim 20]] forecasts an access-and-rights political agenda.
+
 ## Current assessment
+
+Rao adds a demand-side distinction: people may benefit as consumers of cognitive services without personally producing equivalent expert labor, and politics may turn toward rights to pursue new projects. This possible agenda goes beyond preserving existing jobs, but does not answer how people finance access when their earnings change. His own argument allows voluntary effort and exploitation to coexist: [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 8|consumption without equivalent production]], [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 11|participation alongside freedom from domination]], [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 12|capture of voluntary effort]], and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20|the political forecast]].
 
 Liu and Palmer's institutional explanation strengthens the case for examining ownership and labor power without making technology causally irrelevant. Their stronger rhetoric that machinery itself does not reduce human power remains contested: inherited institutional weakness, new technical affordances, and deployment choices can interact. Attribution requires comparing them rather than assigning all gains or harms to either the model or its owners: [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16|the institutional-control interpretation]].
 
@@ -154,6 +166,7 @@ Poleg's reported 1948 musicians' agreement offers an institutional analogy: reve
 - How should hidden labor and cultural inputs be recorded and rewarded?
 - Which measures capture retained agency and skill alongside productivity and price?
 - Which purchasing commitments, demonstration programs, and data rights would shift demand from substitution toward new worker capabilities without merely subsidizing existing incumbents?
+- Which income and participation arrangements let people command useful cognition even if they no longer earn by producing the same kinds of cognitive output?
 
 ## Relationships
 
@@ -161,3 +174,4 @@ Poleg's reported 1948 musicians' agreement offers an institutional analogy: reve
 - Refined by [[should-ai-creators-be-paid-for-inputs-or-outputs|Should AI creators be paid for inputs or outputs?]].
 - Refined by the [[0-50-200-productivity-allocation|0–50–200 productivity allocation]], which separates unchanged operations, cost capture, and growth reinvestment.
 - Refined by the [[bubble-crash-rebuild-map|Bubble–crash–rebuild map]], which separates ownership of productive means, redistribution of proceeds, and the distribution of losses during financial correction.
+- Refined by [[cognitive-mercantilism|Cognitive mercantilism]], which makes control of supply, formation of demand, and rights to participate separate political-economic questions.

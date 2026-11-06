@@ -94,6 +94,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 17]] advocates devolved power and collective decision-making, while [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]] proposes local user-controlled AI. Neither specifies a stewardship arrangement in a firm, transferred decision rights, or comparative governance outcomes."
+        },
+        {
+          "source": "evi-11f803bdf2d2",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20]] forecasts access and participation rights, and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 27]] imagines more generative plural participation. Neither specifies distributed stewardship in a conventional firm, transferred decision rights, or comparative governance outcomes. Diffused consumption and autonomous activity do not by themselves distribute stewardship."
         }
       ],
       "resolution_target": null
@@ -1985,6 +1991,12 @@
           "date": "2026-10-16",
           "outcome": "no_change",
           "note": "[[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 2]] and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 5]] concern better buyer decisions and changed rewards among firms. They do not describe bilateral offer formation, organizational boundary change, or economic activity moving from firms to networks."
+        },
+        {
+          "source": "evi-11f803bdf2d2",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 24]] proposes AI-originated demand and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 27]] forecasts a plural cognitive economy. They do not explain or observe economic activity leaving firms for networks, compare coordination costs, or establish organizational boundary change. Autonomous demand formation is distinct from the coordination mechanism in this proposition."
         }
       ],
       "resolution_target": null
@@ -2093,6 +2105,12 @@
           "date": "2026-10-16",
           "outcome": "qualified",
           "note": "Claims 4, 14, 16, and 21 distinguish personally judged fit and intended runtime independence from code inspection and independent repair. The source describes continuous evaluation through use and control over desired changes, qualifying any assumption that all forms of agency necessarily lag generation together. It does not compare rates of creation and evaluation, establish novice capability, or demonstrate durable maintenance and recourse; cumulative qualified status remains appropriate."
+        },
+        {
+          "source": "evi-11f803bdf2d2",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 8]] separates cognitive consumption from equivalent personal production, and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 14]] forecasts wider specialist-like assistance. Neither compares natural-language creation with reliable evaluation or tests ownership, maintenance, and recourse. Access to the product of cognition is not evidence of the user's evaluative or repair capacity."
         }
       ],
       "resolution_target": null
@@ -2480,7 +2498,9 @@
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23]]",
         "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16]]",
-        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]]"
+        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]]",
+        "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20]]",
+        "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2595,6 +2615,12 @@
           "date": "2026-10-30",
           "outcome": "strengthened",
           "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 16]] places concentrated control and institutions at the center of the power question, while [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]] proposes local operation, open weights, and data sovereignty. This strengthens the continuing relevance of ownership and deployment conditions, but establishes neither commoditization nor effective exit or comparative governance outcomes. Cumulative qualified status is retained, and the speakers' stronger institution-only causal framing is not adopted."
+        },
+        {
+          "source": "evi-11f803bdf2d2",
+          "date": "2026-11-06",
+          "outcome": "strengthened",
+          "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20]] places access, command, project freedom, and participation rights alongside cheaper cognitive supply, while [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]] retains constraints on autonomous systems. This strengthens the rationale for governing institutional conditions without discarding access and power. It supplies no tested regime, commoditization measure, viable-exit mechanism, or evidence that market interdependence aligns AI demand with human welfare. Cumulative qualified status is unchanged."
         }
       ],
       "resolution_target": null
@@ -3300,6 +3326,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[your-job-can-survive-ai-your-salary-might-not-evi-b1033f5ecf33#Claim 8]] distinguishes expertise access from livelihood security. It does not show that users lose competence through removed practice or test challenge, verification, and participation. Economic hollowing and cognitive capacity erosion must remain distinct."
+        },
+        {
+          "source": "evi-11f803bdf2d2",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17]] predicts greater voluntary effort, [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18]] reports increased personal willingness, and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 19]] imagines richer cultures of thought. Motivation and assisted ambition are not longitudinal independent-capacity measures and do not test the effects of removed practice or a preservation design. They therefore neither establish nor refute delayed capacity loss."
         }
       ],
       "resolution_target": null
@@ -3525,6 +3557,12 @@
           "date": "2026-10-30",
           "outcome": "strengthened",
           "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8]] interprets pushback as a response to losses of meaning, dignity, and participation that predate AI, and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9]] links it to longer erosion of worker power. This strengthens the value-and-legitimacy mechanism, not a causal test showing resistance after technical objections are resolved. No governance-change outcome is supplied."
+        },
+        {
+          "source": "evi-11f803bdf2d2",
+          "date": "2026-11-06",
+          "outcome": "no_change",
+          "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 29]] interprets some anxiety as status-preserving control, while [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]] acknowledges genuine risk and needed constraints. This offers a competing attribution, not a test of resistance after factual correction or a method for distinguishing legitimate refusal from rent protection. The source supplies no resolved conflict or governance-change outcome."
         }
       ],
       "resolution_target": null

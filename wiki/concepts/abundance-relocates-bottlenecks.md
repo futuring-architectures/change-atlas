@@ -4,7 +4,7 @@ type: concept
 title: Abundance relocates bottlenecks
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-09-12
+updated_at: 2026-11-06
 tags:
   - abundance
   - bottlenecks
@@ -18,6 +18,8 @@ relationships:
     target: "[[intelligence-to-productivity-pathways]]"
   - type: operationalized_by
     target: "[[ai-native-services-adaptation-tests]]"
+  - type: qualifies
+    target: "[[cognitive-mercantilism]]"
 description: "When technology makes one input radically cheaper, constraint does not disappear; it moves toward complementary resources such as attention, trust, integration, oversight, energy, or capital."
 evidence:
   - "[[is-the-business-of-ai-more-like-steel-or-vba-evi-c06cc1dd8220#Claim 2]]"
@@ -39,6 +41,9 @@ evidence:
   - "[[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 6]]"
   - "[[fire-ready-aim-evi-070971abc1c7#Claim 8]]"
   - "[[fire-ready-aim-evi-070971abc1c7#Claim 9]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 15]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17]]"
+  - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18]]"
 ---
 
 # Abundance relocates bottlenecks
@@ -50,6 +55,12 @@ Radically cheaper production expands possible use cases, but it rarely makes an 
 ## Provenance
 
 Byrne Hobart supplies the general economic rule that radically cheaper products generate unexpectedly abundant uses. James Vincent describes machine-scale content challenging human curation. The MenuGen case shows code production becoming easier while deployment integration remains difficult. Ricky Ho’s enterprise claim shifts optimization from maximum intelligence toward intelligence per dollar. Sidu Ponnappa applies the mechanism to AI-native services: improved models can widen the economically viable work frontier while shifting constraint toward UX, adoption, cognitive load, and human judgment. Konstantine Buhler adds an explicitly Jevons-style forecast for machine cognition: lower prices may unlock large latent demand, but the claim forecasts demand for thinking rather than demonstrated useful outcomes. Hiten Shah identifies a related validation and selection shift: hypotheses, code, and research can arrive faster than physical tests, organizational confidence, and human absorption.
+
+## Demand can change with capability
+
+Rao adds that cheaper cognition can change the projects people want to attempt, not merely increase consumption of an unchanged menu. His cognitive industrious revolution predicts that higher returns on attention could elicit more voluntary human effort. That is a demand-formation hypothesis, distinct from evidence that delivered services are useful or affordable: [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 15|new desires and projects]] and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17|the effort forecast]].
+
+His report of greater willingness to work is one person's experience, not a population measure of freed attention or increased capability. Expanding desire and remaining bottlenecks can coexist: purchasing power, verification, access, and actuation still determine which ambitions become effective demand and valuable outcomes: [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18|the personal observation]].
 
 ## Aliases and related terms
 
@@ -79,9 +90,12 @@ Byrne Hobart supplies the general economic rule that radically cheaper products 
 - [[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 6|The Cognitive Revolution — claim 6]] predicts a Jevons-style expansion of machine cognition while leaving adoption, verification, trust, actuation, purchasing power, and the value of the resulting decisions as complementary constraints.
 - [[fire-ready-aim-evi-070971abc1c7#Claim 8|Fire, Ready, Aim — claim 8]] identifies validation and confidence as constraints when scientific hypotheses, code, and research become abundant; [[fire-ready-aim-evi-070971abc1c7#Claim 9|claim 9]] relocates work toward selection, measurement, and expertise while leaving the bottleneck's prevalence unmeasured.
 
+- [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 15|Cognitive Mercantilism — claim 15]] makes desired projects endogenous to capability and cost; [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17|claim 17]] forecasts increased voluntary effort, while [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18|claim 18]] supplies only the author's self-report of increased willingness.
+
 ## Relationships
 
 - [[attention-is-the-scarce-layer|Attention is the scarce layer]] exemplifies bottleneck relocation in content and information systems.
 - [[seo-optimization-degraded-search-usefulness|The SEO degradation Signal]] exemplifies selection quality becoming the bottleneck.
 - Operationalized by [[intelligence-to-productivity-pathways|Intelligence-to-productivity pathways]], which maps measurement, replication, tacit knowledge, complex patterns, and the conversion layer separately.
 - Operationalized in a narrow enterprise-services context by the [[ai-native-services-adaptation-tests|AI-native services adaptation tests]].
+- Qualifies [[cognitive-mercantilism|Cognitive mercantilism]] by keeping expandable desire distinct from financed demand, reliable consumption, and feasible action.

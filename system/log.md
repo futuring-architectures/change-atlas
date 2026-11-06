@@ -383,3 +383,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-10-30-six-gutenberg-revolutions-in-a-row.md` as `evidence/sources/six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7.md` with 37 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
+
+## [2026-11-06] evidence | Ingest Cognitive Mercantilism
+
+- Captured and finalized `raw/web/2026-11-06-cognitive-mercantilism.md` as `evidence/sources/cognitive-mercantilism-evi-11f803bdf2d2.md` with 31 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
