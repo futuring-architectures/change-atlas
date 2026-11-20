@@ -4103,6 +4103,23 @@
       "source_url": "https://shanedowley.substack.com/p/the-organisation-as-software?r=1dla9",
       "status": "complete"
     },
+    "raw/web/2026-11-20-built-to-be-bypassed.md": {
+      "affected_wiki": [
+        "wiki/concepts/agent-experience.md",
+        "wiki/frameworks/ai-native-organizational-trust-stack.md",
+        "wiki/debates/will-cheaper-software-commoditize-advantage-or-deepen-scale-moats.md",
+        "wiki/questions/how-should-firms-measure-value-when-software-is-easy-to-replace.md"
+      ],
+      "canonical_url": "https://craighepburn.substack.com/p/built-to-be-bypassed",
+      "claim_count": 30,
+      "completed_at": "2026-11-20",
+      "evidence_file": "evidence/sources/built-to-be-bypassed-evi-c25f7c4ac8eb.md",
+      "evidence_id": "evi-c25f7c4ac8eb",
+      "mode": "steady_state_url",
+      "raw_sha256": "14ba2e87ed2ccdd80bc2c9ba14610b493b77f14c6b3cfcb59bf3a00aec5ce4a2",
+      "source_url": "https://craighepburn.substack.com/p/built-to-be-bypassed",
+      "status": "complete"
+    },
     "raw/web/2026-11-20-thorsten-ball-thorstenball-on-x.md": {
       "affected_wiki": [
         "wiki/concepts/verification-is-the-scarce-layer.md",

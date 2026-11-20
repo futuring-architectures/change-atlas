@@ -4,7 +4,7 @@ type: debate
 title: Will cheaper software commoditize advantage or deepen scale moats?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-11-06
+updated_at: 2026-11-20
 tags:
   - software-economics
   - moats
@@ -33,6 +33,14 @@ evidence:
   - "[[software-finds-its-natural-size-evi-a2e437916796#Claim 3]]"
   - "[[software-finds-its-natural-size-evi-a2e437916796#Claim 4]]"
   - "[[software-finds-its-natural-size-evi-a2e437916796#Claim 7]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 13]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 18]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 20]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 24]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 26]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 27]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 30]]"
 ---
 
 # Will cheaper software commoditize advantage or deepen scale moats?
@@ -62,6 +70,14 @@ When AI makes software and model output cheaper, does value disperse through com
 
 ## Sources of disagreement
 
+### Interface bypass versus cheaper production
+
+Hepburn adds a mechanism that does not require recreating the application: agents may use its underlying capabilities while bypassing its usual human interface. Records, rules, interaction, interpretation, and execution can separate, making interface differentiation less valuable while preserving trusted specialist operations. This is a conditional architectural and economic thesis, not evidence that applications are already redundant: [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 30|functional unbundling]] and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 13|uneven capability value]].
+
+An incumbent exposing capabilities could gain demand while losing some control of its customer relationship and pricing. AI platforms could gain routing power, but established vendors could also adapt as trusted capability providers; Hepburn expects mixed futures rather than one winner. A new entrant offering one exceptional capability still needs distribution or difficult-to-replicate value: [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 26|the incumbent access bargain]], [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 18|the platform-front-door scenario]], [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 20|the adapting-incumbent scenario]], [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 24|coexisting futures]], and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 27|the narrow-capability entry model]].
+
+Open technical standards do not decide the distribution of rents. A vendor can support the same protocol while controlling permission, scope, and price, so interoperability must be distinguished from commercial access and customer bargaining power: [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16|protocol openness versus commercial control]].
+
 ### Cheaper buyer research versus cheaper production
 
 Collison adds a demand-side mechanism: if personal agents make thorough comparison cheap, improving product quality may pay better relative to distribution and habitual brand choice. Information about quality then becomes a complement to cheap intelligence during purchasing, not only data for training models. This is a forecast about consumer markets generally, not evidence that software production costs or SaaS defensibility have already changed: [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 5|the product-quality forecast]] and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 6|quality information as a complement]].
@@ -80,6 +96,8 @@ The forecast does not settle who controls discovery. Collison expects demand rou
 - Whether buyer agents represent consumer preferences or reproduce paid-placement and affiliate incentives.
 - Whether success means venture-scale returns, a sustainable small business, or a useful tool supported through some other arrangement.
 - Whether cheaper entry lowers the revenue needed for viability without removing the costs of discovery, reliable operation, maintenance, and founder compensation.
+- Whether customers bypass the interface while retaining or increasing use of the same provider's capabilities.
+- Who controls agent routing and contractual access, even when services share an open protocol.
 
 ## Evidence
 
@@ -94,6 +112,8 @@ The forecast does not settle who controls discovery. Collison expects demand rou
 - [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 8|Collison on agents in the economy — claim 8]], [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 9|claim 9]], and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 10|claim 10]] preserve the routing, allocation, and alignment uncertainties.
 
 - [[software-finds-its-natural-size-evi-a2e437916796#Claim 2|Software Finds Its Natural Size — claim 2]] preserves large-audience professional software; [[software-finds-its-natural-size-evi-a2e437916796#Claim 3|claim 3]] advocates matching ambition to audience, [[software-finds-its-natural-size-evi-a2e437916796#Claim 4|claim 4]] suggests earlier niche viability, and [[software-finds-its-natural-size-evi-a2e437916796#Claim 7|claim 7]] forecasts financing diversity rather than the end of venture capital.
+- [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 30|Built to Be Bypassed — claim 30]] separates software functions; [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 13|claim 13]] forecasts uneven capability value, and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16|claim 16]] preserves commercial control beneath protocol openness.
+- [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 18|Built to Be Bypassed — claim 18]] supplies the platform-front-door scenario; [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 20|claim 20]] supplies incumbent adaptation, and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 24|claim 24]] explicitly allows coexistence. [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 26|Claim 26]] names the incumbent trade-off, while [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 27|claim 27]] conditions new entry on distribution and differentiation.
 
 ## Current assessment
 
@@ -103,6 +123,8 @@ Lower-cost buyer research could improve the payoff from genuine quality without 
 
 Lower production costs could also reduce the revenue needed to sustain a small product. That possibility concerns the viability threshold, not proof of defensibility, durable founder income, or dispersed infrastructure ownership. A small business that does not meet venture-return expectations is not therefore a failed business, just as a quickly built prototype is not therefore a viable one: [[software-finds-its-natural-size-evi-a2e437916796#Claim 3|different scales of success]] and [[software-finds-its-natural-size-evi-a2e437916796#Claim 4|conditional niche viability]].
 
+Interface activity, capability demand, customer-relationship ownership, and rent capture may move differently. Hepburn's access bargain makes all four worth tracking rather than treating fewer logins as evidence of software commoditization or broader connectivity as evidence of dispersed market power: [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 26|the conditional demand-and-control trade-off]]. No comparative outcome in the essay settles that bargain.
+
 ## Open questions
 
 - Which complements remain scarce after code generation becomes abundant?
@@ -110,6 +132,7 @@ Lower production costs could also reduce the revenue needed to sustain a small p
 - How quickly do cost reductions translate into lower prices rather than higher margins?
 - Do agents redirect company investment from placement toward measurable quality, and who controls the evidence and ranking criteria they use?
 - Which niche products remain viable after counting acquisition, infrastructure, support, maintenance, and adequate founder pay, and how does their financing affect required growth?
+- When agent access expands, do underlying vendors gain profitable capability demand, become interchangeable suppliers, or capture new access rents—and how does that differ from interface activity?
 
 ## Relationships
 

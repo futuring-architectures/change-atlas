@@ -731,6 +731,12 @@
           "date": "2026-10-30",
           "outcome": "no_change",
           "note": "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 25]] advocates user control and [[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 33]] imagines reflective extended cognition. Neither compares inference-first with other interfaces or tests visible agency over memory, prediction, and action. Local hosting and cognitive reflection do not establish interface control."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 3]] forecasts optional application interfaces and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 18]] imagines AI platforms becoming the front door to work. Neither compares inference-first interaction with other interfaces or tests visible user control over memory, prediction, and action. Interface bypass does not itself establish the proposition's agency effect."
         }
       ],
       "resolution_target": null
@@ -1602,6 +1608,12 @@
           "date": "2026-10-16",
           "outcome": "no_change",
           "note": "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 10]] specifies a personal app and [[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 22]] recommends requesting changes to tools and agents. Neither establishes natural language as a control surface for organizational workflow execution. Personal code generation is narrower than the proposition."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 6]] illustrates a natural-language profitability question coordinating several business systems, but it is explicitly hypothetical. It adds neither a demonstrated organizational control surface nor measured execution, exception handling, or authority enforcement. The scenario does not establish adoption of the proposition."
         }
       ],
       "resolution_target": null
@@ -1831,6 +1843,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 4]] links potential niche viability to cheaper creation and [[software-finds-its-natural-size-evi-a2e437916796#Claim 7]] forecasts financing plurality. Neither supplies agent-mediated discovery, occasional-use demand, or evidence about control of an agent routing layer. Cheaper building and cheaper discovery are separate mechanisms."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 27]] proposes a discoverable single-capability business and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 18]] forecasts platform routing power. The essay supplies no occasional-use niche-tool economics, demand, discovery costs, retention, or observed concentration. It identifies an adjacent opportunity and risk without testing the proposition's specific economic mechanism."
         }
       ],
       "resolution_target": null
@@ -2053,6 +2071,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 24]] proposes AI-originated demand and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 27]] forecasts a plural cognitive economy. They do not explain or observe economic activity leaving firms for networks, compare coordination costs, or establish organizational boundary change. Autonomous demand formation is distinct from the coordination mechanism in this proposition."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 6]] imagines cross-system work and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 30]] separates software functions. Neither observes economic activity leaving firms for networks, measures coordination costs, or changes an organizational boundary. Unbundling interfaces and capabilities is not itself evidence of a firm-to-network transition."
         }
       ],
       "resolution_target": null
@@ -2312,6 +2336,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4]] adds an informal report of overloaded pull-request review under unchanged processes. [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]] and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]] treat assurance capacity as something to redesign rather than a fixed supply of human diff reading. This strengthens the bottleneck mechanism and specifies possible responses, but supplies no measured rate limit, causal attribution, representative prevalence, or efficacy result for the proposed instruments."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 9]] requires grounding beyond the model and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]] retains reconciliation and evaluation costs for owned context. These establish verification responsibilities, not evidence that verification capacity is rate-limiting or growing more slowly than generation. No review queue, time budget, or organizational throughput comparison is supplied."
         }
       ],
       "resolution_target": null
@@ -2591,7 +2621,10 @@
         "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 20]]",
         "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]]",
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 18]]",
-        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]"
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2718,6 +2751,12 @@
           "date": "2026-11-06",
           "outcome": "strengthened",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 18]] calibrates delegation to consequence, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]] requires ownership, escalation, policy, and communication to follow changing roles. This strengthens governance of deployment and institutional use. It does not establish commoditization, effective exit, execution-time enforcement, or comparative governance outcomes; cumulative qualified status is retained."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "qualified",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]] requires deliberate trust, action, inspection, and reversal decisions, while [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]] separates protocol openness from paid or restricted access and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]] makes owned-context independence conditional on contracts and maintenance. This reinforces governing deployment without treating access, ownership, or exit as solved. No model-commoditization measure, tested regime, or comparative governance outcome is supplied; cumulative qualified status remains appropriate."
         }
       ],
       "resolution_target": null
@@ -2940,6 +2979,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 3]] proposes lifecycle-wide agent capabilities, [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]] redesigns assurance from its objective, and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]] rejects faster inherited tickets as the limit of ambition. This strengthens the workflow-redesign rationale, not a completed redesign, a specified decision-right allocation, or a comparative organizational performance advantage."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 6]] imagines cross-application workflow coordination and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 8]] proposes governed organizational context. The essay does not describe a completed workflow and decision-right redesign or compare it with inserting agents into inherited roles. The architectural scenario leaves the proposition's performance claim untested."
         }
       ],
       "resolution_target": null
@@ -3095,6 +3140,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6]] proposes agents building peripheral tools, while [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]] and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]] make assurance an explicit design space beyond production-code generation. This strengthens the complementary assurance rationale and allows its capacity to change too, but does not measure relative architectural value, institutional absorption, or comparative reliability and total cost."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 8]] specifies context architecture and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 20]] forecasts durable specialist capability value. These concern agent access and functional unbundling, not faster component generation or its effect on the relative value of architecture, assurance, and institutional absorption. The complements remain relevant, but the source does not test the proposition's cost-change mechanism."
         }
       ],
       "resolution_target": null
@@ -3136,7 +3187,10 @@
         "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 11]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 13]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19]]",
-        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 20]]"
+        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 20]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 7]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3226,6 +3280,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]] proposes debugging environments with broad agent inspection support, but does not specify human inspection rights, refusal, recourse, or an observed performance–agency trade-off. Agent access to state is not itself evidence that human agency is preserved or reduced."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 7]] separates access, context, and authority; [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]] requires explicit trust, action, inspection, and reversal decisions. [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]] also retains contractual control beneath protocol openness. This strengthens the design rationale for human inspection and intervention within agent-compatible systems, but supplies no comparative machine-performance or human-agency outcome and no tested reversal mechanism."
         }
       ],
       "resolution_target": null
@@ -3494,7 +3554,10 @@
         "[[to-fde-or-not-to-fde-evi-efcf1dd5486b#Claim 2]]",
         "[[to-fde-or-not-to-fde-evi-efcf1dd5486b#Claim 10]]",
         "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 7]]",
-        "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 10]]"
+        "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 10]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 10]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 11]]",
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]]"
       ],
       "relevant_collections": [
         "how-we-learn-transitions"
@@ -3577,6 +3640,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 25]] advocates retaining decision context and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 27]] distinguishes useful memory from an archive. These support selective institutional memory, not an owned and testable machine-context implementation or a comparison with documentation volume and asset value."
+        },
+        {
+          "source": "evi-c25f7c4ac8eb",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 10]] reports an in-development fact layer with named ownership, sources, versioning, and approval rules; [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 11]] proposes checking the information and authority current at action time. [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]] treats governed context as an owned asset while retaining maintenance and contractual constraints. This strengthens owned and testable context as a design mechanism, not an independently verified implementation, documentation-volume comparison, machine-speed causal result, or measured asset advantage. The author's relationship with NOAN limits source independence."
         }
       ],
       "resolution_target": null

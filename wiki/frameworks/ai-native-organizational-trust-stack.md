@@ -4,7 +4,7 @@ type: framework
 title: AI-native organizational trust stack
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-11-06
+updated_at: 2026-11-20
 tags:
   - ai-agents
   - organizational-trust
@@ -48,6 +48,13 @@ evidence:
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 25]]"
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 26]]"
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 27]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 7]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 8]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 9]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 10]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 11]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 12]]"
+  - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]]"
 ---
 
 # AI-native organizational trust stack
@@ -61,6 +68,10 @@ Use this Framework before flattening roles or granting agents broader autonomy. 
 ### 1. Data and context
 
 Define which information the system may use, how it remains current, whose knowledge is missing, and how provenance and permissions are preserved. Without adequate context, fluent output can still be organizationally wrong.
+
+Separate the record retrieved, the context that governs its meaning, and authority to act on it. Hepburn's company-brain proposal connects authoritative records, institutional memory, definitions, decision history, permissions, and justification checks without making the model a source of truth or requiring one central database. Financial answers still need reconciliation to ledgers and entitlements to agreements: [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 7|records, context, and authority]], [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 8|the proposed context architecture]], and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 9|grounding beyond the model]].
+
+For facts the organization is prepared to stand behind, specify the current approved version, accountable owner, supporting sources, update history, and rules separating agent proposals from authoritative changes. Hepburn reports NOAN developing such a shared fact layer and discloses working with the company; this is an implementation hypothesis, not independent evidence of effectiveness: [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 10|the reported fact-layer design]]. Approval must remain contestable and testable rather than becoming a substitute for correctness.
 
 ### 2. Evaluation
 
@@ -81,6 +92,8 @@ Keep the authority map current as the structure changes. A new role, model assig
 Monitor drift, incidents, exceptions, and changes in models or work. Maintain observability and incident response so unexpected action can be reconstructed, contained, and used for correction. Feed outcomes back into data, evaluation, workflow, and policy rather than treating deployment as completion.
 
 For consequential decisions, retain who decided, the evidence and context available, the assumptions, and the stated rationale. Review both whether execution worked and whether the role, architecture, model, or authority arrangement was appropriate. Preserve useful explanations of policies and past failures rather than treating a larger archive as learning: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 25|decision context]], [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26|correction and double-loop learning]], and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 27|selective institutional memory]].
+
+Retain the version of approved information and the authorization that applied when an agent acted, not merely the latest state. Hepburn's traceability proposal makes that temporal requirement explicit; protected records can help establish integrity but cannot prove the original information was correct: [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 11|reconstructing the basis of action]] and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 12|integrity versus factual correctness]].
 
 ### 5. Human judgment and meaning
 
@@ -112,6 +125,7 @@ An agent drafting internal research may appear successful at the artifact layer.
 - Self-reported vendor outcomes can seed evaluation hypotheses but should not define success criteria or verify the vendor's own causal impact.
 - Reusable controls can propagate excessive permissions or stale assumptions across deployments; inheritance needs testing and correction, not just standardization.
 - Recorded rationale is not necessarily a faithful account of a model's causal process. Decision traces need provenance, access boundaries, and review rather than automatic trust.
+- Owning a context or orchestration layer does not guarantee independence: application and model switching still depend on access rights and contracts, while reconciliation, permissions, evaluation, and maintenance impose continuing costs. Hepburn poses this as a conditional scenario, particularly cautioning smaller firms: [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19|the responsibilities of owned context]].
 
 ## Evidence
 
@@ -129,6 +143,8 @@ An agent drafting internal research may appear successful at the artifact layer.
 - [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 7|AI Is Making Systems Thinking More Valuable — claim 7]], [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19|claim 19]], and [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 20|claim 20]] add inherited controls and responsibility matched to effective control; [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23|claim 23]] keeps organizational purpose and multidisciplinary judgment distinct from platform provision.
 
 - [[the-organisation-as-software-evi-ed5cace33a3c#Claim 18|The Organisation as Software — claim 18]] proposes proportional oversight; [[the-organisation-as-software-evi-ed5cace33a3c#Claim 23|claim 23]] retains human responsibility, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|claim 24]] requires governance to follow changing structure. [[the-organisation-as-software-evi-ed5cace33a3c#Claim 25|Claim 25]], [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26|claim 26]], and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 27|claim 27]] add historical decision context, learning about assumptions, and selective institutional memory.
+- [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 7|Built to Be Bypassed — claim 7]] separates records, context, and authority; [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 8|claim 8]] proposes governed connections rather than one central brain, and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 9|claim 9]] grounds answers outside the model.
+- [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 10|Built to Be Bypassed — claim 10]] reports NOAN's in-development owned and versioned fact layer; [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 11|claim 11]] specifies historical decision traces, [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 12|claim 12]] limits what record integrity proves, and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19|claim 19]] retains the costs and contractual conditions of independence.
 
 ## Relationships
 

@@ -403,3 +403,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-11-20-thorsten-ball-thorstenball-on-x.md` as `evidence/sources/thorsten-ball-thorstenball-on-x-evi-aadd25aa2934.md` with 9 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 3 Wiki page(s) cite the resulting Evidence.
+
+## [2026-11-20] evidence | Ingest Built to Be Bypassed
+
+- Captured and finalized `raw/web/2026-11-20-built-to-be-bypassed.md` as `evidence/sources/built-to-be-bypassed-evi-c25f7c4ac8eb.md` with 30 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
