@@ -408,3 +408,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-11-20-built-to-be-bypassed.md` as `evidence/sources/built-to-be-bypassed-evi-c25f7c4ac8eb.md` with 30 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
+
+## [2026-11-20] evidence | Ingest How AI-Native Companies Turn Every Employee into an Intrapreneur
+
+- Captured and finalized `raw/web/2026-11-20-how-ai-native-companies-turn-every-employee-into-an-intrapreneur.md` as `evidence/sources/how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374.md` with 35 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.

@@ -1185,7 +1185,9 @@
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 25]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 27]]",
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 1]]",
-        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 20]]"
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 20]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 2]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 32]]"
       ],
       "relevant_collections": [
         "nature-of-the-firm-culture",
@@ -1343,6 +1345,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 3]] advocates agents across the development lifecycle and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]] criticizes merely accelerating inherited tickets. Neither observes a changed human role, allocation of responsibility, or occupational transition toward orchestration and exception handling. A wider proposed agent scope does not establish the corresponding human-role trajectory."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 2]] interprets work as moving toward framing and objectives, while [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 32]] proposes coaching, experiment allocation, and internal agent-product stewardship roles. This strengthens the proposed evaluation-and-coordination trajectory, not an observed occupational transition, employment prevalence, wage result, or demonstrated replacement of conventional managers."
         }
       ],
       "resolution_target": null
@@ -1463,7 +1471,10 @@
         "[[fire-ready-aim-evi-070971abc1c7#Claim 9]]",
         "[[fire-ready-aim-evi-070971abc1c7#Claim 11]]",
         "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 7]]",
-        "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 15]]"
+        "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 15]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]"
       ],
       "relevant_collections": [
         "power-to-creators-gameplay",
@@ -1536,6 +1547,12 @@
           "date": "2026-10-09",
           "outcome": "strengthened",
           "note": "The source reports technically cheap products coexisting with resistance to contrary evidence and identifies judgment about customers and problems as the startup bottleneck. It strengthens the judgment mechanism in one classroom cohort, while distinguishing attachment to an idea from warranted collective commitment and providing no representative organizational constraint comparison."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]] locates recipient sensemaking work behind polished output, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]] explicitly contrasts abundant exploration with collective interpretation and commitment. [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] proposes an assumption-to-decision connection. This strengthens the bottleneck mechanism, not measured relative capacities, a representative prevalence estimate, or demonstrated effectiveness of the proposed gate."
         }
       ],
       "resolution_target": null
@@ -2234,7 +2251,9 @@
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 9]]",
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4]]",
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]",
-        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]"
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2342,6 +2361,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 9]] requires grounding beyond the model and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]] retains reconciliation and evaluation costs for owned context. These establish verification responsibilities, not evidence that verification capacity is rate-limiting or growing more slowly than generation. No review queue, time budget, or organizational throughput comparison is supplied."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]] describes evaluation work transferred to recipients, while [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]] argues that evaluation and coordination fail to keep pace with exploration. This strengthens a broad evaluative-capacity mechanism, not a measured factual-verification rate limit, queue, or organizational throughput comparison. The claimed bottleneck remains an interpretation rather than a proven dominant constraint."
         }
       ],
       "resolution_target": null
@@ -2486,7 +2511,10 @@
         "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 7]]",
         "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 13]]",
         "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 14]]",
-        "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 14]]"
+        "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 14]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 28]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 29]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2559,6 +2587,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 5]] proposes lower sunk costs and earlier feasibility learning, while [[software-finds-its-natural-size-evi-a2e437916796#Claim 6]] predicts the end of expensive unwanted products. The essay supplies no bounded reversible probe design, explicit revision record, or comparative organizational adaptation. Cheap prototypes do not make commitments reversible or demand validated."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 28]] caps affordable losses and uses surprises; [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 29]] marks stopping or commitment, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] feeds tested assumptions back into planning. This strengthens the probe-and-revision design, not a comparative adaptation result. Affordable sponsor loss is not necessarily reversibility or acceptable risk for others."
         }
       ],
       "resolution_target": null
@@ -2794,6 +2828,12 @@
           "date": "2026-07-14",
           "outcome": "no_change",
           "note": "The collection critiques one-size-fits-all chatbot behavior but adds no shared AI surface, comparative sensemaking practice, or collective-reality outcome."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34]] proposes shared decision continuity and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 35]] describes Afoot's pre-launch capture-and-confirmation product. Neither compares shared AI surfaces with one-person, one-model histories or measures collective sensemaking. A shared decision record is not itself evidence for the proposition's comparative interface effect."
         }
       ],
       "resolution_target": null
@@ -2853,7 +2893,11 @@
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]]",
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 3]]",
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]",
-        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]]"
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 1]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 3]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 26]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 31]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -2985,6 +3029,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 6]] imagines cross-application workflow coordination and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 8]] proposes governed organizational context. The essay does not describe a completed workflow and decision-right redesign or compare it with inserting agents into inherited roles. The architectural scenario leaves the proposition's performance claim untested."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 1]] reports decentralized decisions and changed success criteria; [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 3]] reports an industry-adjusted return association favoring work-and-talent redesign. [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 26]] and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 31]] propose the network and managerial response. This strengthens the mechanism and adds a secondary comparative association, but the primary studies were not independently checked and do not isolate decision-right redesign or establish causal outperformance."
         }
       ],
       "resolution_target": null
@@ -3038,7 +3088,10 @@
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]",
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6]]",
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]",
-        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]"
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3146,6 +3199,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 8]] specifies context architecture and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 20]] forecasts durable specialist capability value. These concern agent access and functional unbundling, not faster component generation or its effect on the relative value of architecture, assurance, and institutional absorption. The complements remain relevant, but the source does not test the proposition's cost-change mechanism."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]] connects cheap finished-looking output to downstream interpretation, [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]] identifies lagging collective evaluation, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] designs a connection to operations. This strengthens institutional absorption as a complement to faster production, not a measured increase in relative architectural value or a tested benefit from the proposed governance loop."
         }
       ],
       "resolution_target": null
@@ -3400,6 +3459,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claims 21 and 22 pair a cumulative deployment test with the requirement to maintain human capabilities that can weaken behind good current performance. This strengthens renewal and reusable capacity as distinct from deployment volume, but supplies no validated renewal measure or comparative long-run organizational outcome."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 6]] reports turnover intentions and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 26]] proposes connecting exploration with operations. Neither specifies a renewal-capacity measure, capability replenishment pathway, or comparative long-run preservation outcome. Retaining exploratory participation is distinct from demonstrating renewed human or institutional capacity."
         }
       ],
       "resolution_target": null
@@ -3557,7 +3622,10 @@
         "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 10]]",
         "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 10]]",
         "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 11]]",
-        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]]"
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 33]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34]]"
       ],
       "relevant_collections": [
         "how-we-learn-transitions"
@@ -3646,6 +3714,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 10]] reports an in-development fact layer with named ownership, sources, versioning, and approval rules; [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 11]] proposes checking the information and authority current at action time. [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]] treats governed context as an owned asset while retaining maintenance and contractual constraints. This strengthens owned and testable context as a design mechanism, not an independently verified implementation, documentation-volume comparison, machine-speed causal result, or measured asset advantage. The author's relationship with NOAN limits source independence."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] makes shared assumptions testable, [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 33]] explains why buried decisions can leave later work using invalidated beliefs, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34]] records who decided and whether the decision held. This strengthens testable organizational context over disconnected output, while leaving formal ownership rights, documentation-volume comparison, and measured asset value unresolved. The author's forthcoming product is not an independent effectiveness test."
         }
       ],
       "resolution_target": null
@@ -3814,7 +3888,10 @@
         "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 12]]",
         "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 14]]",
         "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 23]]",
-        "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 24]]"
+        "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 24]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 1]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]]",
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]"
       ],
       "relevant_collections": [
         "how-we-learn-transitions"
@@ -3879,6 +3956,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]] asks for evidence supporting correctness and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]] proposes new assurance representations. These address how to check a change rather than diagnose artifact production as a proxy for human understanding or retention. No learning rubric, judgment assessment, or validated system-outcome measure is supplied."
+        },
+        {
+          "source": "evi-4d699a454374",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 1]] reports judgment-quality rather than activity-volume criteria, [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]] separates polished output from usable decision context, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] asks which belief a probe tested and whether action follows. This strengthens the evaluation principle, not a validated judgment rubric, retained-understanding measure, or causal system-outcome comparison. The reported survey criteria were not independently checked."
         }
       ],
       "resolution_target": null

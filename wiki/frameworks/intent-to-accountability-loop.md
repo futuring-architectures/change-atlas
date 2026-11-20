@@ -4,7 +4,7 @@ type: framework
 title: Intent-to-accountability loop
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-08-24
+updated_at: 2026-11-20
 tags: ["ai-workflow", "verification", "accountability"]
 relationships:
   - type: operationalizes
@@ -31,6 +31,11 @@ evidence:
   - "[[being-wrong-is-still-one-of-the-best-mechanisms-by-which-you-become-less-wrong-evi-48605f3d89a8#Claim 3]]"
   - "[[being-wrong-is-still-one-of-the-best-mechanisms-by-which-you-become-less-wrong-evi-48605f3d89a8#Claim 4]]"
   - "[[being-wrong-is-still-one-of-the-best-mechanisms-by-which-you-become-less-wrong-evi-48605f3d89a8#Claim 6]]"
+  - "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 29]]"
+  - "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]"
+  - "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 33]]"
+  - "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34]]"
+  - "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 35]]"
 ---
 
 # Intent-to-accountability loop
@@ -52,6 +57,10 @@ Use this Framework when a person or team directs an AI system to produce work th
 
 The output and reconciliation record of each cycle become context for the next. Discovery during verification, integration, or consequence can force reframing.
 
+At organizational scale, connect the exploratory loop to a deliberate decision: continue investigating, stop, or hand a sufficiently supported change to operational owners. Meyer proposes this gate as a connection between shared assumptions, bounded probes, judgment, and planning—not as a demand that an uncertain idea prove a complete business case before exploration: [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 29|the transition decision]] and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30|the proposed governance loop]].
+
+The result must travel beyond the meeting. Retain who decided, what was committed or stopped, which assumption changed, and whether the decision held; ensure subsequent work uses that revised context. Meyer identifies decisions dissolving into notes or narrow conversations as a mechanism for disconnected experiments repeating invalidated beliefs: [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 33|the propagation failure]] and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34|the shared decision record]]. Visibility is necessary for this proposal, not proof that recipients understand or act on it.
+
 ## Diagnostic prompts
 
 - Whose intent is executable, and whose needs are only inferred?
@@ -61,6 +70,8 @@ The output and reconciliation record of each cycle become context for the next. 
 - What outcome is expected, what would count against the view, and who will return to compare?
 - Can verification keep pace with generation?
 - Does the accountable person have matching authority, skill, time, and recourse?
+- Who must adopt or resource the result, and who receives the decision and revised assumptions after the group meets?
+- Which work remains an experiment, which has stopped, and which has explicitly become an operational commitment?
 
 ## Limitations
 
@@ -70,6 +81,7 @@ The output and reconciliation record of each cycle become context for the next. 
 - Naming an owner does not distribute voice to everyone affected.
 - Recording a prior can improve learning or harden anchoring; the loop requires permission to revise and should not reward theatrical certainty.
 - Real consequences are not always an ethical training environment. High-stakes, irreversible, or imposed risks require simulations, staged exposure, safeguards, and affected-party governance.
+- Participant confirmation can help establish what was decided without proving the decision sound, authorized, or inclusive. Meyer's forthcoming Afoot product proposes capturing and confirming commitments for people and agents; it is not evaluated evidence that recorded decisions improve coordination: [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 35|the pre-launch product description]].
 
 ## Evidence
 
@@ -80,6 +92,7 @@ The output and reconciliation record of each cycle become context for the next. 
 - [[living-strategy-evi-a0acc386fff8#Claim 2|Living Strategy — claim 2]] supplies responsible commitment.
 - [[earning-judgment-evi-207760005515#Claim 4|Earning Judgment — claim 4]] independently models the human as owner of the evidence-bearing outer loop; [[earning-judgment-evi-207760005515#Claim 5|claim 5]] adds explicit evals and task-level autonomy calibration.
 - [[being-wrong-is-still-one-of-the-best-mechanisms-by-which-you-become-less-wrong-evi-48605f3d89a8#Claim 3|Being wrong — claim 3]] identifies the learning test lost when assistance precedes commitment; [[being-wrong-is-still-one-of-the-best-mechanisms-by-which-you-become-less-wrong-evi-48605f3d89a8#Claim 4|claim 4]] supplies prior, prediction, disconfirmation, and comparison; and [[being-wrong-is-still-one-of-the-best-mechanisms-by-which-you-become-less-wrong-evi-48605f3d89a8#Claim 6|claim 6]] extends the practice to organizational decisions.
+- [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 29|Meyer — claim 29]] marks the experiment-to-operation transition; [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30|claim 30]] connects assumptions, probes, judgment, and planning, [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 33|claim 33]] identifies lost decisions, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34|claim 34]] proposes shared continuity. [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 35|Claim 35]] remains an interested pre-launch product report rather than an outcome evaluation.
 
 ## Relationships
 

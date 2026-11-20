@@ -4120,6 +4120,23 @@
       "source_url": "https://craighepburn.substack.com/p/built-to-be-bypassed",
       "status": "complete"
     },
+    "raw/web/2026-11-20-how-ai-native-companies-turn-every-employee-into-an-intrapreneur.md": {
+      "affected_wiki": [
+        "wiki/concepts/innovation-ecology.md",
+        "wiki/frameworks/adaptive-futuring-cycle.md",
+        "wiki/frameworks/intent-to-accountability-loop.md",
+        "wiki/debates/does-cheap-implementation-improve-innovation-or-obscure-understanding.md"
+      ],
+      "canonical_url": "https://blog.afoot.net/p/how-ai-native-companies-turn-every",
+      "claim_count": 35,
+      "completed_at": "2026-11-20",
+      "evidence_file": "evidence/sources/how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374.md",
+      "evidence_id": "evi-4d699a454374",
+      "mode": "steady_state_url",
+      "raw_sha256": "3c753b1fad82afdc9d869d635c696f2f425bc5ecea0c806f30d30064e307303f",
+      "source_url": "https://blog.afoot.net/p/how-ai-native-companies-turn-every?r=1dla9&triedRedirect=true",
+      "status": "complete"
+    },
     "raw/web/2026-11-20-thorsten-ball-thorstenball-on-x.md": {
       "affected_wiki": [
         "wiki/concepts/verification-is-the-scarce-layer.md",
