@@ -1331,6 +1331,12 @@
           "date": "2026-11-06",
           "outcome": "strengthened",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 1]] reports the author setting intent, judging value, architecting, reviewing, and deciding subsequent work, while [[the-organisation-as-software-evi-ed5cace33a3c#Claim 20]] advocates allocating attention to human judgment and relationships. This adds a scoped practitioner account and design rationale, not a representative occupational transition, comparative productivity result, or measured change from the author's earlier role."
+        },
+        {
+          "source": "evi-aadd25aa2934",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 3]] advocates agents across the development lifecycle and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]] criticizes merely accelerating inherited tickets. Neither observes a changed human role, allocation of responsibility, or occupational transition toward orchestration and exception handling. A wider proposed agent scope does not establish the corresponding human-role trajectory."
         }
       ],
       "resolution_target": null
@@ -2167,6 +2173,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 1]] describes democratized creation and [[software-finds-its-natural-size-evi-a2e437916796#Claim 5]] proposes cheaper feasibility testing. Neither compares creation with reliable evaluation nor observes novice maintenance, ownership, or recourse capacity. The essay's optimism about early learning does not resolve those differences."
+        },
+        {
+          "source": "evi-aadd25aa2934",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4]] reports review overload, while [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6]] proposes generating peripheral tools. The conversational account does not compare rates of distributed creation and reliable evaluation, identify novice users, or test ownership, maintenance, and recourse. Possible tooling responses do not resolve the proposition's existing qualification."
         }
       ],
       "resolution_target": null
@@ -2195,7 +2207,10 @@
         "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 15]]",
         "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 17]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 8]]",
-        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 9]]"
+        "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 9]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2291,6 +2306,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claims 8 and 9 argue that case-by-case authority and access reviews may be outpaced by decentralized AI activity, motivating reusable controls. This strengthens a governance-review capacity mechanism, not a measured bottleneck in factual verification, source-code review, or organizational throughput. No review-rate or staffing comparison is supplied."
+        },
+        {
+          "source": "evi-aadd25aa2934",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4]] adds an informal report of overloaded pull-request review under unchanged processes. [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]] and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]] treat assurance capacity as something to redesign rather than a fixed supply of human diff reading. This strengthens the bottleneck mechanism and specifies possible responses, but supplies no measured rate limit, causal attribution, representative prevalence, or efficacy result for the proposed instruments."
         }
       ],
       "resolution_target": null
@@ -2790,7 +2811,10 @@
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 23]]",
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 25]]",
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 9]]",
-        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]]"
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 3]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -2910,6 +2934,12 @@
           "date": "2026-11-06",
           "outcome": "strengthened",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 9]] treats product and organizational architecture as coupled variables, while [[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]] places roles, authority, responsibilities, and model assignments inside the same evidence-driven loop. This strengthens the redesign mechanism and distinguishes revisable software roles from inherited jobs, but provides no comparative organizational performance advantage."
+        },
+        {
+          "source": "evi-aadd25aa2934",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 3]] proposes lifecycle-wide agent capabilities, [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]] redesigns assurance from its objective, and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]] rejects faster inherited tickets as the limit of ambition. This strengthens the workflow-redesign rationale, not a completed redesign, a specified decision-right allocation, or a comparative organizational performance advantage."
         }
       ],
       "resolution_target": null
@@ -2960,7 +2990,10 @@
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 21]]",
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 10]]",
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 17]]",
-        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]"
+        "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]",
+        "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3056,6 +3089,12 @@
           "date": "2026-11-06",
           "outcome": "strengthened",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 10]] separates intent, capability, policy, routing, and execution, [[the-organisation-as-software-evi-ed5cace33a3c#Claim 17]] retains institutional constraints, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]] makes governance track reconfiguration. This strengthens the complementary architecture-and-assurance rationale under easier software-role change, but does not measure faster component generation, relative economic value, or comparative absorption outcomes."
+        },
+        {
+          "source": "evi-aadd25aa2934",
+          "date": "2026-11-20",
+          "outcome": "strengthened",
+          "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6]] proposes agents building peripheral tools, while [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]] and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]] make assurance an explicit design space beyond production-code generation. This strengthens the complementary assurance rationale and allows its capacity to change too, but does not measure relative architectural value, institutional absorption, or comparative reliability and total cost."
         }
       ],
       "resolution_target": null
@@ -3181,6 +3220,12 @@
           "date": "2026-10-16",
           "outcome": "strengthened",
           "note": "Claims 13, 19, and 20 require observability, revocation, stopping power, and responsibility matched to information and effective control. This strengthens inspection and intervention as part of agent infrastructure rather than an optional human overlay. The source does not measure agency loss, affected-party recourse, or comparative machine-performance trade-offs."
+        },
+        {
+          "source": "evi-aadd25aa2934",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]] proposes debugging environments with broad agent inspection support, but does not specify human inspection rights, refusal, recourse, or an observed performance–agency trade-off. Agent access to state is not itself evidence that human agency is preserved or reduced."
         }
       ],
       "resolution_target": null
@@ -3759,6 +3804,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[software-finds-its-natural-size-evi-a2e437916796#Claim 5]] distinguishes cheaper feasibility learning from long sunk-cost development, but the essay neither diagnoses artifact-based evaluation proxies nor tests understanding, judgment, retention, or system-outcome measures. A prototype's lower cost does not establish the builder's understanding or the product's usefulness."
+        },
+        {
+          "source": "evi-aadd25aa2934",
+          "date": "2026-11-20",
+          "outcome": "no_change",
+          "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]] asks for evidence supporting correctness and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]] proposes new assurance representations. These address how to check a change rather than diagnose artifact production as a proxy for human understanding or retention. No learning rubric, judgment assessment, or validated system-outcome measure is supplied."
         }
       ],
       "resolution_target": null

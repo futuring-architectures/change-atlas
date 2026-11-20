@@ -4,7 +4,7 @@ type: framework
 title: Capability-to-architecture loop
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-11-06
+updated_at: 2026-11-20
 tags: ["organization-design", "ai-adoption", "capabilities"]
 relationships:
   - type: operationalizes
@@ -67,6 +67,11 @@ evidence:
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 14]]"
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]"
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 26]]"
+  - "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4]]"
+  - "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6]]"
+  - "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]"
+  - "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]"
+  - "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]]"
 ---
 
 # Capability-to-architecture loop
@@ -89,6 +94,8 @@ List what people, agents, deterministic software, partners, and customers can no
 
 Map goals, workflows, rules, incentives, tools, roles, and decision rights. Distinguish the happy path from exceptions; record upstream and downstream dependencies, systems-of-record authority, organizational variation, and touch time versus elapsed time. Combine process-mining traces with operator interviews so documented procedure, actual activity, and tacit knowledge can disagree visibly. Treat resistance, workarounds, and low adoption as possible evidence of contradiction. Do not assume the person or the technology is the sole problem.
 
+Check whether faster local execution is building a queue elsewhere before treating faster ticket completion as the desired end state. Ball's informal report of overloaded pull-request review with unchanged processes supplies a diagnostic prompt, not a measured team-productivity result: [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4|the reported review queues]] and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9|the critique of faster inherited tickets]].
+
 ### 4. Recompose work and boundaries
 
 Redesign the workflow around the new capability. Decide which tasks combine, disappear, or move; where deterministic software is sufficient; where an agent has adequate examples, evaluability, and bounded consequence; and which decisions require human authority with assembled evidence. Prefer adaptable structures where users possess relevant local knowledge.
@@ -98,6 +105,8 @@ Specify a software-mediated role's purpose, capability, authority, and interface
 ### 5. Design interfaces and assurance
 
 Build both agent experience and human control: permissions, inspectable state, evaluation, error feedback, escalation, rollback, and accountability. Higher generation throughput increases the need for coherent constraints.
+
+Start from the evidence needed to justify confidence in the intended behavior, then compare inherited review with alternative instruments. Agents may help build assurance tooling as well as the artifact being checked. For software changes, Ball proposes traced end-to-end runs, demonstrations, production probes, anonymized production-data replays, and agent-inspectable debugging environments: [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6|peripheral tool-building]], [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7|the assurance-first question]], and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8|candidate instruments]]. Treat these as hypotheses to test for failure coverage, independence, privacy, access boundaries, and total assurance cost, not as permission to remove review before a replacement is demonstrated.
 
 When a role or authority boundary changes, update and communicate the corresponding ownership, escalation, and policy rather than leaving the previous accountability map in place: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|governance that follows structural change]].
 
@@ -149,6 +158,7 @@ A support agent can resolve routine tickets. A role-first approach calls it a di
 - [[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 15|Applied AI Doesn't Work — claim 15]] reports large vendor-selected outcome changes that warrant independent verification before generalization.
 
 - [[the-organisation-as-software-evi-ed5cace33a3c#Claim 9|The Organisation as Software — claim 9]] proposes coupled product and organizational adaptation; [[the-organisation-as-software-evi-ed5cace33a3c#Claim 11|claim 11]] separates role from model, [[the-organisation-as-software-evi-ed5cace33a3c#Claim 14|claim 14]] supplies the feedback loop, [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|claim 24]] requires synchronized governance, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26|claim 26]] distinguishes correction from deeper learning.
+- [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4|Thorsten Ball on X — claim 4]] reports review queues under unchanged processes; [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9|claim 9]] critiques faster inherited tickets. [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6|Claim 6]] proposes tool-building beyond production code, [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7|claim 7]] starts with desired assurance evidence, and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8|claim 8]] supplies untested instruments.
 
 ## Relationships
 

@@ -4,7 +4,7 @@ type: question
 title: What replaces human review when software exceeds human attention?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-10-16
+updated_at: 2026-11-20
 tags:
   - software-assurance
   - code-review
@@ -40,6 +40,8 @@ The candidate software-work Trend moves people from writing and reading implemen
 - [[earning-judgment-evi-207760005515#Claim 5|Earning Judgment — claim 5]] adds wrong logs, explicit eval rubrics, separate specification and verification, and autonomy calibrated to reversibility and consequence.
 - Stewart Gloster poses a related capacity problem at the governance layer: decisions about access, automation, and authority may outgrow centralized case-by-case review. She proposes inherited operating controls, with identity, scoped permissions, runtime constraints, observability, and revocation enforcing decisions where action occurs: [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 9|the review-capacity forecast]], [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 7|reusable controls]], and [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 13|enforceable authority]]. This concerns operational authority, not proof that generated code can safely bypass comprehension or independent evaluation.
 - [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 19|AI Is Making Systems Thinking More Valuable — claim 19]] separates outcome ownership, authority grants, data ownership, monitoring, stopping power, and responsibility for correction before an incident.
+- Ball reports overloaded pull-request review under unchanged ticket-based processes in informal London conversations: [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4|the scoped review-queue report]]. He proposes asking what evidence would justify confidence in a change before deciding which tools should supply it, including tools built by agents themselves: [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7|goal-first assurance design]] and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6|peripheral tool-building]].
+- [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8|Thorsten Ball on X — claim 8]] adds candidate evidence channels: traced end-to-end execution, demo videos, production probes, anonymized production-data replays, and agent-inspectable debugging environments. These are design proposals, not demonstrated replacements for review; a convincing demonstration need not cover failure paths or establish correctness.
 
 ## Missing or discriminating evidence
 
@@ -48,6 +50,7 @@ The candidate software-work Trend moves people from writing and reading implemen
 - Evidence about which systems remain too consequential or novel to ship without human comprehension.
 - Accountability mechanisms when no person can explain the implementation line by line.
 - Evidence that inherited controls enforce intended limits across workflows, including revocation, exception paths, and common failures in shared infrastructure.
+- Comparative evidence that generated assurance tools increase justified confidence and detect consequential failures rather than merely produce persuasive traces or demonstrations; include generator–verifier shared blind spots, replay representativeness, privacy, and the risk of production probes.
 
 ## Suggested next sources or actions
 
@@ -55,10 +58,11 @@ The candidate software-work Trend moves people from writing and reading implemen
 - Compare property testing, formal methods, sandboxing, staged rollout, observability, and independent-agent review.
 - Track both code-reading coverage and outcome measures so lower review does not become a self-validating efficiency target.
 - Compare case-by-case approval with tested reusable constraints and risk-based escalation, while measuring bypasses, intervention effectiveness, and downstream work.
+- Start with explicitly specified behaviors, failure classes, and acceptance criteria; compare existing diff review with candidate evidence bundles on the same changes. Include seeded faults and independent outcome checks, total reviewer effort, escaped defects, and recovery costs before reducing review requirements.
 
 ## Resolution
 
-_Open. The corpus now supplies a concrete outer-loop pattern and several calibration practices, but it does not establish that these controls scale, remain independent, or provide sufficient assurance for consequential generated systems._
+_Open. The corpus now supplies a concrete outer-loop pattern, calibration practices, and a goal-first assurance-tool design space, but it does not establish that these controls scale, remain independent, or provide sufficient assurance for consequential generated systems._
 
 ## Relationships
 

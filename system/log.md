@@ -398,3 +398,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-11-06-software-finds-its-natural-size.md` as `evidence/sources/software-finds-its-natural-size-evi-a2e437916796.md` with 16 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 3 Wiki page(s) cite the resulting Evidence.
+
+## [2026-11-20] evidence | Ingest Thorsten Ball (@thorstenball) on X
+
+- Captured and finalized `raw/web/2026-11-20-thorsten-ball-thorstenball-on-x.md` as `evidence/sources/thorsten-ball-thorstenball-on-x-evi-aadd25aa2934.md` with 9 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 3 Wiki page(s) cite the resulting Evidence.
