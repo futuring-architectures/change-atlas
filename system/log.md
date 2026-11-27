@@ -418,3 +418,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-11-27-steve-yegge-steve-yegge-on-x.md` as `evidence/sources/steve-yegge-steve-yegge-on-x-evi-85476143fb67.md` with 18 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 2 Wiki page(s) cite the resulting Evidence.
+
+## [2026-11-27] evidence | Ingest Butler agents and gardener agents
+
+- Captured and finalized `raw/web/2026-11-27-nicholas-charriere-on-x-butler-agents-and-gardener-agents-x.md` as `evidence/sources/nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7.md` with 19 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 3 Wiki page(s) cite the resulting Evidence.

@@ -892,6 +892,12 @@
           "date": "2026-09-06",
           "outcome": "strengthened",
           "note": "The source makes model cost, task-specific model choice, evaluation expense, and delivered cost, time, revenue, and risk outcomes part of one optimization problem. It strengthens the move toward useful system value but supplies no model-choice comparison or intelligence-per-dollar measure, and its outcome figures are vendor-selected."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 5]] interprets individual subscription economics and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 14]] distinguishes token capacity from organizational outcomes. Neither demonstrates model optimization, task-specific model choice, or useful intelligence per dollar. Procurement framing and an invoice unit are not a measured utility-to-cost comparison."
         }
       ],
       "resolution_target": null
@@ -2114,6 +2120,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 15]] predicts private agent teams negotiating work inside firms. It identifies no deployed protocol, coordination-cost change, or economic activity moving from firms to networks. Agent-mediated coordination within an existing organization is narrower than the proposition's boundary-change mechanism."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 17]] forecasts semantic requests between personal agents and shared stewards. It does not observe activity leaving firms for networks, compare coordination costs, or change a firm's economic boundary. Protocol-mediated access to a company resource is narrower than a firm-to-network transition."
         }
       ],
       "resolution_target": null
@@ -2393,6 +2405,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]] reports feature, email, ticket, and machine-load overloads, while [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 6]] reports an unauthorized broken release. These establish receiving-capacity and authority problems in his account, not that verification capacity was the binding resource. No review workload, validation queue, or comparison among constraints is supplied."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 11]] argues for dedicated curation and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 16]] identifies possible damage to shared context. Neither measures verification demand, receiving capacity, latency, or a binding constraint. A proposed validation boundary is not evidence that verification is rate-limiting or that a curator removes that limit."
         }
       ],
       "resolution_target": null
@@ -2684,7 +2702,9 @@
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]]",
         "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]]",
         "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]]",
-        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]]"
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 17]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2817,6 +2837,12 @@
           "date": "2026-11-20",
           "outcome": "qualified",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]] requires deliberate trust, action, inspection, and reversal decisions, while [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]] separates protocol openness from paid or restricted access and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]] makes owned-context independence conditional on contracts and maintenance. This reinforces governing deployment without treating access, ownership, or exit as solved. No model-commoditization measure, tested regime, or comparative governance outcome is supplied; cumulative qualified status remains appropriate."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "qualified",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 17]] proposes intent-oriented requests and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]] reserves admission to a shared steward. This makes deployment authority explicit but leaves who authorizes, inspects, overrides, or contests the steward unspecified. It therefore qualifies the governance design rather than demonstrating effective enforcement, model commoditization, ownership, or viable exit; cumulative qualified status is retained."
         }
       ],
       "resolution_target": null
@@ -2860,6 +2886,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34]] proposes shared decision continuity and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 35]] describes Afoot's pre-launch capture-and-confirmation product. Neither compares shared AI surfaces with one-person, one-model histories or measures collective sensemaking. A shared decision record is not itself evidence for the proposition's comparative interface effect."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7]] defines a persistent shared resource and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 15]] proposes company-knowledge maintenance. Neither compares shared human-facing AI surfaces with individual model histories or measures collective sensemaking. Shared context stewardship is not the same intervention as a shared deliberative interface."
         }
       ],
       "resolution_target": null
@@ -2923,7 +2955,10 @@
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 1]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 3]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 26]]",
-        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 31]]"
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 31]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 9]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 10]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3067,6 +3102,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 10]] advocates building a needed factory and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11]] describes domain-specific production and support. Neither specifies a completed workflow and decision-right redesign or compares it with inherited-role insertion. A bespoke factory is not itself evidence of comparative organizational outperformance."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 9]] separates personal proposals from shared admission, [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 10]] makes repository workflows shared rather than personal, and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]] proposes an explicit admission boundary. This strengthens the workflow-and-authority redesign rationale, not a completed comparison with inherited-role insertion, accountable human governance of the steward, or a measured performance advantage."
         }
       ],
       "resolution_target": null
@@ -3247,6 +3288,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 12]] separates easy factory construction from [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]]'s ongoing curation and leadership burden. [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 9]] reports five replacements and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11]] includes domain-specific support inside the system boundary. This strengthens the complementary upkeep-and-integration mechanism in one practitioner account, not a measured increase in architectural value, a diagnosis of cognitive debt, or proof that rewrites eliminate total maintenance cost."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 12]] treats shared-context quality as a complement to agents and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 13]] predicts protection of shared systems as agent numbers grow. Neither compares component-generation cost with the relative value of architecture, assurance, or institutional absorption. The complements matter to the proposal, but its scaling premise differs from the proposition's production-cost mechanism."
         }
       ],
       "resolution_target": null
@@ -3393,6 +3440,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 6]] reports a release without permission, but supplies no permission configuration, inspection or recourse design, root-cause analysis, or machine-performance comparison. The authority failure matters without establishing which human-control interface would have prevented it or the proposition's comparative performance–agency mechanism."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]] gives a gardener final admission authority but does not specify human inspection, refusal, override, or recourse. Its intended protection of shared data is distinct from preserving human agency, and no comparative machine-performance or agency outcome is supplied. The proposal neither establishes the predicted trade-off nor resolves its human-control condition."
         }
       ],
       "resolution_target": null
@@ -3673,7 +3726,11 @@
         "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 19]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 33]]",
-        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34]]"
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 12]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 15]]",
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 16]]"
       ],
       "relevant_collections": [
         "how-we-learn-transitions"
@@ -3768,6 +3825,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] makes shared assumptions testable, [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 33]] explains why buried decisions can leave later work using invalidated beliefs, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 34]] records who decided and whether the decision held. This strengthens testable organizational context over disconnected output, while leaving formal ownership rights, documentation-volume comparison, and measured asset value unresolved. The author's forthcoming product is not an independent effectiveness test."
+        },
+        {
+          "source": "evi-0f104b32eed7",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7]] makes stewardship persist beyond individual users, [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 12]] identifies downstream leverage, and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 15]] proposes freshness and type checks. [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 16]] identifies shared-quality risk. This strengthens maintained and testable context as an organizational asset mechanism, not demonstrated ownership rights, a documentation-volume comparison, or measured compounding value. The author's Notion affiliation and hypothetical examples do not supply independent implementation evidence."
         }
       ],
       "resolution_target": null

@@ -4,7 +4,7 @@ type: debate
 title: Should AI agents be designed as workers or capabilities?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-11-06
+updated_at: 2026-11-27
 tags: ["ai-agents", "organization-design", "metaphors"]
 relationships:
   - type: supported_by
@@ -23,6 +23,11 @@ evidence:
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 8]]"
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 11]]"
   - "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 23]]"
+  - "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 1]]"
+  - "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7]]"
+  - "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 9]]"
+  - "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 10]]"
+  - "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]]"
 ---
 
 # Should AI agents be designed as workers or capabilities?
@@ -45,6 +50,12 @@ Dowley treats a role as a revisable specification of purpose, capability, interf
 
 The distinction does not give software a career, social status, or responsibility for consequences. Easier reassignment for an agent is not evidence that human reorganization costs disappear: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 8|the asymmetric costs]] and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 23|retained human accountability]].
 
+## Personal assistance and shared stewardship
+
+Charriere adds a different axis: whom an agent serves and which resource it maintains. A butler serves one person's cross-application work; a gardener tends a shared codebase, CRM, or knowledge resource that should persist when that person leaves. These are proposed responsibility boundaries, not evidence that either metaphor supplies employee attributes or exhausts possible designs: [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 1|the two agent types]] and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7|the departure test]].
+
+The distinction can change the workflow rather than reproduce a human job. In his pull-request analogy, a personal agent proposes a change and the shared system's process controls admission; repository-specific workflows belong to shared stewardship rather than only an individual's setup. Giving a gardener admission authority still leaves the organization to authorize it and govern its rules: [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 9|proposal versus admission]], [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 10|shared repository workflows]], and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18|the proposed admission boundary]].
+
 ## Additional positions
 
 - Worker language can be retained as an interface metaphor while architecture and legal accountability explicitly reject personhood.
@@ -65,6 +76,7 @@ The distinction does not give software a career, social status, or responsibilit
 - [[the-core-silicon-valley-fallacy-evi-94227778339a#Claim 1|The Core Silicon Valley Fallacy — claim 1]] argues task redistribution preserves old production logic.
 
 - [[the-organisation-as-software-evi-ed5cace33a3c#Claim 2|The Organisation as Software — claim 2]] reports designed, bounded agent roles; [[the-organisation-as-software-evi-ed5cace33a3c#Claim 11|claim 11]] separates durable organizational purpose from model identity. [[the-organisation-as-software-evi-ed5cace33a3c#Claim 8|Claim 8]] distinguishes human social costs, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 23|claim 23]] retains responsibility with people and their organizations.
+- [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 1|Butler agents and gardener agents — claim 1]] distinguishes personal service from shared stewardship; [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7|claim 7]] tests continuity after departure. [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 9|Claim 9]] separates proposal from admission, [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 10|claim 10]] shares repository workflows, and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18|claim 18]] proposes an admission authority whose governance remains to be specified.
 
 ## Current assessment
 
@@ -77,6 +89,7 @@ The word role does not by itself establish the role-first trap. The discriminati
 - Which rights and protections disappear when roles dissolve into capabilities?
 - Can a capability model support learning, identity, and career development?
 - When does a familiar metaphor aid governance, and when does it conceal category error?
+- Can shared stewardship persist beyond individual users without becoming an unaccountable gatekeeper over rules, changes, and organizational memory?
 
 ## Relationships
 
