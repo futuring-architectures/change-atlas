@@ -4,7 +4,7 @@ type: debate
 title: Is technology resistance an obstacle or design input?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-07-22
+updated_at: 2026-11-27
 tags: ["resistance", "legitimacy", "technology"]
 relationships:
   - type: raises_question
@@ -20,6 +20,10 @@ evidence:
   - "[[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 2]]"
   - "[[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 3]]"
   - "[[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 6]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 15]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 16]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]]"
 ---
 
 # Is technology resistance an obstacle or design input?
@@ -37,6 +41,8 @@ Sinofsky sharpens this position by arguing that incumbents can mobilize fear or 
 ## Position B
 
 Resistance can express legitimate disagreement about autonomy, labor, exploitation, environmental cost, consent, or cultural meaning. Treating every objection as ignorance depoliticizes the transition and excludes evidence about the conditions under which deployment is acceptable.
+
+Winter-Tear reports a law firm [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13|abandoning a conflict-checking workflow after difficult cases shifted to staff]]. His account of the same interview study includes [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 15|fear of helping replace one's own work]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 16|reluctance to share valuable personal workflows]]. These examples make changed burdens and incentives part of the diagnosis; they do not establish that all resistance is justified or that factual objections had already been resolved.
 
 ## Additional positions
 
@@ -57,10 +63,11 @@ Resistance can express legitimate disagreement about autonomy, labor, exploitati
 - [[dispatch-from-the-trenches-of-the-butlerian-jihad-evi-5b801932134f#Claim 1|Dispatch from the Trenches — claim 1]] criticizes retreat into comfort; [[dispatch-from-the-trenches-of-the-butlerian-jihad-evi-5b801932134f#Claim 2|claim 2]] argues that participation preserves shaping power.
 - [[red-lining-ai-evi-946f46f44c16#Claim 1|Red-lining AI — claim 1]] rejects exploitative uses; [[red-lining-ai-evi-946f46f44c16#Claim 2|claim 2]] distinguishes selective limits from category bans.
 - [[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 2|Banning AI in Law School — claim 2]] interprets presumptive negatives as an incumbent adoption brake; [[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 3|claim 3]] predicts categorical restrictions will fail under AI-native adoption; [[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 6|claim 6]] prefers rules against harms to technology bans.
+- [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13|Anthropic Has Found the Real AI Revolution — claim 13]] reports the abandoned workflow; [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 15|claim 15]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 16|claim 16]] report job-security and sharing concerns. [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17|Claim 17]] interprets some resistance through incentives, identity, and gain distribution rather than training alone.
 
 ## Current assessment
 
-The evidence rejects a single diagnosis of resistance. Persistent objection can reveal a legitimacy or value conflict, while categorical disengagement can reduce the ability to shape systems already entering institutions. The new source adds a burden-of-proof challenge: moral concern alone should not be allowed to stand in for a harm mechanism. The practical requirement is therefore to classify the objection, specify the alleged harm and evidence threshold, preserve refusal and recourse, and test whether a proportionate rule or design change addresses the conflict without defaulting to a category ban.
+The evidence rejects a single diagnosis of resistance. Persistent objection can reveal a legitimacy or value conflict, while categorical disengagement can reduce the ability to shape systems already entering institutions. Redistribution of difficult work, job insecurity, and loss of individual advantage require different responses from a knowledge gap. Moral concern alone also cannot substitute for a specified harm mechanism. The practical requirement is to classify the objection, specify the alleged harm and evidence threshold, preserve refusal and recourse, and test whether a proportionate rule or design change addresses the conflict without defaulting to either more training or a category ban.
 
 ## Relationships
 

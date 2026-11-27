@@ -106,6 +106,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 23]] retains human and hierarchical accountability, while [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24]] requires updated ownership and escalation. Configurable delegation does not establish distributed stewardship, affected-party control, or a comparative transfer of decision power."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]] report broader roles, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 14]] requires designed authority. Neither broader responsibilities nor agent stop rights establish distributed stewardship, affected-party control, or a comparative transfer of decision power in conventional firms."
         }
       ],
       "resolution_target": null
@@ -1193,7 +1199,11 @@
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 1]]",
         "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 20]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 2]]",
-        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 32]]"
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 32]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 20]]"
       ],
       "relevant_collections": [
         "nature-of-the-firm-culture",
@@ -1363,6 +1373,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]] requires continuing human leadership and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 14]] predicts personal agent entourages. Neither describes a measured transition in human organizational roles toward orchestration, evaluation, judgment, or exceptions. Upkeep responsibilities and broad adoption forecasts do not establish an occupational trajectory."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]] report combined technical and customer-facing responsibilities, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 20]] reports redeployment toward bottlenecks, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13]] shows difficult exceptions shifting to staff in an abandoned workflow. These study-derived examples strengthen the role-recomposition mechanism, not a representative occupational trajectory, successful worker development, or proof that exception burdens were adequately supported."
         }
       ],
       "resolution_target": null
@@ -1459,6 +1475,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 8]] distinguishes software reassignment from human status and belonging costs, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 19]] values human relationships. Neither examines AI substitution for colleagues or measures apprenticeship, recognition, shared meaning, or relational learning. Recognizing the stakes is not an observed effect of substitution."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 7]] proposes reducing expertise-dependent hand-offs and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]] interprets resistance through identity and incentives. Neither examines AI substitution for colleagues as a cause of lost apprenticeship, recognition, or shared meaning. Professional-identity concerns alone do not establish that relational-learning mechanism."
         }
       ],
       "resolution_target": null
@@ -1488,7 +1510,11 @@
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]",
         "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]]",
-        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]]"
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 11]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]]"
       ],
       "relevant_collections": [
         "power-to-creators-gameplay",
@@ -1573,6 +1599,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]] reports generated work overwhelming human and technical recipients, while [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]] retains curation and human leadership as continuing burdens. This strengthens the mechanism of organizational absorption constraining abundant output in one operation. It does not measure collective judgment or commitment, compare their scarcity with ideation, or establish that all generated output was competent."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]] distinguishes local speed from system performance, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 11]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]] identify authority limits beyond an individual application, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]] adds incentives and gain distribution. This strengthens the mechanism of coordination and organizational commitment constraining faster production, not a measurement of their scarcity relative to ideation or a demonstration that generated artifacts were competent."
         }
       ],
       "resolution_target": null
@@ -2252,6 +2284,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4]] reports review overload, while [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6]] proposes generating peripheral tools. The conversational account does not compare rates of distributed creation and reliable evaluation, identify novice users, or test ownership, maintenance, and recourse. Possible tooling responses do not resolve the proposition's existing qualification."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]] reports that employee-built applications still need review, security, maintenance, and production infrastructure. It supplies no comparative diffusion rates for creation and evaluation, or outcomes for novice ownership, maintenance, and recourse. The existing qualified statement therefore remains unresolved."
         }
       ],
       "resolution_target": null
@@ -2285,7 +2323,8 @@
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]",
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]]",
-        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]]"
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2411,6 +2450,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 11]] argues for dedicated curation and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 16]] identifies possible damage to shared context. Neither measures verification demand, receiving capacity, latency, or a binding constraint. A proposed validation boundary is not evidence that verification is rate-limiting or that a curator removes that limit."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]] reports code generation running ahead of review, testing, and deployment in examples attributed to the customer-interview study. This adds scoped support for the verification-bottleneck mechanism, not a measured queue, representative prevalence, or proof that verification rather than deployment or another complement is the binding resource in every case."
         }
       ],
       "resolution_target": null
@@ -2637,6 +2682,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 28]] caps affordable losses and uses surprises; [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 29]] marks stopping or commitment, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] feeds tested assumptions back into planning. This strengthens the probe-and-revision design, not a comparative adaptation result. Affordable sponsor loss is not necessarily reversibility or acceptable risk for others."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 22]] recommends bounded autonomy, experimentation, and lessons that alter later arrangements, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 23]] calls for recurring redesign. The article supplies neither an explicit reversible-probe design nor a comparative adaptation result against organizations following one forecast; revision alone does not establish the full proposition."
         }
       ],
       "resolution_target": null
@@ -2958,7 +3009,12 @@
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 31]]",
         "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 9]]",
         "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 10]]",
-        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]]"
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 2]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 14]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3108,6 +3164,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 9]] separates personal proposals from shared admission, [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 10]] makes repository workflows shared rather than personal, and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]] proposes an explicit admission boundary. This strengthens the workflow-and-authority redesign rationale, not a completed comparison with inherited-role insertion, accountable human governance of the steward, or a measured performance advantage."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 2]] reports a 0.39 association between organizational change and attributed AI value in a non-representative sample using largely qualitative assessments. [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]] add role-broadening examples, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 14]] distinguish redesign authority from capability. This strengthens the redesign rationale and its observational support, not causal superiority over inherited-role insertion, independent financial ROI, or validation of a particular operating model. These findings share one underlying Anthropic study."
         }
       ],
       "resolution_target": null
@@ -3168,7 +3230,11 @@
         "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]]",
         "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 9]]",
         "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11]]",
-        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 12]]"
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 12]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3294,6 +3360,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 12]] treats shared-context quality as a complement to agents and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 13]] predicts protection of shared systems as agent numbers grow. Neither compares component-generation cost with the relative value of architecture, assurance, or institutional absorption. The complements matter to the proposal, but its scaling premise differs from the proposition's production-cost mechanism."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]] explains why faster tasks can move bottlenecks, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]] reports downstream software requirements, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5]] adds a translation feature disabled for lack of matching support, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6]] defines absorption as dependable organizational work. Together they strengthen the complementary architecture-and-absorption mechanism, not a measured change in relative value or evidence that the translation feature had shipped or failed on accuracy."
         }
       ],
       "resolution_target": null
@@ -3930,6 +4002,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]] adds a scoped account of human and technical receivers being overwhelmed, and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 1]] recommends pacing output to the surrounding operation. This strengthens the mechanism of mismatched change speeds, not an implemented coordination of all technical, institutional, social, and cultural layers or a comparative integration result. His separate 2027 cultural forecasts are not observed pace-layer outcomes."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5]] illustrates a technical-service-capacity mismatch, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]] identifies authority limits, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]] adds worker incentives. The article does not specify a coordinated technical, institutional, social, and cultural pace-layer response or compare it with a single rollout. Diagnosing multiple constraints is not evidence of the proposed coordination method."
         }
       ],
       "resolution_target": null
@@ -3946,7 +4024,11 @@
         "[[red-lining-ai-evi-946f46f44c16#Claim 2]]",
         "[[banning-ai-in-law-school-weve-seen-this-before-evi-207599420750#Claim 2]]",
         "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 8]]",
-        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9]]"
+        "[[six-gutenberg-revolutions-in-a-row-evi-01ffdeebefe7#Claim 9]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 15]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 16]]",
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]]"
       ],
       "relevant_collections": [
         "how-we-learn-transitions"
@@ -3975,6 +4057,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 29]] interprets some anxiety as status-preserving control, while [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 26]] acknowledges genuine risk and needed constraints. This offers a competing attribution, not a test of resistance after factual correction or a method for distinguishing legitimate refusal from rent protection. The source supplies no resolved conflict or governance-change outcome."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13]] reports resistance after difficult work shifted to staff, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 15]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 16]] report job-security and workflow-sharing concerns. [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]] interprets these through incentives, identity, and gain distribution. This strengthens the non-training mechanism for resistance, but the article does not test persistence after factual correction or demonstrate which governance change resolves the conflict."
         }
       ],
       "resolution_target": null
@@ -4081,6 +4169,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 1]] reports judgment-quality rather than activity-volume criteria, [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]] separates polished output from usable decision context, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] asks which belief a probe tested and whether action follows. This strengthens the evaluation principle, not a validated judgment rubric, retained-understanding measure, or causal system-outcome comparison. The reported survey criteria were not independently checked."
+        },
+        {
+          "source": "evi-b39bcab48fd7",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 2]] concerns attributed application value and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]] distinguishes task speed from organizational performance. Neither diagnoses artifact creation as a proxy for human understanding nor evaluates retention, judgment, or a replacement assessment method. A system-outcome orientation alone does not resolve the proposition."
         }
       ],
       "resolution_target": null

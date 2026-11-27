@@ -4,7 +4,7 @@ type: concept
 title: Abundance relocates bottlenecks
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-11-06
+updated_at: 2026-11-27
 tags:
   - abundance
   - bottlenecks
@@ -44,6 +44,9 @@ evidence:
   - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 15]]"
   - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17]]"
   - "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6]]"
 ---
 
 # Abundance relocates bottlenecks
@@ -61,6 +64,10 @@ Byrne Hobart supplies the general economic rule that radically cheaper products 
 Rao adds that cheaper cognition can change the projects people want to attempt, not merely increase consumption of an unchanged menu. His cognitive industrious revolution predicts that higher returns on attention could elicit more voluntary human effort. That is a demand-formation hypothesis, distinct from evidence that delivered services are useful or affordable: [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 15|new desires and projects]] and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17|the effort forecast]].
 
 His report of greater willingness to work is one person's experience, not a population measure of freed attention or increased capability. Expanding desire and remaining bottlenecks can coexist: purchasing power, verification, access, and actuation still determine which ambitions become effective demand and valuable outcomes: [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18|the personal observation]].
+
+## Organizational absorption
+
+Winter-Tear distinguishes using AI from [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6|absorbing it into dependable work]]. His account of Anthropic's interviews reports [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4|code production outpacing review and deployment]] and a manufacturer that [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5|disabled a ten-language translation feature because matching customer support was unavailable]]. The latter is a service-system constraint, not a demonstrated failure of translation accuracy. Both examples make downstream capacity part of the value calculation rather than treating a working local feature as a complete organizational capability.
 
 ## Aliases and related terms
 
@@ -91,6 +98,8 @@ His report of greater willingness to work is one person's experience, not a popu
 - [[fire-ready-aim-evi-070971abc1c7#Claim 8|Fire, Ready, Aim — claim 8]] identifies validation and confidence as constraints when scientific hypotheses, code, and research become abundant; [[fire-ready-aim-evi-070971abc1c7#Claim 9|claim 9]] relocates work toward selection, measurement, and expertise while leaving the bottleneck's prevalence unmeasured.
 
 - [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 15|Cognitive Mercantilism — claim 15]] makes desired projects endogenous to capability and cost; [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17|claim 17]] forecasts increased voluntary effort, while [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18|claim 18]] supplies only the author's self-report of increased willingness.
+
+- [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4|Anthropic Has Found the Real AI Revolution — claim 4]] reports downstream software constraints; [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5|claim 5]] adds the language-support dependency, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6|claim 6]] defines organizational absorption. These share one underlying interview study rather than supplying independent replications.
 
 ## Relationships
 

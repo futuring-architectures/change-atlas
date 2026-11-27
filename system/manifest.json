@@ -4153,6 +4153,23 @@
       "source_url": "https://x.com/thorstenball/status/2123125155568435654",
       "status": "complete"
     },
+    "raw/web/2026-11-27-anthropic-has-found-the-real-ai-revolution-its-organisational-change.md": {
+      "affected_wiki": [
+        "wiki/concepts/abundance-relocates-bottlenecks.md",
+        "wiki/concepts/capability-not-role-as-unit-of-organization-design.md",
+        "wiki/frameworks/capability-to-architecture-loop.md",
+        "wiki/debates/is-technology-resistance-an-obstacle-or-design-input.md"
+      ],
+      "canonical_url": "https://unhypedai.substack.com/p/anthropic-has-found-the-real-ai-revolution",
+      "claim_count": 23,
+      "completed_at": "2026-11-27",
+      "evidence_file": "evidence/sources/anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7.md",
+      "evidence_id": "evi-b39bcab48fd7",
+      "mode": "steady_state_url",
+      "raw_sha256": "7cd8b3b571ce1ce50d0e656918a961a7b8e82090c8556ef636a3d8ffada9b1b5",
+      "source_url": "https://unhypedai.substack.com/p/anthropic-has-found-the-real-ai-revolution",
+      "status": "complete"
+    },
     "raw/web/2026-11-27-nicholas-charriere-on-x-butler-agents-and-gardener-agents-x.md": {
       "affected_wiki": [
         "wiki/frameworks/ai-native-organizational-trust-stack.md",

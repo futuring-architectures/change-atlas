@@ -4,7 +4,7 @@ type: framework
 title: Capability-to-architecture loop
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-11-20
+updated_at: 2026-11-27
 tags: ["organization-design", "ai-adoption", "capabilities"]
 relationships:
   - type: operationalizes
@@ -72,6 +72,12 @@ evidence:
   - "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7]]"
   - "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]"
   - "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 2]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 11]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 20]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 22]]"
+  - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 23]]"
 ---
 
 # Capability-to-architecture loop
@@ -95,6 +101,8 @@ List what people, agents, deterministic software, partners, and customers can no
 Map goals, workflows, rules, incentives, tools, roles, and decision rights. Distinguish the happy path from exceptions; record upstream and downstream dependencies, systems-of-record authority, organizational variation, and touch time versus elapsed time. Combine process-mining traces with operator interviews so documented procedure, actual activity, and tacit knowledge can disagree visibly. Treat resistance, workarounds, and low adoption as possible evidence of contradiction. Do not assume the person or the technology is the sole problem.
 
 Check whether faster local execution is building a queue elsewhere before treating faster ticket completion as the desired end state. Ball's informal report of overloaded pull-request review with unchanged processes supplies a diagnostic prompt, not a measured team-productivity result: [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4|the reported review queues]] and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9|the critique of faster inherited tickets]].
+
+Identify who can authorize changes across each consequential boundary before assuming a successful local pilot can scale. An implementer who can improve an application may still lack authority to alter another department's responsibilities or approval rules. Winter-Tear reports [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 11|a director's account of this authority limit]] and argues for [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12|management action across boundaries]]; that action can delegate or share authority rather than centralize every decision.
 
 ### 4. Recompose work and boundaries
 
@@ -132,6 +140,8 @@ A support agent can resolve routine tickets. A role-first approach calls it a di
 
 ## Applicability and limitations
 
+Winter-Tear reports a 0.39 correlation between organizational change and attributed AI value in Anthropic's customer interviews. The qualitative assessments and non-representative sample provide association consistent with the loop's rationale, not causal validation of this method or an expected financial return: [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 2|the reported association and its scope]].
+
 - The loop applies to organizational adoption, not model training.
 - It does not presume that deploying the new capability is desirable.
 - Capability maps can underrepresent tacit knowledge and political interests.
@@ -159,6 +169,8 @@ A support agent can resolve routine tickets. A role-first approach calls it a di
 
 - [[the-organisation-as-software-evi-ed5cace33a3c#Claim 9|The Organisation as Software — claim 9]] proposes coupled product and organizational adaptation; [[the-organisation-as-software-evi-ed5cace33a3c#Claim 11|claim 11]] separates role from model, [[the-organisation-as-software-evi-ed5cace33a3c#Claim 14|claim 14]] supplies the feedback loop, [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|claim 24]] requires synchronized governance, and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 26|claim 26]] distinguishes correction from deeper learning.
 - [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4|Thorsten Ball on X — claim 4]] reports review queues under unchanged processes; [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 9|claim 9]] critiques faster inherited tickets. [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6|Claim 6]] proposes tool-building beyond production code, [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7|claim 7]] starts with desired assurance evidence, and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8|claim 8]] supplies untested instruments.
+
+- [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 2|Anthropic Has Found the Real AI Revolution — claim 2]] adds a scoped association, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 11|claim 11]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12|claim 12]] distinguish local implementation from redesign authority. [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 20|Claim 20]] reports employee redeployment toward bottlenecks; [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 22|claim 22]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 23|claim 23]] prescribe learning that changes subsequent arrangements and recurring redesign, not a fixed operating model.
 
 ## Relationships
 

@@ -423,3 +423,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-11-27-nicholas-charriere-on-x-butler-agents-and-gardener-agents-x.md` as `evidence/sources/nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7.md` with 19 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 3 Wiki page(s) cite the resulting Evidence.
+
+## [2026-11-27] evidence | Ingest Anthropic Has Found the Real AI Revolution. It's Organisational Change.
+
+- Captured and finalized `raw/web/2026-11-27-anthropic-has-found-the-real-ai-revolution-its-organisational-change.md` as `evidence/sources/anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7.md` with 23 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
