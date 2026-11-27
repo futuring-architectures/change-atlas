@@ -4152,6 +4152,21 @@
       "raw_sha256": "70a944bb8cc7656f9638a970354d1c6a33806a30844647039a1d89c124559a4b",
       "source_url": "https://x.com/thorstenball/status/2123125155568435654",
       "status": "complete"
+    },
+    "raw/web/2026-11-27-steve-yegge-steve-yegge-on-x.md": {
+      "affected_wiki": [
+        "wiki/concepts/architecture-is-the-scaling-constraint.md",
+        "wiki/debates/does-cheap-code-retire-technical-debt-or-amplify-architectural-debt.md"
+      ],
+      "canonical_url": "https://x.com/Steve_Yegge/status/2121671447810888185",
+      "claim_count": 18,
+      "completed_at": "2026-11-27",
+      "evidence_file": "evidence/sources/steve-yegge-steve-yegge-on-x-evi-85476143fb67.md",
+      "evidence_id": "evi-85476143fb67",
+      "mode": "steady_state_url",
+      "raw_sha256": "781d19a23775dfb8302043ec1678294939366019d50ef1a3c1a2fa899988c89c",
+      "source_url": "https://x.com/Steve_Yegge/status/2121671447810888185",
+      "status": "complete"
     }
   },
   "schema_version": 1

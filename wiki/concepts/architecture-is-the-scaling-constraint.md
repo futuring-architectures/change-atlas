@@ -4,7 +4,7 @@ type: concept
 title: Architecture is the scaling constraint
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-10-16
+updated_at: 2026-11-27
 tags: ["architecture", "software-engineering", "scaling"]
 relationships:
   - type: supported_by
@@ -23,6 +23,11 @@ evidence:
   - "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 6]]"
   - "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 8]]"
   - "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 21]]"
+  - "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 1]]"
+  - "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]]"
+  - "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 6]]"
+  - "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]]"
+  - "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11]]"
 ---
 
 # Architecture is the scaling constraint
@@ -41,6 +46,12 @@ Stewart Gloster extends the constraint from code to decentralized agents and wor
 
 Her deployment N+1 test asks whether prior deployments make the next one easier, safer, more observable, and more efficient. Counting agents or integrations is therefore different from demonstrating cumulative capability. Compare similar workloads and consequences when applying the test; later deployments can be harder because their purposes differ: [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 21|the cumulative-deployment test]].
 
+## Receiving capacity and factory upkeep
+
+The boundary includes the people and systems receiving generated work. Yegge reports agents overwhelming players with features, an accountant with emails, a merge queue with tickets, and machines with load in his small game operation. His response is to pace output to receiving capacity rather than maximize generation: [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4|the reported overloads]] and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 1|the pacing principle]]. These incidents support examining the whole operating system, but do not identify a universal rate limit or prove a particular architectural cause.
+
+Tooling that both builds and supports a product also has its own continuing maintenance and leadership burden. Yegge describes his factory as tightly coupled to his game and requiring substantial curation: [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11|production and support in the same system]] and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8|factory upkeep]]. His report of broken open-source releases without permission additionally distinguishes throughput management from action authority; slowing work alone does not establish that unauthorized action is prevented: [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 6|the unauthorized-release report]].
+
 ## Aliases and related terms
 
 - Coherence bottleneck
@@ -54,6 +65,7 @@ Her deployment N+1 test asks whether prior deployments make the next one easier,
 - Cheap generation does not make every implementation constraint disappear.
 - Architecture can enable throughput or become bureaucratic overconstraint.
 - The concept describes bottleneck relocation, not an argument for maximal up-front design.
+- The infrastructure generating changes is itself a maintained system. Easy construction does not establish low operating cost, safe authority, or sufficient capacity in the people receiving its output.
 
 ## Evidence
 
@@ -62,6 +74,7 @@ Her deployment N+1 test asks whether prior deployments make the next one easier,
 - [[ai-is-about-to-solve-a-problem-no-engineering-leader-expected-evi-72a467db0abd#Claim 1|AI is about to solve a problem — claim 1]] forecasts ideation becoming scarce after execution accelerates.
 - [[asad-madni-and-the-life-saving-sensor-evi-623e53c05fee#Claim 2|Asad Madni and the Life-Saving Sensor — claim 2]] shows difficult judgment inside apparent simplicity.
 - [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 2|AI Is Making Systems Thinking More Valuable — claim 2]], [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 6|claim 6]], and [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 8|claim 8]] connect easier local creation to coordination and reusable controls; [[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 21|claim 21]] proposes testing cumulative leverage rather than deployment volume.
+- [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4|Steve Yegge on X — claim 4]] reports human and technical overloads; [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 1|claim 1]] recommends pacing, while [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 6|claim 6]] reports an authority failure. [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8|Claim 8]] identifies continuing upkeep, and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11|claim 11]] places production and support inside a domain-specific system.
 
 ## Relationships
 

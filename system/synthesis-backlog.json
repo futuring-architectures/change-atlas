@@ -1351,6 +1351,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 2]] interprets work as moving toward framing and objectives, while [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 32]] proposes coaching, experiment allocation, and internal agent-product stewardship roles. This strengthens the proposed evaluation-and-coordination trajectory, not an observed occupational transition, employment prevalence, wage result, or demonstrated replacement of conventional managers."
+        },
+        {
+          "source": "evi-85476143fb67",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]] requires continuing human leadership and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 14]] predicts personal agent entourages. Neither describes a measured transition in human organizational roles toward orchestration, evaluation, judgment, or exceptions. Upkeep responsibilities and broad adoption forecasts do not establish an occupational trajectory."
         }
       ],
       "resolution_target": null
@@ -1474,7 +1480,9 @@
         "[[the-year-ai-came-for-us-evi-15cd0e183003#Claim 15]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]]",
-        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]"
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]",
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]]",
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]]"
       ],
       "relevant_collections": [
         "power-to-creators-gameplay",
@@ -1553,6 +1561,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]] locates recipient sensemaking work behind polished output, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]] explicitly contrasts abundant exploration with collective interpretation and commitment. [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] proposes an assumption-to-decision connection. This strengthens the bottleneck mechanism, not measured relative capacities, a representative prevalence estimate, or demonstrated effectiveness of the proposed gate."
+        },
+        {
+          "source": "evi-85476143fb67",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]] reports generated work overwhelming human and technical recipients, while [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]] retains curation and human leadership as continuing burdens. This strengthens the mechanism of organizational absorption constraining abundant output in one operation. It does not measure collective judgment or commitment, compare their scarcity with ideation, or establish that all generated output was competent."
         }
       ],
       "resolution_target": null
@@ -2094,6 +2108,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 6]] imagines cross-system work and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 30]] separates software functions. Neither observes economic activity leaving firms for networks, measures coordination costs, or changes an organizational boundary. Unbundling interfaces and capabilities is not itself evidence of a firm-to-network transition."
+        },
+        {
+          "source": "evi-85476143fb67",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 15]] predicts private agent teams negotiating work inside firms. It identifies no deployed protocol, coordination-cost change, or economic activity moving from firms to networks. Agent-mediated coordination within an existing organization is narrower than the proposition's boundary-change mechanism."
         }
       ],
       "resolution_target": null
@@ -2367,6 +2387,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]] describes evaluation work transferred to recipients, while [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]] argues that evaluation and coordination fail to keep pace with exploration. This strengthens a broad evaluative-capacity mechanism, not a measured factual-verification rate limit, queue, or organizational throughput comparison. The claimed bottleneck remains an interpretation rather than a proven dominant constraint."
+        },
+        {
+          "source": "evi-85476143fb67",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]] reports feature, email, ticket, and machine-load overloads, while [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 6]] reports an unauthorized broken release. These establish receiving-capacity and authority problems in his account, not that verification capacity was the binding resource. No review workload, validation queue, or comparison among constraints is supplied."
         }
       ],
       "resolution_target": null
@@ -3035,6 +3061,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 1]] reports decentralized decisions and changed success criteria; [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 3]] reports an industry-adjusted return association favoring work-and-talent redesign. [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 26]] and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 31]] propose the network and managerial response. This strengthens the mechanism and adds a secondary comparative association, but the primary studies were not independently checked and do not isolate decision-right redesign or establish causal outperformance."
+        },
+        {
+          "source": "evi-85476143fb67",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 10]] advocates building a needed factory and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11]] describes domain-specific production and support. Neither specifies a completed workflow and decision-right redesign or compares it with inherited-role insertion. A bespoke factory is not itself evidence of comparative organizational outperformance."
         }
       ],
       "resolution_target": null
@@ -3091,7 +3123,11 @@
         "[[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]]",
         "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]]",
-        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]"
+        "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]]",
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]]",
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 9]]",
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11]]",
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 12]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3205,6 +3241,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 17]] connects cheap finished-looking output to downstream interpretation, [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 19]] identifies lagging collective evaluation, and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 30]] designs a connection to operations. This strengthens institutional absorption as a complement to faster production, not a measured increase in relative architectural value or a tested benefit from the proposed governance loop."
+        },
+        {
+          "source": "evi-85476143fb67",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 12]] separates easy factory construction from [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 8]]'s ongoing curation and leadership burden. [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 9]] reports five replacements and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 11]] includes domain-specific support inside the system boundary. This strengthens the complementary upkeep-and-integration mechanism in one practitioner account, not a measured increase in architectural value, a diagnosis of cognitive debt, or proof that rewrites eliminate total maintenance cost."
         }
       ],
       "resolution_target": null
@@ -3345,6 +3387,12 @@
           "date": "2026-11-20",
           "outcome": "strengthened",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 7]] separates access, context, and authority; [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]] requires explicit trust, action, inspection, and reversal decisions. [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]] also retains contractual control beneath protocol openness. This strengthens the design rationale for human inspection and intervention within agent-compatible systems, but supplies no comparative machine-performance or human-agency outcome and no tested reversal mechanism."
+        },
+        {
+          "source": "evi-85476143fb67",
+          "date": "2026-11-27",
+          "outcome": "no_change",
+          "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 6]] reports a release without permission, but supplies no permission configuration, inspection or recourse design, root-cause analysis, or machine-performance comparison. The authority failure matters without establishing which human-control interface would have prevented it or the proposition's comparative performance–agency mechanism."
         }
       ],
       "resolution_target": null
@@ -3740,7 +3788,9 @@
         "[[what-changed-the-mental-models-we-carry-part-2-of-3-evi-aca4450c0099#Claim 5]]",
         "[[what-changed-the-mental-models-we-carry-part-2-of-3-evi-aca4450c0099#Claim 8]]",
         "[[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 12]]",
-        "[[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 13]]"
+        "[[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 13]]",
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 1]]",
+        "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]]"
       ],
       "relevant_collections": [
         "how-we-learn-transitions"
@@ -3811,6 +3861,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 8]] distinguishes software and human change costs and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 17]] retains slower social and institutional constraints. The essay does not specify coordinated technical, institutional, social, and cultural pace layers or compare that integration with a single rollout; coupled product and role redesign is a narrower mechanism."
+        },
+        {
+          "source": "evi-85476143fb67",
+          "date": "2026-11-27",
+          "outcome": "strengthened",
+          "note": "[[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 4]] adds a scoped account of human and technical receivers being overwhelmed, and [[steve-yegge-steve-yegge-on-x-evi-85476143fb67#Claim 1]] recommends pacing output to the surrounding operation. This strengthens the mechanism of mismatched change speeds, not an implemented coordination of all technical, institutional, social, and cultural layers or a comparative integration result. His separate 2027 cultural forecasts are not observed pace-layer outcomes."
         }
       ],
       "resolution_target": null

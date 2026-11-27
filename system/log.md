@@ -413,3 +413,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-11-20-how-ai-native-companies-turn-every-employee-into-an-intrapreneur.md` as `evidence/sources/how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374.md` with 35 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
+
+## [2026-11-27] evidence | Ingest Steve Yegge (@Steve_Yegge) on X
+
+- Captured and finalized `raw/web/2026-11-27-steve-yegge-steve-yegge-on-x.md` as `evidence/sources/steve-yegge-steve-yegge-on-x-evi-85476143fb67.md` with 18 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 2 Wiki page(s) cite the resulting Evidence.
