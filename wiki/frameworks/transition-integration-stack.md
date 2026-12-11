@@ -4,7 +4,7 @@ type: framework
 title: Transition integration stack
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-09-06
+updated_at: 2026-12-05
 tags: ["transitions", "sociotechnical-systems", "change"]
 relationships:
   - type: operationalizes
@@ -34,6 +34,9 @@ evidence:
   - "[[let-it-crash-how-to-steer-what-comes-after-evi-46e9cb77dc3d#Claim 10]]"
   - "[[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 12]]"
   - "[[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 13]]"
+  - "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]]"
+  - "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 6]]"
+  - "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 8]]"
 ---
 
 # Transition integration stack
@@ -52,6 +55,8 @@ State whose flourishing, agency, safety, and public value the transition should 
 
 Describe what the technology can and cannot do, under which conditions, and what complementary data, infrastructure, interfaces, and expertise it requires. Separate a demonstration from a deployable system. During a boom or replacement cycle, distinguish durable substrate and learned practice from depreciating components, stranded capacity, and dependencies that may not survive repricing.
 
+Map changes in engineering practice alongside changes in production capability. Wardley argues that [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5|LLMs can accelerate an existing loss of system understanding]] and that [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 6|practices take time to co-evolve]]. Treat this as a diagnostic hypothesis: faster output should not stand in for evidence that people can still understand and recover the resulting system.
+
 ### 3. Workflow and task boundaries
 
 Map the whole practice, including interpretation, coordination, exceptions, specification, and accountability between benchmarkable tasks. Decide where work moves rather than inferring job replacement from task performance.
@@ -59,6 +64,8 @@ Map the whole practice, including interpretation, coordination, exceptions, spec
 ### 4. Institutional pace layers
 
 Identify the layers that can experiment quickly and those that change slowly because they stabilize standards, rights, trust, infrastructure, or identity. Design interfaces and reversible probes between them instead of demanding one transition speed. Name safeguards, alternatives, education, retraining capacity, and cultural capacities that must exist before a shock because they cannot be improvised inside a narrow crisis window. Treat later aggregate prosperity as distinct from the losses borne by the first displaced cohort.
+
+Separate learning from failure from a claim that failure is necessary. Wardley [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 8|welcomes outage shocks as drivers of practice change]], but does not establish their learning benefit or compare less harmful alternatives. For an incident-driven transition, assess the actual practice changes, affected-party losses, and preventive counterfactual rather than treating an outage itself as evidence of progress.
 
 ### 5. Epistemic fluency and inclusion
 
@@ -105,6 +112,8 @@ For AI-assisted radiology, the capability layer measures bounded image tasks. Th
 - [[red-lining-ai-evi-946f46f44c16#Claim 2|Red-lining AI — claim 2]] distinguishes selective opposition from categorical rejection.
 - [[let-it-crash-how-to-steer-what-comes-after-evi-46e9cb77dc3d#Claim 3|Let It Crash — claim 3]] distinguishes predicted durable AI substrate from depreciating hardware; [[let-it-crash-how-to-steer-what-comes-after-evi-46e9cb77dc3d#Claim 6|claim 6]], [[let-it-crash-how-to-steer-what-comes-after-evi-46e9cb77dc3d#Claim 7|claim 7]], and [[let-it-crash-how-to-steer-what-comes-after-evi-46e9cb77dc3d#Claim 10|claim 10]] add rebuild capacity, slow-built purpose institutions, and pre-crisis readiness.
 - [[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 12|The Cognitive Revolution — claim 12]] uses Engels' pause to separate aggregate gains from first-cohort losses; [[the-cognitive-revolution-when-machines-do-the-thinking-evi-45a1a23ce86b#Claim 13|claim 13]] argues that faster AI-era role change may outrun education, retraining, and safety nets, while leaving its illustrative transition times unsupported.
+
+- [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5|Simon Wardley on human understanding — claim 5]] interprets the gap between faster production and engineering practice; [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 6|claim 6]] proposes co-evolution, while [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 8|claim 8]] makes a contested normative case for outage shocks rather than demonstrating that shocks are necessary or beneficial.
 
 ## Relationships
 

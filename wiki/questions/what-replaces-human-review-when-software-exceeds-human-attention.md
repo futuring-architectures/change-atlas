@@ -4,7 +4,7 @@ type: question
 title: What replaces human review when software exceeds human attention?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-11-20
+updated_at: 2026-12-05
 tags:
   - software-assurance
   - code-review
@@ -43,6 +43,9 @@ The candidate software-work Trend moves people from writing and reading implemen
 - Ball reports overloaded pull-request review under unchanged ticket-based processes in informal London conversations: [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 4|the scoped review-queue report]]. He proposes asking what evidence would justify confidence in a change before deciding which tools should supply it, including tools built by agents themselves: [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 7|goal-first assurance design]] and [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 6|peripheral tool-building]].
 - [[thorsten-ball-thorstenball-on-x-evi-aadd25aa2934#Claim 8|Thorsten Ball on X — claim 8]] adds candidate evidence channels: traced end-to-end execution, demo videos, production probes, anonymized production-data replays, and agent-inspectable debugging environments. These are design proposals, not demonstrated replacements for review; a convincing demonstration need not cover failure paths or establish correctness.
 
+- Wardley proposes [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10|small deterministic tools shared by people and agents]], [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 13|built in response to repeated diagnostic needs]] and assembled into [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 14|a system-specific tool suite]]. His goal is [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12|human understanding with less code reading, not AI explanation as a substitute]]. The proposed [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 15|extension of TDD habits]] does not establish that a generated tool or test suite is sufficient assurance.
+- Wardley also describes [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 3|dependence on model repair when people lack a diagnostic route]]. His [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 2|report of opaque multimillion-line systems]] is uncorroborated, and he [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 1|has not investigated the cited outages]]. The recovery mechanism therefore remains a hypothesis, not incident attribution.
+
 ## Missing or discriminating evidence
 
 - Comparative defect, security, recovery, and maintenance outcomes for reviewed and unread generated code.
@@ -51,6 +54,7 @@ The candidate software-work Trend moves people from writing and reading implemen
 - Accountability mechanisms when no person can explain the implementation line by line.
 - Evidence that inherited controls enforce intended limits across workflows, including revocation, exception paths, and common failures in shared infrastructure.
 - Comparative evidence that generated assurance tools increase justified confidence and detect consequential failures rather than merely produce persuasive traces or demonstrations; include generator–verifier shared blind spots, replay representativeness, privacy, and the risk of production probes.
+- Whether maintainers can diagnose, recover, and make safe changes using a tool suite when the generating model is unavailable or wrong, including transfer to someone who did not build the tools. Compare that ability with code reading and model explanations on the same failures.
 
 ## Suggested next sources or actions
 
@@ -59,10 +63,11 @@ The candidate software-work Trend moves people from writing and reading implemen
 - Track both code-reading coverage and outcome measures so lower review does not become a self-validating efficiency target.
 - Compare case-by-case approval with tested reusable constraints and risk-based escalation, while measuring bypasses, intervention effectiveness, and downstream work.
 - Start with explicitly specified behaviors, failure classes, and acceptance criteria; compare existing diff review with candidate evidence bundles on the same changes. Include seeded faults and independent outcome checks, total reviewer effort, escaped defects, and recovery costs before reducing review requirements.
+- Test system-specific diagnostic tools against independent behavior and fault checks; do not infer correct coverage or human comprehension merely from deterministic execution or lower token use. Wardley's [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 11|hallucination and cost benefits]] are unmeasured claims, not demonstrated properties of the proposed workflow.
 
 ## Resolution
 
-_Open. The corpus now supplies a concrete outer-loop pattern, calibration practices, and a goal-first assurance-tool design space, but it does not establish that these controls scale, remain independent, or provide sufficient assurance for consequential generated systems._
+_Open. The corpus supplies an outer-loop pattern, calibration practices, and a goal-first assurance-tool design space. System-specific tools add a human-recoverability test, but the evidence does not establish that these controls scale, remain independent, preserve understanding, or provide sufficient assurance for consequential generated systems._
 
 ## Relationships
 

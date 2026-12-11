@@ -1029,6 +1029,12 @@
           "date": "2026-10-09",
           "outcome": "strengthened",
           "note": "Claims 37–38 make expert handling of complex cases an input to worker-complementary applications and advocate permission, control, and compensation for deliberately producing that data. This strengthens expertise as infrastructure and a proposed transfer mechanism, but does not test legacy-system retention, fidelity of tacit capture, or comparative transition outcomes. The cumulative qualified status remains appropriate."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 4]] interprets corporate legacy opacity as predating LLMs, while [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]] proposes tools to preserve human understanding. Neither examines specialist retention during replacement, tacit-knowledge transfer, or the boundary between instrumented and embodied expertise. The qualified proposition remains unchanged; legacy opacity is not evidence that every legacy system retains adequate expertise."
         }
       ],
       "resolution_target": null
@@ -2290,6 +2296,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]] reports that employee-built applications still need review, security, maintenance, and production infrastructure. It supplies no comparative diffusion rates for creation and evaluation, or outcomes for novice ownership, maintenance, and recourse. The existing qualified statement therefore remains unresolved."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 2]] reports opaque LLM-generated applications and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]] proposes tooling. The post does not compare the diffusion rates of creation and reliable evaluation, identify novice builders, or measure ownership, maintenance, and recourse. Uncorroborated examples of missing understanding do not resolve the proposition's comparative and qualified claims."
         }
       ],
       "resolution_target": null
@@ -2456,6 +2468,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]] reports code generation running ahead of review, testing, and deployment in examples attributed to the customer-interview study. This adds scoped support for the verification-bottleneck mechanism, not a measured queue, representative prevalence, or proof that verification rather than deployment or another complement is the binding resource in every case."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 2]] questions human understanding where models produce specifications, tests, and proofs, while [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] prioritizes human understanding over code reading. This concerns adequacy and independence of assurance, not a measured shortage of verification capacity, queue, latency, or identified rate-limiting resource. [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 1]] expressly does not establish an outage cause."
         }
       ],
       "resolution_target": null
@@ -2688,6 +2706,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 22]] recommends bounded autonomy, experimentation, and lessons that alter later arrangements, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 23]] calls for recurring redesign. The article supplies neither an explicit reversible-probe design nor a comparative adaptation result against organizations following one forecast; revision alone does not establish the full proposition."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 6]] proposes practice co-evolution and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 8]] welcomes outage shocks as learning pressure. Neither describes a bounded reversible probe, an explicit revision record, or comparative organizational adaptation. Failure-driven learning is not equivalent to reversible experimentation, and the post does not show that shocks are necessary or beneficial."
         }
       ],
       "resolution_target": null
@@ -3234,7 +3258,12 @@
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]]",
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]]",
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5]]",
-        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6]]"
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6]]",
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 3]]",
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]]",
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]]",
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]]",
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 15]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3366,6 +3395,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]] explains why faster tasks can move bottlenecks, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]] reports downstream software requirements, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5]] adds a translation feature disabled for lack of matching support, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6]] defines absorption as dependable organizational work. Together they strengthen the complementary architecture-and-absorption mechanism, not a measured change in relative value or evidence that the translation feature had shipped or failed on accuracy."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "strengthened",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]] interprets faster LLM-assisted production as amplifying a practice problem, and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 3]] identifies a potential recovery dependency. [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]], [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]], and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 15]] propose system-specific deterministic tools and development practices that preserve human understanding instead of only increasing code output. This strengthens the complementary assurance-and-engineering rationale, not a measured increase in relative value, a validated tooling outcome, or causal attribution of any outage."
         }
       ],
       "resolution_target": null
@@ -3410,7 +3445,10 @@
         "[[ai-is-making-systems-thinking-more-valuable-evi-d698feaae662#Claim 20]]",
         "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 7]]",
         "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 16]]",
-        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]]"
+        "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 29]]",
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]]",
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]]",
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 14]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3518,6 +3556,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]] gives a gardener final admission authority but does not specify human inspection, refusal, override, or recourse. Its intended protection of shared data is distinct from preserving human agency, and no comparative machine-performance or agency outcome is supplied. The proposal neither establishes the predicted trade-off nor resolves its human-control condition."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "strengthened",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]] proposes tools that both humans and agents can use, [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] explicitly rejects replacing human understanding with model explanation, and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 14]] places those tools in a system-specific development environment. This strengthens the rationale for inspectable human interfaces alongside agent-compatible machinery. The post supplies no comparative performance or agency result, tested stopping or appeal mechanism, or proof that deterministic tools are correct; recourse remains unresolved."
         }
       ],
       "resolution_target": null
@@ -3638,6 +3682,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 6]] reports turnover intentions and [[how-ai-native-companies-turn-every-employee-into-an-intrapreneur-evi-4d699a454374#Claim 26]] proposes connecting exploration with operations. Neither specifies a renewal-capacity measure, capability replenishment pathway, or comparative long-run preservation outcome. Retaining exploratory participation is distinct from demonstrating renewed human or institutional capacity."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]] warns against speed without understanding and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] prioritizes human comprehension. The post does not define a renewal-capacity measure, replenishment pathway, or comparative long-run preservation outcome. Maintaining a diagnostic route is relevant but is not itself evidence that an organization measures or renews capacity."
         }
       ],
       "resolution_target": null
@@ -3768,6 +3818,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17]] predicts greater voluntary effort, [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18]] reports increased personal willingness, and [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 19]] imagines richer cultures of thought. Motivation and assisted ambition are not longitudinal independent-capacity measures and do not test the effects of removed practice or a preservation design. They therefore neither establish nor refute delayed capacity loss."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 3]] describes missing human recovery capacity and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] opposes substituting model explanation for understanding. Neither establishes that people first possessed and then lost competence through removed practice, nor supplies longitudinal challenge, verification, or participation measures. System opacity can arise without the proposition's delayed individual-capacity-loss mechanism."
         }
       ],
       "resolution_target": null
@@ -3903,6 +3959,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7]] makes stewardship persist beyond individual users, [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 12]] identifies downstream leverage, and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 15]] proposes freshness and type checks. [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 16]] identifies shared-quality risk. This strengthens maintained and testable context as an organizational asset mechanism, not demonstrated ownership rights, a documentation-volume comparison, or measured compounding value. The author's Notion affiliation and hypothetical examples do not supply independent implementation evidence."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]] and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 14]] propose system-specific diagnostic tooling, while [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] distinguishes human understanding from model explanation. The post does not specify owned organizational context, stewardship, documentation-volume comparisons, or asset value. A contextual tool suite is not automatically an owned and testable organizational knowledge base."
         }
       ],
       "resolution_target": null
@@ -4008,6 +4070,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5]] illustrates a technical-service-capacity mismatch, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]] identifies authority limits, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]] adds worker incentives. The article does not specify a coordinated technical, institutional, social, and cultural pace-layer response or compare it with a single rollout. Diagnosing multiple constraints is not evidence of the proposed coordination method."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]] distinguishes production capability from engineering practice and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 6]] proposes co-evolution over time. The post neither specifies coordination across technical, institutional, social, and cultural pace layers nor compares it with a single rollout. [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 8]]'s welcome for outage shocks does not establish a successful integration method."
         }
       ],
       "resolution_target": null
@@ -4175,6 +4243,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 2]] concerns attributed application value and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]] distinguishes task speed from organizational performance. Neither diagnoses artifact creation as a proxy for human understanding nor evaluates retention, judgment, or a replacement assessment method. A system-outcome orientation alone does not resolve the proposition."
+        },
+        {
+          "source": "evi-37ad25f972b7",
+          "date": "2026-12-05",
+          "outcome": "no_change",
+          "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] prioritizes human system understanding over code reading or model explanations, but the post does not test artifact production as a proxy for human understanding, retained judgment, or system outcomes. [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]] offers tooling rather than a validated assessment rubric. The human-comprehension goal is compatible with the proposition without resolving its particular evaluation mechanism."
         }
       ],
       "resolution_target": null

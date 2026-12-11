@@ -4200,6 +4200,22 @@
       "raw_sha256": "781d19a23775dfb8302043ec1678294939366019d50ef1a3c1a2fa899988c89c",
       "source_url": "https://x.com/Steve_Yegge/status/2121671447810888185",
       "status": "complete"
+    },
+    "raw/web/2026-12-05-x-any-thoughts-on-the-recent-outages-me-not-something-ive-looked-into-ive-been-b.md": {
+      "affected_wiki": [
+        "wiki/concepts/cognitive-debt.md",
+        "wiki/frameworks/transition-integration-stack.md",
+        "wiki/questions/what-replaces-human-review-when-software-exceeds-human-attention.md"
+      ],
+      "canonical_url": "https://www.linkedin.com/posts/simonwardley_x-any-thoughts-on-the-recent-outages-activity-7532459109988728832-P-lY",
+      "claim_count": 15,
+      "completed_at": "2026-12-05",
+      "evidence_file": "evidence/sources/simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7.md",
+      "evidence_id": "evi-37ad25f972b7",
+      "mode": "steady_state_url",
+      "raw_sha256": "701db527b1e518d4b3c9be33f1e24fbbc1e471b95f67c775c77338fdadeca8f0",
+      "source_url": "https://www.linkedin.com/posts/simonwardley_x-any-thoughts-on-the-recent-outages-share-7532459107220570112-FWYn",
+      "status": "complete"
     }
   },
   "schema_version": 1
