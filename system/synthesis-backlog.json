@@ -112,6 +112,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]] report broader roles, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 14]] requires designed authority. Neither broader responsibilities nor agent stop rights establish distributed stewardship, affected-party control, or a comparative transfer of decision power in conventional firms."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 11]] proposes team ownership of an agent, while [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 28]] reports senior executives receiving broad data access. Neither specifies a transfer of formal decision rights to distributed stewards or comparative governance outcomes. Shared use and increased executive visibility are not distributed stewardship."
         }
       ],
       "resolution_target": null
@@ -767,7 +773,9 @@
         "[[when-the-models-get-better-your-tam-should-go-up-evi-29342fde9096#Claim 6]]",
         "[[applied-ai-doesnt-work-evi-f6f3996faaab#Claim 13]]",
         "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 4]]",
-        "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 17]]"
+        "[[ask-for-what-you-want-is-a-key-skill-for-the-21st-century-evi-1ec76f5e388c#Claim 17]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 18]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 19]]"
       ],
       "relevant_collections": [
         "nature-of-the-firm-ecosystems",
@@ -828,6 +836,12 @@
           "date": "2026-11-06",
           "outcome": "no_change",
           "note": "[[the-organisation-as-software-evi-ed5cace33a3c#Claim 11]] separates role from model and [[the-organisation-as-software-evi-ed5cace33a3c#Claim 12]] treats model choice as configurable. The essay does not examine unannounced upstream drift, prescribe continuous product revalidation after substitution, or compare recovery outcomes. Intended replaceability does not establish behavioral portability."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "strengthened",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 18]] reports different effects from the same skills across model generations and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 19]] forecasts a shift toward organizational context rather than tactical recipes. This strengthens the mechanism requiring revalidation of model-dependent behavior, not a version-specific benchmark, proof that every skill should be shortened, or demonstrated drift-management effectiveness."
         }
       ],
       "resolution_target": null
@@ -1209,7 +1223,10 @@
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]]",
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]]",
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13]]",
-        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 20]]"
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 20]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 24]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25]]"
       ],
       "relevant_collections": [
         "nature-of-the-firm-culture",
@@ -1385,6 +1402,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]] report combined technical and customer-facing responsibilities, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 20]] reports redeployment toward bottlenecks, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13]] shows difficult exceptions shifting to staff in an abandoned workflow. These study-derived examples strengthen the role-recomposition mechanism, not a representative occupational trajectory, successful worker development, or proof that exception burdens were adequately supported."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "strengthened",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]] assigns practitioner discovery, library evaluation and maintenance, and leadership purpose-setting. [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 24]] and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25]] propose appropriate human contact, facilitation, and organizational auditing. These strengthen the proposed orchestration-and-evaluation direction, not an observed occupational transition or evidence that software can inherit human accountability."
         }
       ],
       "resolution_target": null
@@ -1487,6 +1510,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 7]] proposes reducing expertise-dependent hand-offs and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]] interprets resistance through identity and incentives. Neither examines AI substitution for colleagues as a cause of lost apprenticeship, recognition, or shared meaning. Professional-identity concerns alone do not establish that relational-learning mechanism."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 7]] identifies relational limits and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 10]] interprets status effects of visible AI use. Neither measures AI substitution for colleagues as a cause of lost apprenticeship, recognition, or shared meaning. [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 12]]'s transactive-memory proposal is not evidence that developmental loss occurred or was prevented."
         }
       ],
       "resolution_target": null
@@ -1520,7 +1549,10 @@
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]]",
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 11]]",
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]]",
-        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]]"
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 2]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 4]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 33]]"
       ],
       "relevant_collections": [
         "power-to-creators-gameplay",
@@ -1611,6 +1643,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 3]] distinguishes local speed from system performance, [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 11]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]] identify authority limits beyond an individual application, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]] adds incentives and gain distribution. This strengthens the mechanism of coordination and organizational commitment constraining faster production, not a measurement of their scarcity relative to ideation or a demonstration that generated artifacts were competent."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "strengthened",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 2]] describes organizational strain around faster small teams, [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 4]] distinguishes private accounts from collective advantage, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 33]] makes expansion a coordination problem. This strengthens the collective-commitment mechanism, not a measured ranking of commitment against ideation or an independently verified 10–100x productivity result."
         }
       ],
       "resolution_target": null
@@ -1689,6 +1727,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 6]] illustrates a natural-language profitability question coordinating several business systems, but it is explicitly hypothetical. It adds neither a demonstrated organizational control surface nor measured execution, exception handling, or authority enforcement. The scenario does not establish adoption of the proposition."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 26]] describes models assigning work and constructing workflows, while [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 28]] reports executives asking agents for priorities. Neither demonstrates a natural-language organizational control surface with executable authority, exception handling, and measured outcomes. An operating-system proposal is not evidence that natural-language control has been implemented."
         }
       ],
       "resolution_target": null
@@ -2164,6 +2208,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 17]] forecasts semantic requests between personal agents and shared stewards. It does not observe activity leaving firms for networks, compare coordination costs, or change a firm's economic boundary. Protocol-mediated access to a company resource is narrower than a firm-to-network transition."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 22]] reports a large agent project and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 30]] reports shared task-list coordination inside one team. Neither observes economic activity moving from firms to networks, compares transaction costs, or establishes a changed firm boundary. Agent-agent coordination is not itself a firm-to-network transition."
         }
       ],
       "resolution_target": null
@@ -2302,6 +2352,12 @@
           "date": "2026-12-05",
           "outcome": "no_change",
           "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 2]] reports opaque LLM-generated applications and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]] proposes tooling. The post does not compare the diffusion rates of creation and reliable evaluation, identify novice builders, or measure ownership, maintenance, and recourse. Uncorroborated examples of missing understanding do not resolve the proposition's comparative and qualified claims."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 22]] reports agent count and generated code volume, while [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]] proposes shared-library testing. The article does not compare the diffusion rates of creation and reliable evaluation or test novice ownership, maintenance, and recourse. Scale of generation does not resolve the qualified proposition."
         }
       ],
       "resolution_target": null
@@ -2474,6 +2530,12 @@
           "date": "2026-12-05",
           "outcome": "no_change",
           "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 2]] questions human understanding where models produce specifications, tests, and proofs, while [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] prioritizes human understanding over code reading. This concerns adequacy and independence of assurance, not a measured shortage of verification capacity, queue, latency, or identified rate-limiting resource. [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 1]] expressly does not establish an outage cause."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 15]] concerns skill selection and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25]] proposes organizational auditing. Neither measures verification demand, receiving capacity, review latency, or a binding rate limit. A proposed auditor and an instruction-retrieval failure are different from evidence that verification capacity is the bottleneck."
         }
       ],
       "resolution_target": null
@@ -2924,14 +2986,19 @@
     },
     {
       "id": "prp-a96b7e122ee3",
-      "statement": "Shared AI surfaces may preserve collective sensemaking better than one-person, one-model, one-history interaction.",
-      "status": "open",
+      "statement": "Shared AI surfaces may preserve collective sensemaking better than private model histories when role, disclosure, and authority boundaries are agreed; a shared channel alone can instead create confusion and unwanted exposure.",
+      "status": "qualified",
       "origin_collection": "how-we-learn-futuring",
       "surfaced_in": "wiki/hubs/futuring",
       "evidence": [
         "[[how-hannah-arendts-table-metaphor-can-help-us-design-ai-for-shared-users-evi-eb5b205d7d43#Claim 1]]",
         "[[how-hannah-arendts-table-metaphor-can-help-us-design-ai-for-shared-users-evi-eb5b205d7d43#Claim 2]]",
-        "[[the-grease-on-the-barbarians-axe-evi-ef4fffeb267e#Claim 2]]"
+        "[[the-grease-on-the-barbarians-axe-evi-ef4fffeb267e#Claim 2]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 4]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 6]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 8]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 11]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 12]]"
       ],
       "relevant_collections": [
         "how-we-learn-architectures",
@@ -2967,6 +3034,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7]] defines a persistent shared resource and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 15]] proposes company-knowledge maintenance. Neither compares shared human-facing AI surfaces with individual model histories or measures collective sensemaking. Shared context stewardship is not the same intervention as a shared deliberative interface."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "qualified",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 6]] reports confusion in a shared assistant and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 8]] summarizes disclosure and escalation failures in a team study, qualifying the assumption that a shared surface is automatically better. [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 11]] and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 12]] propose agreed roles and selective shared memory. The statement now makes role, disclosure, and authority boundaries explicit; no comparative sensemaking benefit is established, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 30]]'s agent notepad is not a human collective-sensemaking measure."
         }
       ],
       "resolution_target": null
@@ -3038,7 +3111,11 @@
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]]",
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]]",
         "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]]",
-        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 14]]"
+        "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 14]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 5]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 24]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 26]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 33]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3194,6 +3271,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 2]] reports a 0.39 association between organizational change and attributed AI value in a non-representative sample using largely qualitative assessments. [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 8]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 9]] add role-broadening examples, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 12]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 14]] distinguish redesign authority from capability. This strengthens the redesign rationale and its observational support, not causal superiority over inherited-role insertion, independent financial ROI, or validation of a particular operating model. These findings share one underlying Anthropic study."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "strengthened",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 5]] separates AI participation from shared infrastructure and organizational redesign, [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 24]] locates human involvement inside agent-led execution, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 26]] proposes redesigned work routing. [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 33]] supplies the expansion rationale. These strengthen the redesign hypothesis without a comparative outperformance result; [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 32]] is the same Anthropic study already represented through Winter-Tear, not a new independent sample."
         }
       ],
       "resolution_target": null
@@ -3263,7 +3346,10 @@
         "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]]",
         "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]]",
         "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]]",
-        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 15]]"
+        "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 15]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 2]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25]]"
       ],
       "relevant_collections": [
         "how-we-learn-sustaining",
@@ -3401,6 +3487,12 @@
           "date": "2026-12-05",
           "outcome": "strengthened",
           "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]] interprets faster LLM-assisted production as amplifying a practice problem, and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 3]] identifies a potential recovery dependency. [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]], [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]], and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 15]] propose system-specific deterministic tools and development practices that preserve human understanding instead of only increasing code output. This strengthens the complementary assurance-and-engineering rationale, not a measured increase in relative value, a validated tooling outcome, or causal attribution of any outage."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "strengthened",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 2]] interprets local acceleration as an absorption problem, [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]] requires ongoing stewardship of shared capability, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25]] adds organizational auditing to agent production. This strengthens the complementary coordination-and-assurance mechanism, not a measured increase in relative architectural value or a demonstration that the proposed roles work."
         }
       ],
       "resolution_target": null
@@ -3562,6 +3654,12 @@
           "date": "2026-12-05",
           "outcome": "strengthened",
           "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]] proposes tools that both humans and agents can use, [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] explicitly rejects replacing human understanding with model explanation, and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 14]] places those tools in a system-specific development environment. This strengthens the rationale for inspectable human interfaces alongside agent-compatible machinery. The post supplies no comparative performance or agency result, tested stopping or appeal mechanism, or proof that deterministic tools are correct; recourse remains unresolved."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 8]] reports social-boundary failures, [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 9]] summarizes pressure-sensitive benchmark behavior, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 26]] proposes shared control infrastructure. The article does not compare machine-performance gains with human agency or test inspection and recourse interfaces. An agreed role or proposed auditor does not resolve enforceable human control."
         }
       ],
       "resolution_target": null
@@ -3688,6 +3786,12 @@
           "date": "2026-12-05",
           "outcome": "no_change",
           "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]] warns against speed without understanding and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] prioritizes human comprehension. The post does not define a renewal-capacity measure, replenishment pathway, or comparative long-run preservation outcome. Maintaining a diagnostic route is relevant but is not itself evidence that an organization measures or renews capacity."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]] assigns skill-library maintenance and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 31]] keeps relational human work consequential. Neither defines a human or institutional renewal measure, replenishment pathway, or comparative long-run capability-preservation outcome. Maintaining a library is not itself evidence of measuring renewal capacity."
         }
       ],
       "resolution_target": null
@@ -3858,7 +3962,11 @@
         "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 7]]",
         "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 12]]",
         "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 15]]",
-        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 16]]"
+        "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 16]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 15]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 19]]",
+        "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 20]]"
       ],
       "relevant_collections": [
         "how-we-learn-transitions"
@@ -3965,6 +4073,12 @@
           "date": "2026-12-05",
           "outcome": "no_change",
           "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 10]] and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 14]] propose system-specific diagnostic tooling, while [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 12]] distinguishes human understanding from model explanation. The post does not specify owned organizational context, stewardship, documentation-volume comparisons, or asset value. A contextual tool suite is not automatically an owned and testable organizational knowledge base."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "strengthened",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 15]] reports a selection cost from unhelpful library material, [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]] assigns testing and maintenance, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 19]] predicts durable value in organizational context. [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 20]] cites internal data access as a source of benefit. These strengthen maintained, usable, testable context over indiscriminate accumulation, not formal ownership rights, a documentation-volume comparison, or independently measured asset value."
         }
       ],
       "resolution_target": null
@@ -4076,6 +4190,12 @@
           "date": "2026-12-05",
           "outcome": "no_change",
           "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 5]] distinguishes production capability from engineering practice and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 6]] proposes co-evolution over time. The post neither specifies coordination across technical, institutional, social, and cultural pace layers nor compares it with a single rollout. [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 8]]'s welcome for outage shocks does not establish a successful integration method."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 2]] describes uneven acceleration and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 7]] identifies relational constraints. The article supplies a taxonomy and stewardship proposals, not a coordinated technical, institutional, social, and cultural pace-layer implementation or comparison with a single rollout."
         }
       ],
       "resolution_target": null
@@ -4131,6 +4251,12 @@
           "date": "2026-11-27",
           "outcome": "strengthened",
           "note": "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 13]] reports resistance after difficult work shifted to staff, while [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 15]] and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 16]] report job-security and workflow-sharing concerns. [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 17]] interprets these through incentives, identity, and gain distribution. This strengthens the non-training mechanism for resistance, but the article does not test persistence after factual correction or demonstrate which governance change resolves the conflict."
+        },
+        {
+          "source": "evi-ee4f4765ef21",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 10]] interprets status and replaceability concerns around visible AI use, while [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 8]] reports mixed reactions to agent behavior. Neither follows resistance after factual objections have been corrected or tests a legitimacy-conflict resolution. Possible motives do not establish that persistence mechanism."
         }
       ],
       "resolution_target": null

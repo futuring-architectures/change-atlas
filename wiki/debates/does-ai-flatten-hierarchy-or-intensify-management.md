@@ -4,12 +4,14 @@ type: debate
 title: Does AI flatten hierarchy or intensify management?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-08-31
+updated_at: 2026-12-11
 tags:
   - hierarchy
   - management
   - ai-agents
 relationships:
+  - type: supported_by
+    target: "[[organizational-ai-multiplayer-patterns]]"
   - type: supported_by
     target: "[[packet-switched-organization-protocol-stack]]"
   - type: qualified_by
@@ -30,6 +32,10 @@ evidence:
   - "[[the-network-always-beats-the-castle-evi-1a4b91886b9a#Claim 11]]"
   - "[[the-network-always-beats-the-castle-evi-1a4b91886b9a#Claim 12]]"
   - "[[the-network-always-beats-the-castle-evi-1a4b91886b9a#Claim 13]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 26]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 27]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 28]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 31]]"
 ---
 
 # Does AI flatten hierarchy or intensify management?
@@ -47,6 +53,8 @@ The packet-switching position makes this mechanism architectural: AI could route
 ## Position B: AI intensifies management
 
 Agents require goals, rules, permissions, evaluation, exception handling, and conflict resolution. Organizations may become top-heavy because leaders can direct much larger populations of digital workers, while new stewards and orchestrators manage the resulting systems. More autonomy at the execution layer can therefore coexist with tighter cybernetic control at the top.
+
+Mollick's [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 26|organizational operating-system proposal]] makes this possibility explicit: information flows upward, instructions downward, and agents allocate work. His [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 28|unnamed-company account of executives with broad data access]] illustrates wider visibility, not a demonstrated transfer of authority or an unlimited span of control. The historical relationship-count argument motivates [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 27|relaxing an information-processing constraint]]; it does not remove managerial obligations or prove that layers disappeared. Mollick also leaves [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 31|expansion versus contraction of human work]] open.
 
 ## Sources of disagreement
 
@@ -80,6 +88,8 @@ The [[packet-switched-organization-protocol-stack|Packet-switched organization p
 - Can peer institutions, craft communities, or protocols replace hierarchy's developmental functions?
 
 ## Relationships
+
+- Supported by [[organizational-ai-multiplayer-patterns|Organizational AI multiplayer patterns]], which places participant-based and shared-infrastructure designs on a separate axis from organizational disruption.
 
 - Supported by the candidate [[packet-switched-organization-protocol-stack|Packet-switched organization protocol stack]].
 - [[hierarchy-as-meaning-infrastructure|Hierarchy as meaning infrastructure]] qualifies both positions.

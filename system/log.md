@@ -433,3 +433,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-12-05-x-any-thoughts-on-the-recent-outages-me-not-something-ive-looked-into-ive-been-b.md` as `evidence/sources/simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7.md` with 15 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 3 Wiki page(s) cite the resulting Evidence.
+
+## [2026-12-11] evidence | Ingest The Organizational AI Gap
+
+- Captured and finalized `raw/web/2026-12-11-the-organizational-ai-gap.md` as `evidence/sources/the-organizational-ai-gap-evi-ee4f4765ef21.md` with 36 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.

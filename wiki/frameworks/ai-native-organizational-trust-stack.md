@@ -4,12 +4,14 @@ type: framework
 title: AI-native organizational trust stack
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-11-27
+updated_at: 2026-12-11
 tags:
   - ai-agents
   - organizational-trust
   - governance
 relationships:
+  - type: operationalizes
+    target: "[[organizational-ai-multiplayer-patterns]]"
   - type: operationalizes
     target: "[[programmable-organization]]"
   - type: qualified_by
@@ -61,6 +63,15 @@ evidence:
   - "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 16]]"
   - "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 17]]"
   - "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 7]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 8]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 11]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 15]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 18]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 19]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 24]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25]]"
 ---
 
 # AI-native organizational trust stack
@@ -87,6 +98,8 @@ Specify task-level success, workflow-level value, failure modes, and independent
 
 For shared context, compare independent task-agent updates with dedicated stewardship on contradictions, stale facts, escaped errors, latency, and maintenance effort. Charriere argues that dedicated curation would be more efficient and reliable; that comparison remains to be demonstrated, including curator bottlenecks and correlated errors: [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 11|the dedicated-curation argument]].
 
+Test a shared skill library as a selection system, not only as isolated instructions. Mollick reports [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 15|useful skills becoming harder to retrieve amid unhelpful ones]] and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 18|changing influence across model generations]]. Assign practitioner discovery, testing and maintenance, and purpose-setting explicitly: [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17|Crowd, Lab, and Leadership]]. Written guidance is not an enforceable authority boundary, even if its predicted durable value lies in organizational systems and culture: [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 19|the skills forecast]].
+
 ### 3. Governance and authority
 
 State who can set goals, change rules, grant permissions, inspect actions, stop execution, and accept consequences. Name who owns each production agent, who monitors its behavior, and who has shutdown authority. Cross-boundary redesign may require executive authority, but operators and affected parties must have more than nominal participation: specify how tacit knowledge, objections, employment consequences, and refusal or appeal enter decisions. Keep recourse and accountability legible when many agents and services interact.
@@ -98,6 +111,8 @@ Make tested controls reusable instead of asking every team to recreate identity,
 Keep the authority map current as the structure changes. A new role, model assignment, or boundary must not leave ownership and escalation pointing to an obsolete arrangement. Dowley proposes agreement, updated ownership and policy, and communication as part of the change; the stack additionally requires that the updated authority be enforced and testable: [[the-organisation-as-software-evi-ed5cace33a3c#Claim 24|dynamic governance]].
 
 Separate a personal agent's request from permission to mutate shared state. Charriere proposes intent-oriented context requests and semantic change proposals, with a gardener deciding admission under the shared system's rules. Apply that as a delegated boundary, not a transfer of ultimate responsibility: named organizational owners still need control over rules, inspection, override, correction, and appeal. Intent messages and an admission agent do not prove an accepted change correct: [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 17|the protocol forecast]] and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18|the proposed final-say boundary]].
+
+For shared-channel work, specify whose expertise or approval is needed rather than always returning to the person who started the task. Include draft visibility, appropriate recipients, conflict among requesters, and human escalation in evaluation. Mollick's [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 7|relational-capability argument]] and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 8|reported disclosure and escalation incidents]] motivate these checks. An [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 11|agreed team role]] and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 24|twilight-style human contact]] are proposals to operationalize, not substitutes for permissions or consent. Separate facilitation from auditing and give oversight effective intervention capacity; [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25|naming an auditor]] does not establish independent assurance.
 
 ### 4. Learning and correction
 
@@ -161,6 +176,8 @@ An agent drafting internal research may appear successful at the artifact layer.
 - [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 17|Butler agents and gardener agents — claim 17]] forecasts intent-based requests; [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18|claim 18]] reserves admission to the shared system's steward without specifying the human governance of that authority.
 
 ## Relationships
+
+- Operationalizes [[organizational-ai-multiplayer-patterns|Organizational AI multiplayer patterns]] by specifying the operating conditions required within each pattern rather than treating a quadrant label as assurance.
 
 - The Framework operationalizes the enabling conditions of a [[programmable-organization|programmable organization]].
 - It is qualified by [[ai-workslop-shifts-cognitive-labor-to-recipients|the workslop burden-shift Signal]].

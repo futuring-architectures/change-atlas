@@ -4,12 +4,14 @@ type: debate
 title: Does cheap intelligence reduce the need for human collaboration?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-07-22
+updated_at: 2026-12-11
 tags:
   - ai
   - collaboration
   - meaning
 relationships:
+  - type: supported_by
+    target: "[[organizational-ai-multiplayer-patterns]]"
   - type: qualifies
     target: "[[collaboration-architecture-choice]]"
   - type: raises_question
@@ -26,6 +28,13 @@ evidence:
   - "[[the-future-worth-building-is-human-evi-d29670f349f2#Claim 4]]"
   - "[[thinking-with-llms-a-reflection-evi-faaa31ee0421#Claim 7]]"
   - "[[thinking-with-llms-a-reflection-evi-faaa31ee0421#Claim 9]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 4]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 6]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 8]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 11]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 12]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 23]]"
+  - "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 33]]"
 ---
 
 # Does cheap intelligence reduce the need for human collaboration?
@@ -41,6 +50,10 @@ When an individual can generate plans, code, analysis, and alternatives with AI,
 ## Position B
 
 **AI changes rather than removes collaboration.** Cheap option generation makes shared commitment, contextual judgment, integration, and responsibility more binding. People still need mechanisms for disagreement and collective action.
+
+Mollick distinguishes [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 4|private AI capability from additional collective advantage]] and argues that [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 33|expansion requires organizational coordination]]. His report of [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 6|an ambiguously directed shared assistant]] and his summary of [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 8|team-study disclosure and escalation failures]] show why a shared channel is not an agreed role. He proposes [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 11|team-owned responsibility]] and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 12|selective contributions to shared knowledge]]; their comparative benefit remains untested here.
+
+Agent-agent coordination is a different object from human collective commitment. Mollick's suggestion that agents with common objectives lack human status conflicts does not establish that a human organization can dispense with negotiation, authority, or development: [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 23|the proposed coordination difference]].
 
 ## Position C
 
@@ -64,9 +77,11 @@ When an individual can generate plans, code, analysis, and alternatives with AI,
 
 ## Current assessment
 
-The evidence defines mechanisms and forecasts, not observed prevalence or outcomes. The Thinking Machines source strengthens the co-adaptation position but is a lab mission statement rather than comparative deployment evidence. Collaboration should be decomposed into production, coordination, evaluation, development, care, and commitment before any claim that AI reduces it.
+The corpus now includes scoped practitioner accounts and attributed study incidents alongside mechanisms, forecasts, and a lab mission statement. These distinguish task capability from effective team participation without establishing representative prevalence, net productivity, or causal superiority of a multiplayer design. Collaboration should be decomposed into production, coordination, evaluation, development, care, and commitment before any claim that AI reduces it. Shared task surfaces do not by themselves demonstrate preserved apprenticeship or collective sensemaking.
 
 ## Relationships
+
+- Supported by [[organizational-ai-multiplayer-patterns|Organizational AI multiplayer patterns]], which separates individual use, shared infrastructure, agent projects, and organizational redesign.
 
 - Qualifies [[collaboration-architecture-choice|Collaboration architecture choice]].
 - Raises [[how-can-ai-mediated-work-preserve-apprenticeship-and-meaning|the apprenticeship and meaning Question]].

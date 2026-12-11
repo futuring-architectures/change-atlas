@@ -4216,6 +4216,23 @@
       "raw_sha256": "701db527b1e518d4b3c9be33f1e24fbbc1e471b95f67c775c77338fdadeca8f0",
       "source_url": "https://www.linkedin.com/posts/simonwardley_x-any-thoughts-on-the-recent-outages-share-7532459107220570112-FWYn",
       "status": "complete"
+    },
+    "raw/web/2026-12-11-the-organizational-ai-gap.md": {
+      "affected_wiki": [
+        "wiki/frameworks/ai-native-organizational-trust-stack.md",
+        "wiki/frameworks/organizational-ai-multiplayer-patterns.md",
+        "wiki/debates/does-ai-flatten-hierarchy-or-intensify-management.md",
+        "wiki/debates/does-cheap-intelligence-reduce-the-need-for-human-collaboration.md"
+      ],
+      "canonical_url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "claim_count": 36,
+      "completed_at": "2026-12-11",
+      "evidence_file": "evidence/sources/the-organizational-ai-gap-evi-ee4f4765ef21.md",
+      "evidence_id": "evi-ee4f4765ef21",
+      "mode": "steady_state_url",
+      "raw_sha256": "22fb17b67ebf1aa1daf84edd2f0bcfa196cb433079307982b81060865f11c6af",
+      "source_url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "status": "complete"
     }
   },
   "schema_version": 1
