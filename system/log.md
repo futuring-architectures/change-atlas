@@ -438,3 +438,8 @@ Append-only record of ingestion, reconciliation, linting, and system operations.
 
 - Captured and finalized `raw/web/2026-12-11-the-organizational-ai-gap.md` as `evidence/sources/the-organizational-ai-gap-evi-ee4f4765ef21.md` with 36 atomic claim(s).
 - Assessed the source against the maintained Wiki and private proposition backlog; 4 Wiki page(s) cite the resulting Evidence.
+
+## [2026-12-11] evidence | Ingest Sarah Guo on intelligence and complementary constraints
+
+- Captured and finalized `raw/web/2026-12-11-sarah-guo-saranormous-on-x.md` as `evidence/sources/sarah-guo-saranormous-on-x-evi-4f226690cf33.md` with 12 atomic claim(s).
+- Assessed the source against the maintained Wiki and private proposition backlog; 3 Wiki page(s) cite the resulting Evidence.

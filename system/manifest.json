@@ -4217,6 +4217,22 @@
       "source_url": "https://www.linkedin.com/posts/simonwardley_x-any-thoughts-on-the-recent-outages-share-7532459107220570112-FWYn",
       "status": "complete"
     },
+    "raw/web/2026-12-11-sarah-guo-saranormous-on-x.md": {
+      "affected_wiki": [
+        "wiki/concepts/abundance-relocates-bottlenecks.md",
+        "wiki/frameworks/intelligence-to-productivity-pathways.md",
+        "wiki/debates/will-cheaper-software-commoditize-advantage-or-deepen-scale-moats.md"
+      ],
+      "canonical_url": "https://x.com/saranormous/status/2127977232203469110",
+      "claim_count": 12,
+      "completed_at": "2026-12-11",
+      "evidence_file": "evidence/sources/sarah-guo-saranormous-on-x-evi-4f226690cf33.md",
+      "evidence_id": "evi-4f226690cf33",
+      "mode": "steady_state_url",
+      "raw_sha256": "380bb22bbfb479345b7811fbecfa45b3d5a3ee3762d28a8f0ac73a6feb03def4",
+      "source_url": "https://x.com/saranormous/status/2127977232203469110",
+      "status": "complete"
+    },
     "raw/web/2026-12-11-the-organizational-ai-gap.md": {
       "affected_wiki": [
         "wiki/frameworks/ai-native-organizational-trust-stack.md",

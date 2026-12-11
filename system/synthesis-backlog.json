@@ -918,6 +918,12 @@
           "date": "2026-11-27",
           "outcome": "no_change",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 5]] interprets individual subscription economics and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 14]] distinguishes token capacity from organizational outcomes. Neither demonstrates model optimization, task-specific model choice, or useful intelligence per dollar. Procurement framing and an invoice unit are not a measured utility-to-cost comparison."
+        },
+        {
+          "source": "evi-4f226690cf33",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 3]] proposes diminishing returns above an intelligence threshold and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11]] recommends identifying the actual constraint. Neither supplies a model-selection policy, useful-intelligence-per-dollar measure, enterprise cost comparison, or observed optimization shift. Sufficient capability and cost-effective capability are related but different claims."
         }
       ],
       "resolution_target": null
@@ -1649,6 +1655,12 @@
           "date": "2026-12-11",
           "outcome": "strengthened",
           "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 2]] describes organizational strain around faster small teams, [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 4]] distinguishes private accounts from collective advantage, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 33]] makes expansion a coordination problem. This strengthens the collective-commitment mechanism, not a measured ranking of commitment against ideation or an independently verified 10–100x productivity result."
+        },
+        {
+          "source": "evi-4f226690cf33",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 4]] identifies personal and relational factors in individual achievement, while [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11]] prioritizes constraint diagnosis. Neither compares collective commitment and judgment with ideation or observes organizational commitment constraining competent generated artifacts. Objective choice and personal conviction are not the same as collective commitment."
         }
       ],
       "resolution_target": null
@@ -1968,6 +1980,12 @@
           "date": "2026-11-20",
           "outcome": "no_change",
           "note": "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 27]] proposes a discoverable single-capability business and [[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 18]] forecasts platform routing power. The essay supplies no occasional-use niche-tool economics, demand, discovery costs, retention, or observed concentration. It identifies an adjacent opportunity and risk without testing the proposition's specific economic mechanism."
+        },
+        {
+          "source": "evi-4f226690cf33",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 9]] treats distribution as accumulated market access and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 7]] distinguishes software quality from reproducing a firm. The post does not examine agent-mediated discovery, occasional-use niche-tool economics, or concentration in an agent layer. It qualifies an assumption that intelligence alone supplies access without testing the proposition's specific routing mechanism."
         }
       ],
       "resolution_target": null
@@ -2536,6 +2554,12 @@
           "date": "2026-12-11",
           "outcome": "no_change",
           "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 15]] concerns skill selection and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25]] proposes organizational auditing. Neither measures verification demand, receiving capacity, review latency, or a binding rate limit. A proposed auditor and an instruction-retrieval failure are different from evidence that verification capacity is the bottleneck."
+        },
+        {
+          "source": "evi-4f226690cf33",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 8]] uses clinical evidence and regulatory authorization to illustrate limits to reasoning, but supplies no verification queue, evaluation capacity, or AI-enabled organizational rate-limit comparison. Elapsed evidence generation and institutional approval must not be relabeled as proof that AI verification capacity is the binding resource."
         }
       ],
       "resolution_target": null
@@ -2774,6 +2798,12 @@
           "date": "2026-12-05",
           "outcome": "no_change",
           "note": "[[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 6]] proposes practice co-evolution and [[simon-wardley-on-human-understanding-and-engineering-practice-evi-37ad25f972b7#Claim 8]] welcomes outage shocks as learning pressure. Neither describes a bounded reversible probe, an explicit revision record, or comparative organizational adaptation. Failure-driven learning is not equivalent to reversible experimentation, and the post does not show that shocks are necessary or beneficial."
+        },
+        {
+          "source": "evi-4f226690cf33",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11]] recommends understanding constraints before applying intelligence. The post does not describe bounded reversible probes, an explicit revision record, or comparative organizational adaptation against a single forecast. Good problem diagnosis is not itself evidence for the probe-and-revision proposition."
         }
       ],
       "resolution_target": null
@@ -2980,6 +3010,12 @@
           "date": "2026-11-27",
           "outcome": "qualified",
           "note": "[[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 17]] proposes intent-oriented requests and [[nicholas-charriere-on-x-butler-agents-and-gardener-agents-x-evi-0f104b32eed7#Claim 18]] reserves admission to a shared steward. This makes deployment authority explicit but leaves who authorizes, inspects, overrides, or contests the steward unspecified. It therefore qualifies the governance design rather than demonstrating effective enforcement, model commoditization, ownership, or viable exit; cumulative qualified status is retained."
+        },
+        {
+          "source": "evi-4f226690cf33",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 8]] distinguishes capability from institutional authorization and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 9]] preserves market access as a complement. Neither observes model commoditization or a shift in the effective locus of AI governance, nor tests deployment controls, ownership, or viable exit. The clinical example is not current regulatory guidance or an AI-governance intervention."
         }
       ],
       "resolution_target": null
@@ -3277,6 +3313,12 @@
           "date": "2026-12-11",
           "outcome": "strengthened",
           "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 5]] separates AI participation from shared infrastructure and organizational redesign, [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 24]] locates human involvement inside agent-led execution, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 26]] proposes redesigned work routing. [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 33]] supplies the expansion rationale. These strengthen the redesign hypothesis without a comparative outperformance result; [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 32]] is the same Anthropic study already represented through Winter-Tear, not a new independent sample."
+        },
+        {
+          "source": "evi-4f226690cf33",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11]] recommends constraint-first diagnosis and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 12]] describes complementary factors after a limit is removed. Neither specifies a workflow and decision-right redesign, compares it with inherited-role insertion, or establishes organizational outperformance. A diagnostic principle alone does not demonstrate the proposed organizational mechanism."
         }
       ],
       "resolution_target": null
@@ -3493,6 +3535,12 @@
           "date": "2026-12-11",
           "outcome": "strengthened",
           "note": "[[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 2]] interprets local acceleration as an absorption problem, [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 17]] requires ongoing stewardship of shared capability, and [[the-organizational-ai-gap-evi-ee4f4765ef21#Claim 25]] adds organizational auditing to agent production. This strengthens the complementary coordination-and-assurance mechanism, not a measured increase in relative architectural value or a demonstration that the proposed roles work."
+        },
+        {
+          "source": "evi-4f226690cf33",
+          "date": "2026-12-11",
+          "outcome": "no_change",
+          "note": "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 7]] distinguishes software from a complete business, [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 8]] distinguishes judgment from elapsed evidence and authorization, and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 12]] states that complements matter more after a constraint is removed. This is compatible with the broad complementary-asset rationale, but does not identify architecture, assurance, or institutional absorption as the relevant complement or measure their relative value. General constraint migration is not evidence for every particular scarce layer."
         }
       ],
       "resolution_target": null

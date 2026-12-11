@@ -4,7 +4,7 @@ type: concept
 title: Abundance relocates bottlenecks
 status: candidate
 created_at: 2026-07-14
-updated_at: 2026-11-27
+updated_at: 2026-12-11
 tags:
   - abundance
   - bottlenecks
@@ -47,6 +47,11 @@ evidence:
   - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4]]"
   - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5]]"
   - "[[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 3]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 9]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 10]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 12]]"
 ---
 
 # Abundance relocates bottlenecks
@@ -68,6 +73,12 @@ His report of greater willingness to work is one person's experience, not a popu
 ## Organizational absorption
 
 Winter-Tear distinguishes using AI from [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6|absorbing it into dependable work]]. His account of Anthropic's interviews reports [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4|code production outpacing review and deployment]] and a manufacturer that [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5|disabled a ten-language translation feature because matching customer support was unavailable]]. The latter is a service-system constraint, not a demonstrated failure of translation accuracy. Both examples make downstream capacity part of the value calculation rather than treating a working local feature as a complete organizational capability.
+
+## Intelligence thresholds and complementary assets
+
+Guo adds a threshold hypothesis: once enough intelligence is available for an ambition, [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 3|further intelligence may have diminishing returns]] while other factors remain binding. Removing one constraint can therefore [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 12|raise the importance of its complements]]. The post offers a conceptual argument, not a measured threshold or evidence that most domains have reached one.
+
+She treats [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 9|distribution as an accumulated asset rather than a cognitive task]] and locates [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 10|entrepreneurial opportunity in applying intelligence to other constraints]]. This is not a claim that those constraints are immutable: the diagnostic task is to [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11|identify the actual limit]] and test what an AI-assisted intervention can change. Greater strategic importance does not itself establish a complement's price, the size of its rents, or who can capture them.
 
 ## Aliases and related terms
 
@@ -100,6 +111,8 @@ Winter-Tear distinguishes using AI from [[anthropic-has-found-the-real-ai-revolu
 - [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 15|Cognitive Mercantilism — claim 15]] makes desired projects endogenous to capability and cost; [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 17|claim 17]] forecasts increased voluntary effort, while [[cognitive-mercantilism-evi-11f803bdf2d2#Claim 18|claim 18]] supplies only the author's self-report of increased willingness.
 
 - [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 4|Anthropic Has Found the Real AI Revolution — claim 4]] reports downstream software constraints; [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 5|claim 5]] adds the language-support dependency, and [[anthropic-has-found-the-real-ai-revolution-its-organisational-change-evi-b39bcab48fd7#Claim 6|claim 6]] defines organizational absorption. These share one underlying interview study rather than supplying independent replications.
+
+- [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 3|Sarah Guo on complementary constraints — claim 3]] proposes diminishing returns above a threshold; [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 9|claim 9]] distinguishes distribution from intelligence. [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 10|Claim 10]] forecasts opportunity, [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11|claim 11]] recommends constraint diagnosis, and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 12|claim 12]] states the complementary-factor mechanism.
 
 ## Relationships
 

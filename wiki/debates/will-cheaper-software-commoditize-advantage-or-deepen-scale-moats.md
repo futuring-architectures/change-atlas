@@ -4,7 +4,7 @@ type: debate
 title: Will cheaper software commoditize advantage or deepen scale moats?
 status: open
 created_at: 2026-07-14
-updated_at: 2026-11-20
+updated_at: 2026-12-11
 tags:
   - software-economics
   - moats
@@ -41,6 +41,8 @@ evidence:
   - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 26]]"
   - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 27]]"
   - "[[built-to-be-bypassed-evi-c25f7c4ac8eb#Claim 30]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 7]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 9]]"
 ---
 
 # Will cheaper software commoditize advantage or deepen scale moats?
@@ -83,6 +85,10 @@ Open technical standards do not decide the distribution of rents. A vendor can s
 Collison adds a demand-side mechanism: if personal agents make thorough comparison cheap, improving product quality may pay better relative to distribution and habitual brand choice. Information about quality then becomes a complement to cheap intelligence during purchasing, not only data for training models. This is a forecast about consumer markets generally, not evidence that software production costs or SaaS defensibility have already changed: [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 5|the product-quality forecast]] and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 6|quality information as a complement]].
 
 The forecast does not settle who controls discovery. Collison expects demand routing to change but leaves its direction unresolved, acknowledges that paid placement can convey useful willingness-to-pay information, and conditions his optimism on agents serving consumers. Better products being easier to identify is distinct from competition among routing intermediaries: [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 8|routing economics]], [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 9|unresolved routing effects]], and [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 10|whose interests the agent serves]].
+
+### Better software versus market access
+
+Guo distinguishes [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 7|writing better software than an incumbent from reproducing its business]] and treats [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 9|distribution as accumulated access]]. This sharpens the complementary-asset question without establishing that those assets are permanent. It is not a direct contradiction of Collison's [[patrick-collison-patrickc-on-x-evi-278f30fb5682#Claim 5|forecast of stronger rewards for product quality]]: lower buyer-research costs can change the payoff from quality while market access remains consequential. Neither post measures which distribution assets agents can build, bypass, or erode.
 
 ### Disputed conditions
 
@@ -133,6 +139,7 @@ Interface activity, capability demand, customer-relationship ownership, and rent
 - Do agents redirect company investment from placement toward measurable quality, and who controls the evidence and ranking criteria they use?
 - Which niche products remain viable after counting acquisition, infrastructure, support, maintenance, and adequate founder pay, and how does their financing affect required growth?
 - When agent access expands, do underlying vendors gain profitable capability demand, become interchangeable suppliers, or capture new access rents—and how does that differ from interface activity?
+- Which accumulated distribution assets can agents build, bypass, or erode, and which remain binding even after an entrant can produce better software?
 
 ## Relationships
 

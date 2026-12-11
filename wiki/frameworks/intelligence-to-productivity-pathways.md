@@ -4,7 +4,7 @@ type: framework
 title: Intelligence-to-productivity pathways
 status: candidate
 created_at: 2026-08-10
-updated_at: 2026-10-09
+updated_at: 2026-12-11
 tags:
   - ai
   - intelligence
@@ -39,6 +39,12 @@ evidence:
   - "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 24]]"
   - "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 37]]"
   - "[[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 38]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 3]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 6]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 7]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 8]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11]]"
+  - "[[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 12]]"
 ---
 
 # Intelligence-to-productivity pathways
@@ -50,6 +56,12 @@ Use this Framework when a capability forecast moves directly from “more intell
 The Framework turns one author's three-part forecast into an auditable map. It does not establish that intelligence has reached a ceiling or that any pathway will deliver the predicted gains.
 
 Acemoglu's pro-worker design orientation adds a cross-pathway test: does the application supply information or expertise that lets people do something newly useful, rather than only reproduce or accelerate existing work? This extends the outcome audit without changing the three technical pathways: [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 21|expanded worker capability]].
+
+## Diagnose the binding constraint
+
+Before choosing a pathway, hold the desired outcome fixed and ask what would still prevent it if reasoning or design became much cheaper. Guo's [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 3|threshold hypothesis]] and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11|constraint-first recommendation]] motivate this test; they do not establish that intelligence is already sufficient in a particular domain.
+
+Her contrasts between [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 6|building design and a city]], [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 7|software and a business]], and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 8|scientific judgment and clinical evidence or authorization]] separate a cognitive contribution from the complete outcome. For each remaining limit, record whether AI can help remove it through an actual intervention or merely improve knowledge about it. If the limit relaxes, remeasure the system rather than assume the other complements are ready: [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 12|the next-constraint mechanism]]. The examples are thought experiments, not validated deployment cases or fixed regulatory timelines.
 
 ## Boundary: the measurable-information frontier
 
@@ -160,6 +172,8 @@ Record separately whether workers gain new information, skills, task options, an
 - [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 15|Will AI Replace Workers? — claim 15]] supplies distribution and feedback complements; [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 21|claim 21]] supplies the worker-capability objective.
 - [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 23|Will AI Replace Workers? — claim 23]] and [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 24|claim 24]] distinguish a reported prototype from the proposed education outcome mechanism.
 - [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 37|Will AI Replace Workers? — claim 37]] and [[will-ai-replace-workers-not-if-we-build-it-right-evi-d97c890f5391#Claim 38|claim 38]] add expert-case data quality and creator control as complements to capturing tacit practice.
+
+- [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 3|Sarah Guo on complementary constraints — claim 3]] supplies a threshold hypothesis. [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 6|Claim 6]], [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 7|claim 7]], and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 8|claim 8]] distinguish cognitive inputs from complete outcomes; [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 11|claim 11]] and [[sarah-guo-saranormous-on-x-evi-4f226690cf33#Claim 12|claim 12]] motivate diagnosis and repeated constraint checks.
 
 ## Relationships
 
